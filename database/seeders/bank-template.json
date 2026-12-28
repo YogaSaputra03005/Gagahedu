@@ -1,0 +1,5685 @@
+{
+ "bab": [
+  {
+   "kunci": "k1b1",
+   "kelas": 1,
+   "semester": 1,
+   "judul": "Bab 1 • Membilang sampai dengan 10",
+   "urutan": 0,
+   "level": 1,
+   "video": null,
+   "materi": [
+    {
+     "judul": "Ringkasan Ayo Membilang sampai dengan 10",
+     "berkas": "template-k1b1.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k1b2",
+   "kelas": 1,
+   "semester": 1,
+   "judul": "Bab 2 • Penjumlahan sampai dengan 10",
+   "urutan": 1,
+   "level": 1,
+   "video": "https://www.youtube.com/watch?v=o269GbYoBYI",
+   "materi": [
+    {
+     "judul": "Ringkasan Penjumlahan sampai dengan 10",
+     "berkas": "template-k1b2.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k1b3",
+   "kelas": 1,
+   "semester": 1,
+   "judul": "Bab 3 • Pengurangan sampai dengan 10",
+   "urutan": 2,
+   "level": 1,
+   "video": "https://www.youtube.com/watch?v=ENqArs3s_Gw",
+   "materi": [
+    {
+     "judul": "Ringkasan Pengurangan sampai dengan 10",
+     "berkas": "template-k1b3.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k1b4",
+   "kelas": 1,
+   "semester": 1,
+   "judul": "Bab 4 • Mengenal Bentuk",
+   "urutan": 3,
+   "level": 1,
+   "video": "https://www.youtube.com/watch?v=aejeoK3fXfc",
+   "materi": [
+    {
+     "judul": "Ringkasan Mengenal Bentuk",
+     "berkas": "template-k1b4.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k1b5",
+   "kelas": 1,
+   "semester": 2,
+   "judul": "Bab 5 • Membilang sampai dengan 20",
+   "urutan": 4,
+   "level": 1,
+   "video": "https://www.youtube.com/watch?v=o269GbYoBYI",
+   "materi": [
+    {
+     "judul": "Ringkasan Ayo Membilang sampai dengan 20",
+     "berkas": "template-k1b5.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k1b6",
+   "kelas": 1,
+   "semester": 2,
+   "judul": "Bab 6 • Penjumlahan dan Pengurangan sampai dengan 20",
+   "urutan": 5,
+   "level": 1,
+   "video": "https://www.youtube.com/watch?v=T1vgWuX2k5U",
+   "materi": [
+    {
+     "judul": "Ringkasan Penjumlahan dan Pengurangan sampai dengan 20",
+     "berkas": "template-k1b6.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k1b7",
+   "kelas": 1,
+   "semester": 2,
+   "judul": "Bab 7 • Mengukur Panjang Benda",
+   "urutan": 6,
+   "level": 1,
+   "video": "https://www.youtube.com/watch?v=yqnL0C5NJlU",
+   "materi": [
+    {
+     "judul": "Ringkasan Mengukur Panjang Benda",
+     "berkas": "template-k1b7.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k1b8",
+   "kelas": 1,
+   "semester": 2,
+   "judul": "Bab 8 • Mengenal Diagram",
+   "urutan": 7,
+   "level": 1,
+   "video": "https://www.youtube.com/watch?v=HdzUXYX8-T8",
+   "materi": [
+    {
+     "judul": "Ringkasan Mengenal Diagram",
+     "berkas": "template-k1b8.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k2b1",
+   "kelas": 2,
+   "semester": 1,
+   "judul": "Bab 1 • Ayo Membilang sampai dengan 50",
+   "urutan": 0,
+   "level": 1,
+   "video": null,
+   "materi": [
+    {
+     "judul": "Ringkasan Ayo Membilang sampai dengan 50",
+     "berkas": "template-k2b1.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k2b2",
+   "kelas": 2,
+   "semester": 1,
+   "judul": "Bab 2 • Penjumlahan dan Pengurangan",
+   "urutan": 1,
+   "level": 1,
+   "video": "https://www.youtube.com/watch?v=MpP-AuhyfZs",
+   "materi": [
+    {
+     "judul": "Ringkasan Penjumlahan dan Pengurangan",
+     "berkas": "template-k2b2.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k2b3",
+   "kelas": 2,
+   "semester": 1,
+   "judul": "Bab 3 • Bentuk di Sekitar Kita",
+   "urutan": 2,
+   "level": 1,
+   "video": "https://www.youtube.com/watch?v=4rk9G4_auak",
+   "materi": [
+    {
+     "judul": "Ringkasan Bentuk di Sekitar Kita",
+     "berkas": "template-k2b3.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k2b4",
+   "kelas": 2,
+   "semester": 1,
+   "judul": "Bab 4 • Posisi Benda dan Pola di Sekitar Kita",
+   "urutan": 3,
+   "level": 1,
+   "video": null,
+   "materi": [
+    {
+     "judul": "Ringkasan Posisi Benda dan Pola di Sekitar Kita",
+     "berkas": "template-k2b4.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k2b5",
+   "kelas": 2,
+   "semester": 2,
+   "judul": "Bab 5 • Pecahan",
+   "urutan": 4,
+   "level": 1,
+   "video": "https://www.youtube.com/watch?v=1rSMAPXqicE",
+   "materi": [
+    {
+     "judul": "Ringkasan Pecahan",
+     "berkas": "template-k2b5.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k2b6",
+   "kelas": 2,
+   "semester": 2,
+   "judul": "Bab 6 • Pengukuran",
+   "urutan": 5,
+   "level": 1,
+   "video": "https://www.youtube.com/watch?v=CJND084JxLs",
+   "materi": [
+    {
+     "judul": "Ringkasan Pengukuran",
+     "berkas": "template-k2b6.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k2b7",
+   "kelas": 2,
+   "semester": 2,
+   "judul": "Bab 7 • Ayo Membilang sampai dengan 100",
+   "urutan": 6,
+   "level": 1,
+   "video": "https://www.youtube.com/watch?v=YTZRf7baHd4",
+   "materi": [
+    {
+     "judul": "Ringkasan Ayo Membilang sampai dengan 100",
+     "berkas": "template-k2b7.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k2b8",
+   "kelas": 2,
+   "semester": 2,
+   "judul": "Bab 8 • Berbagai Diagram",
+   "urutan": 7,
+   "level": 1,
+   "video": "https://www.youtube.com/watch?v=uM9_QV9w0Og",
+   "materi": [
+    {
+     "judul": "Ringkasan Berbagai Diagram",
+     "berkas": "template-k2b8.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k3b1",
+   "kelas": 3,
+   "semester": 1,
+   "judul": "Bab 1 • Bilangan Cacah sampai 1.000",
+   "urutan": 0,
+   "level": 2,
+   "video": "https://www.youtube.com/watch?v=GzjyJqXl6Sw",
+   "materi": [
+    {
+     "judul": "Ringkasan Bilangan Cacah sampai 1.000",
+     "berkas": "template-k3b1.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k3b2",
+   "kelas": 3,
+   "semester": 1,
+   "judul": "Bab 2 • Kalimat Matematika",
+   "urutan": 1,
+   "level": 2,
+   "video": null,
+   "materi": [
+    {
+     "judul": "Ringkasan Kalimat Matematika",
+     "berkas": "template-k3b2.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k3b3",
+   "kelas": 3,
+   "semester": 1,
+   "judul": "Bab 3 • Pengukuran Panjang dan Berat",
+   "urutan": 2,
+   "level": 2,
+   "video": null,
+   "materi": [
+    {
+     "judul": "Ringkasan Pengukuran Panjang dan Berat",
+     "berkas": "template-k3b3.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k3b4",
+   "kelas": 3,
+   "semester": 2,
+   "judul": "Bab 4 • Unsur-Unsur Bangun Datar",
+   "urutan": 3,
+   "level": 2,
+   "video": "https://www.youtube.com/watch?v=S6xKqqDfWxo",
+   "materi": [
+    {
+     "judul": "Ringkasan Unsur-Unsur Bangun Datar",
+     "berkas": "template-k3b4.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k3b5",
+   "kelas": 3,
+   "semester": 2,
+   "judul": "Bab 5 • Penyajian Data dalam Tabel",
+   "urutan": 4,
+   "level": 2,
+   "video": "https://www.youtube.com/watch?v=75KLlWHZLPQ",
+   "materi": [
+    {
+     "judul": "Ringkasan Penyajian Data dalam Tabel",
+     "berkas": "template-k3b5.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k4b1",
+   "kelas": 4,
+   "semester": 1,
+   "judul": "Bab 1 • Bilangan Cacah sampai 10.000",
+   "urutan": 0,
+   "level": 2,
+   "video": null,
+   "materi": [
+    {
+     "judul": "Ringkasan Bilangan Cacah sampai 10.000",
+     "berkas": "template-k4b1.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k4b2",
+   "kelas": 4,
+   "semester": 1,
+   "judul": "Bab 2 • Pecahan",
+   "urutan": 1,
+   "level": 2,
+   "video": "https://www.youtube.com/watch?v=jNFMQas9uUM",
+   "materi": [
+    {
+     "judul": "Ringkasan Pecahan",
+     "berkas": "template-k4b2.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k4b3",
+   "kelas": 4,
+   "semester": 1,
+   "judul": "Bab 3 • Pola Gambar dan Pola Bilangan",
+   "urutan": 2,
+   "level": 2,
+   "video": "https://www.youtube.com/watch?v=RF0lKcF56rM",
+   "materi": [
+    {
+     "judul": "Ringkasan Pola Gambar dan Pola Bilangan",
+     "berkas": "template-k4b3.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k4b4",
+   "kelas": 4,
+   "semester": 2,
+   "judul": "Bab 4 • Pengukuran Luas dan Volume",
+   "urutan": 3,
+   "level": 2,
+   "video": "https://www.youtube.com/shorts/Qh0l83rhYBw",
+   "materi": [
+    {
+     "judul": "Ringkasan Pengukuran Luas dan Volume",
+     "berkas": "template-k4b4.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k4b5",
+   "kelas": 4,
+   "semester": 2,
+   "judul": "Bab 5 • Bangun Datar",
+   "urutan": 4,
+   "level": 2,
+   "video": "https://www.youtube.com/watch?v=bcVWAUWL30s",
+   "materi": [
+    {
+     "judul": "Ringkasan Bangun Datar",
+     "berkas": "template-k4b5.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k4b6",
+   "kelas": 4,
+   "semester": 2,
+   "judul": "Bab 6 • Piktogram dan Diagram Batang",
+   "urutan": 5,
+   "level": 2,
+   "video": "https://www.youtube.com/shorts/wSZWYQSWYTk",
+   "materi": [
+    {
+     "judul": "Ringkasan Piktogram dan Diagram Batang",
+     "berkas": "template-k4b6.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k5b1",
+   "kelas": 5,
+   "semester": 1,
+   "judul": "Bab 1 • Bilangan Cacah sampai 100.000",
+   "urutan": 0,
+   "level": 3,
+   "video": "https://www.youtube.com/watch?v=O0V2VfZN2Ps",
+   "materi": [
+    {
+     "judul": "Ringkasan Bilangan Cacah sampai 100.000",
+     "berkas": "template-k5b1.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k5b2",
+   "kelas": 5,
+   "semester": 1,
+   "judul": "Bab 2 • KPK dan FPB",
+   "urutan": 1,
+   "level": 3,
+   "video": "https://www.youtube.com/watch?v=SIo4COnEaAY",
+   "materi": [
+    {
+     "judul": "Ringkasan KPK dan FPB",
+     "berkas": "template-k5b2.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k5b3",
+   "kelas": 5,
+   "semester": 1,
+   "judul": "Bab 3 • Bilangan Pecahan",
+   "urutan": 2,
+   "level": 3,
+   "video": "https://www.youtube.com/watch?v=WpwrjBjwE2M",
+   "materi": [
+    {
+     "judul": "Ringkasan Bilangan Pecahan",
+     "berkas": "template-k5b3.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k5b4",
+   "kelas": 5,
+   "semester": 1,
+   "judul": "Bab 4 • Keliling Bangun Datar",
+   "urutan": 3,
+   "level": 3,
+   "video": "https://www.youtube.com/watch?v=GqRwQkva6t4",
+   "materi": [
+    {
+     "judul": "Ringkasan Keliling Bangun Datar",
+     "berkas": "template-k5b4.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k5b5",
+   "kelas": 5,
+   "semester": 1,
+   "judul": "Bab 5 • Luas Daerah Bangun Datar",
+   "urutan": 4,
+   "level": 3,
+   "video": "https://www.youtube.com/watch?v=KIqIsd22Kh8",
+   "materi": [
+    {
+     "judul": "Ringkasan Luas Daerah Bangun Datar",
+     "berkas": "template-k5b5.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k5b6",
+   "kelas": 5,
+   "semester": 2,
+   "judul": "Bab 6 • Sudut",
+   "urutan": 5,
+   "level": 3,
+   "video": "https://www.youtube.com/watch?v=S6xKqqDfWxo",
+   "materi": [
+    {
+     "judul": "Ringkasan Sudut",
+     "berkas": "template-k5b6.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k5b7",
+   "kelas": 5,
+   "semester": 2,
+   "judul": "Bab 7 • Membandingkan Ciri-Ciri Bangun Datar",
+   "urutan": 6,
+   "level": 3,
+   "video": "https://www.youtube.com/watch?v=bcVWAUWL30s",
+   "materi": [
+    {
+     "judul": "Ringkasan Membandingkan Ciri-Ciri Bangun Datar",
+     "berkas": "template-k5b7.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k5b8",
+   "kelas": 5,
+   "semester": 2,
+   "judul": "Bab 8 • Data",
+   "urutan": 7,
+   "level": 3,
+   "video": "https://www.youtube.com/watch?v=eZ0SbScRzlA",
+   "materi": [
+    {
+     "judul": "Ringkasan Data",
+     "berkas": "template-k5b8.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k5b9",
+   "kelas": 5,
+   "semester": 2,
+   "judul": "Bab 9 • Bilangan Cacah sampai 1.000.000",
+   "urutan": 8,
+   "level": 3,
+   "video": "https://www.youtube.com/watch?v=IQWJwjWT3ZE",
+   "materi": [
+    {
+     "judul": "Ringkasan Bilangan Cacah sampai 1.000.000",
+     "berkas": "template-k5b9.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k6b1",
+   "kelas": 6,
+   "semester": 1,
+   "judul": "Bilangan Bulat dan Operasinya",
+   "urutan": 0,
+   "level": 3,
+   "video": "https://www.youtube.com/watch?v=K48IgvGvpdM",
+   "materi": [
+    {
+     "judul": "Ringkasan Bilangan Bulat dan Operasinya",
+     "berkas": "template-k6b1.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k6b2",
+   "kelas": 6,
+   "semester": 1,
+   "judul": "Pecahan Lanjutan",
+   "urutan": 1,
+   "level": 3,
+   "video": "https://www.youtube.com/watch?v=Y3s-hAA6MVQ",
+   "materi": [
+    {
+     "judul": "Ringkasan Pecahan Lanjutan",
+     "berkas": "template-k6b2.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k6b3",
+   "kelas": 6,
+   "semester": 1,
+   "judul": "Desimal, Persen, dan Perbandingan",
+   "urutan": 2,
+   "level": 3,
+   "video": "https://www.youtube.com/watch?v=WpwrjBjwE2M",
+   "materi": [
+    {
+     "judul": "Ringkasan Desimal, Persen, dan Perbandingan",
+     "berkas": "template-k6b3.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k6b4",
+   "kelas": 6,
+   "semester": 2,
+   "judul": "Lingkaran dan Bangun Datar",
+   "urutan": 3,
+   "level": 3,
+   "video": "https://www.youtube.com/watch?v=hu88tnxg92w",
+   "materi": [
+    {
+     "judul": "Ringkasan Lingkaran dan Bangun Datar",
+     "berkas": "template-k6b4.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k6b5",
+   "kelas": 6,
+   "semester": 2,
+   "judul": "Bangun Ruang",
+   "urutan": 4,
+   "level": 3,
+   "video": "https://www.youtube.com/watch?v=5S2B5KArC40",
+   "materi": [
+    {
+     "judul": "Ringkasan Bangun Ruang",
+     "berkas": "template-k6b5.webp"
+    }
+   ]
+  },
+  {
+   "kunci": "k6b6",
+   "kelas": 6,
+   "semester": 2,
+   "judul": "Data dan Peluang",
+   "urutan": 5,
+   "level": 3,
+   "video": "https://www.youtube.com/watch?v=jJoAfD9QhQg",
+   "materi": [
+    {
+     "judul": "Ringkasan Data dan Peluang",
+     "berkas": "template-k6b6.webp"
+    }
+   ]
+  }
+ ],
+ "soal": [
+  {
+   "babKunci": "k1b1",
+   "kelas": 1,
+   "q": "Ada berapa apel?",
+   "media": "🍎🍎🍎🍎",
+   "pilihan": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "jawaban": "4"
+  },
+  {
+   "babKunci": "k1b1",
+   "kelas": 1,
+   "q": "Ada berapa bintang?",
+   "media": "⭐⭐⭐⭐⭐⭐⭐",
+   "pilihan": [
+    "5",
+    "6",
+    "8",
+    "7"
+   ],
+   "jawaban": "7"
+  },
+  {
+   "babKunci": "k1b1",
+   "kelas": 1,
+   "q": "Ada berapa pensil?",
+   "media": "✏️✏️✏️✏️✏️✏️",
+   "pilihan": [
+    "5",
+    "7",
+    "6",
+    "4"
+   ],
+   "jawaban": "6"
+  },
+  {
+   "babKunci": "k1b1",
+   "kelas": 1,
+   "q": "Sesudah 6 adalah ...",
+   "pilihan": [
+    "4",
+    "5",
+    "7",
+    "8"
+   ],
+   "jawaban": "7"
+  },
+  {
+   "babKunci": "k1b1",
+   "kelas": 1,
+   "q": "Sebelum 10 adalah ...",
+   "pilihan": [
+    "8",
+    "9",
+    "7",
+    "6"
+   ],
+   "jawaban": "9"
+  },
+  {
+   "babKunci": "k1b1",
+   "kelas": 1,
+   "q": "Mana yang lebih banyak?",
+   "media": "🍓🍓🍓🍓🍓🍓 🍌🍌🍌🍌",
+   "pilihan": [
+    "Stroberi",
+    "Pisang",
+    "Sama banyak",
+    "Tidak ada"
+   ],
+   "jawaban": "Stroberi"
+  },
+  {
+   "babKunci": "k1b1",
+   "kelas": 1,
+   "q": "Antara 7 dan 9 adalah ...",
+   "pilihan": [
+    "6",
+    "7",
+    "8",
+    "10"
+   ],
+   "jawaban": "8"
+  },
+  {
+   "babKunci": "k1b1",
+   "kelas": 1,
+   "q": "2, 4, 6, ...",
+   "pilihan": [
+    "8",
+    "7",
+    "9",
+    "10"
+   ],
+   "jawaban": "8"
+  },
+  {
+   "babKunci": "k1b1",
+   "kelas": 1,
+   "q": "Urut dari terkecil: 5, 2, 4",
+   "pilihan": [
+    "5, 4, 2",
+    "4, 2, 5",
+    "2, 5, 4",
+    "2, 4, 5"
+   ],
+   "jawaban": "2, 4, 5"
+  },
+  {
+   "babKunci": "k1b1",
+   "kelas": 1,
+   "q": "Ada berapa balon?",
+   "media": "🎈🎈🎈🎈🎈🎈🎈🎈🎈",
+   "pilihan": [
+    "8",
+    "10",
+    "9",
+    "7"
+   ],
+   "jawaban": "9"
+  },
+  {
+   "babKunci": "k1b2",
+   "kelas": 1,
+   "q": "Ada berapa permen?",
+   "media": "🍬🍬 🍬🍬🍬",
+   "pilihan": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "jawaban": "5"
+  },
+  {
+   "babKunci": "k1b2",
+   "kelas": 1,
+   "q": "4 + 2 = ...",
+   "pilihan": [
+    "6",
+    "5",
+    "7",
+    "8"
+   ],
+   "jawaban": "6"
+  },
+  {
+   "babKunci": "k1b2",
+   "kelas": 1,
+   "q": "5 + 0 = ...",
+   "pilihan": [
+    "0",
+    "4",
+    "6",
+    "5"
+   ],
+   "jawaban": "5"
+  },
+  {
+   "babKunci": "k1b2",
+   "kelas": 1,
+   "q": "Ada berapa bola?",
+   "media": "⚽⚽⚽⚽ 🏀🏀🏀🏀",
+   "pilihan": [
+    "7",
+    "8",
+    "9",
+    "6"
+   ],
+   "jawaban": "8"
+  },
+  {
+   "babKunci": "k1b2",
+   "kelas": 1,
+   "q": "3 + 6 = ...",
+   "pilihan": [
+    "8",
+    "10",
+    "7",
+    "9"
+   ],
+   "jawaban": "9"
+  },
+  {
+   "babKunci": "k1b2",
+   "kelas": 1,
+   "q": "4 + 3 = ...",
+   "pilihan": [
+    "7",
+    "6",
+    "8",
+    "1"
+   ],
+   "jawaban": "7"
+  },
+  {
+   "babKunci": "k1b2",
+   "kelas": 1,
+   "q": "7 + 3 = ...",
+   "pilihan": [
+    "9",
+    "8",
+    "10",
+    "6"
+   ],
+   "jawaban": "10"
+  },
+  {
+   "babKunci": "k1b2",
+   "kelas": 1,
+   "q": "4 + ... = 9",
+   "pilihan": [
+    "4",
+    "5",
+    "6",
+    "3"
+   ],
+   "jawaban": "5"
+  },
+  {
+   "babKunci": "k1b2",
+   "kelas": 1,
+   "q": "8 + 2 = ...",
+   "pilihan": [
+    "9",
+    "10",
+    "8",
+    "7"
+   ],
+   "jawaban": "10"
+  },
+  {
+   "babKunci": "k1b2",
+   "kelas": 1,
+   "q": "... + 6 = 10",
+   "pilihan": [
+    "3",
+    "5",
+    "4",
+    "6"
+   ],
+   "jawaban": "4"
+  },
+  {
+   "babKunci": "k1b3",
+   "kelas": 1,
+   "q": "5 - 2 = ...",
+   "pilihan": [
+    "3",
+    "2",
+    "4",
+    "7"
+   ],
+   "jawaban": "3"
+  },
+  {
+   "babKunci": "k1b3",
+   "kelas": 1,
+   "q": "6 - 1 = ...",
+   "pilihan": [
+    "4",
+    "7",
+    "5",
+    "6"
+   ],
+   "jawaban": "5"
+  },
+  {
+   "babKunci": "k1b3",
+   "kelas": 1,
+   "q": "4 - 4 = ...",
+   "pilihan": [
+    "1",
+    "0",
+    "4",
+    "8"
+   ],
+   "jawaban": "0"
+  },
+  {
+   "babKunci": "k1b3",
+   "kelas": 1,
+   "q": "8 - 3 = ...",
+   "pilihan": [
+    "4",
+    "6",
+    "3",
+    "5"
+   ],
+   "jawaban": "5"
+  },
+  {
+   "babKunci": "k1b3",
+   "kelas": 1,
+   "q": "7 - 3 = ...",
+   "pilihan": [
+    "5",
+    "4",
+    "6",
+    "3"
+   ],
+   "jawaban": "4"
+  },
+  {
+   "babKunci": "k1b3",
+   "kelas": 1,
+   "q": "10 - 6 = ...",
+   "pilihan": [
+    "3",
+    "5",
+    "4",
+    "6"
+   ],
+   "jawaban": "4"
+  },
+  {
+   "babKunci": "k1b3",
+   "kelas": 1,
+   "q": "10 - 3 = ...",
+   "pilihan": [
+    "6",
+    "7",
+    "8",
+    "5"
+   ],
+   "jawaban": "7"
+  },
+  {
+   "babKunci": "k1b3",
+   "kelas": 1,
+   "q": "9 - ... = 3",
+   "pilihan": [
+    "6",
+    "5",
+    "7",
+    "4"
+   ],
+   "jawaban": "6"
+  },
+  {
+   "babKunci": "k1b3",
+   "kelas": 1,
+   "q": "8 - 5 = ...",
+   "pilihan": [
+    "2",
+    "4",
+    "3",
+    "5"
+   ],
+   "jawaban": "3"
+  },
+  {
+   "babKunci": "k1b3",
+   "kelas": 1,
+   "q": "... - 3 = 5",
+   "pilihan": [
+    "8",
+    "2",
+    "7",
+    "9"
+   ],
+   "jawaban": "8"
+  },
+  {
+   "babKunci": "k1b4",
+   "kelas": 1,
+   "q": "Roda sepeda berbentuk ...",
+   "pilihan": [
+    "Segitiga",
+    "Segi empat",
+    "Kotak",
+    "Lingkaran"
+   ],
+   "jawaban": "Lingkaran"
+  },
+  {
+   "babKunci": "k1b4",
+   "kelas": 1,
+   "q": "Bentuk 3 sisi adalah ...",
+   "pilihan": [
+    "Lingkaran",
+    "Segitiga",
+    "Segi empat",
+    "Persegi"
+   ],
+   "jawaban": "Segitiga"
+  },
+  {
+   "babKunci": "k1b4",
+   "kelas": 1,
+   "q": "Papan tulis berbentuk ...",
+   "pilihan": [
+    "Segi empat",
+    "Lingkaran",
+    "Segitiga",
+    "Bulat"
+   ],
+   "jawaban": "Segi empat"
+  },
+  {
+   "babKunci": "k1b4",
+   "kelas": 1,
+   "q": "Banyak sisi segi empat ...",
+   "pilihan": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "jawaban": "4"
+  },
+  {
+   "babKunci": "k1b4",
+   "kelas": 1,
+   "q": "Benda berbentuk lingkaran ...",
+   "pilihan": [
+    "Buku tulis",
+    "Uang koin",
+    "Penggaris",
+    "Penghapus"
+   ],
+   "jawaban": "Uang koin"
+  },
+  {
+   "babKunci": "k1b4",
+   "kelas": 1,
+   "q": "Potongan pizza berbentuk ...",
+   "pilihan": [
+    "Lingkaran",
+    "Segi empat",
+    "Persegi",
+    "Segitiga"
+   ],
+   "jawaban": "Segitiga"
+  },
+  {
+   "babKunci": "k1b4",
+   "kelas": 1,
+   "q": "Tidak punya sudut ...",
+   "pilihan": [
+    "Lingkaran",
+    "Segitiga",
+    "Segi empat",
+    "Persegi"
+   ],
+   "jawaban": "Lingkaran"
+  },
+  {
+   "babKunci": "k1b4",
+   "kelas": 1,
+   "q": "Sudut segitiga ada ...",
+   "pilihan": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "jawaban": "3"
+  },
+  {
+   "babKunci": "k1b4",
+   "kelas": 1,
+   "q": "Pintu rumah berbentuk ...",
+   "pilihan": [
+    "Lingkaran",
+    "Segitiga",
+    "Segi empat",
+    "Bulat"
+   ],
+   "jawaban": "Segi empat"
+  },
+  {
+   "babKunci": "k1b4",
+   "kelas": 1,
+   "q": "Atap rumah berbentuk ...",
+   "pilihan": [
+    "Segi empat",
+    "Lingkaran",
+    "Segitiga",
+    "Persegi"
+   ],
+   "jawaban": "Segitiga"
+  },
+  {
+   "babKunci": "k1b5",
+   "kelas": 1,
+   "q": "Ada berapa kelereng?",
+   "media": "🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵 🔵🔵",
+   "pilihan": [
+    "11",
+    "12",
+    "13",
+    "14"
+   ],
+   "jawaban": "12"
+  },
+  {
+   "babKunci": "k1b5",
+   "kelas": 1,
+   "q": "Lima belas = ...",
+   "pilihan": [
+    "15",
+    "13",
+    "14",
+    "16"
+   ],
+   "jawaban": "15"
+  },
+  {
+   "babKunci": "k1b5",
+   "kelas": 1,
+   "q": "Bilangan 18 dibaca ...",
+   "pilihan": [
+    "Delapan",
+    "Delapan puluh",
+    "Delapan belas",
+    "Tujuh belas"
+   ],
+   "jawaban": "Delapan belas"
+  },
+  {
+   "babKunci": "k1b5",
+   "kelas": 1,
+   "q": "Sesudah 16 adalah ...",
+   "pilihan": [
+    "14",
+    "15",
+    "18",
+    "17"
+   ],
+   "jawaban": "17"
+  },
+  {
+   "babKunci": "k1b5",
+   "kelas": 1,
+   "q": "14 terdiri dari ...",
+   "pilihan": [
+    "1 puluhan 4 satuan",
+    "4 puluhan 1 satuan",
+    "1 puluhan 1 satuan",
+    "4 puluhan 4 satuan"
+   ],
+   "jawaban": "1 puluhan 4 satuan"
+  },
+  {
+   "babKunci": "k1b5",
+   "kelas": 1,
+   "q": "Mana yang paling besar?",
+   "pilihan": [
+    "13",
+    "16",
+    "19",
+    "11"
+   ],
+   "jawaban": "19"
+  },
+  {
+   "babKunci": "k1b5",
+   "kelas": 1,
+   "q": "Urut dari terbesar: 12, 17, 15",
+   "pilihan": [
+    "12, 15, 17",
+    "17, 15, 12",
+    "15, 17, 12",
+    "17, 12, 15"
+   ],
+   "jawaban": "17, 15, 12"
+  },
+  {
+   "babKunci": "k1b5",
+   "kelas": 1,
+   "q": "1 puluhan + 9 satuan = ...",
+   "pilihan": [
+    "9",
+    "10",
+    "18",
+    "19"
+   ],
+   "jawaban": "19"
+  },
+  {
+   "babKunci": "k1b5",
+   "kelas": 1,
+   "q": "Antara 18 dan 20 adalah ...",
+   "pilihan": [
+    "19",
+    "17",
+    "16",
+    "20"
+   ],
+   "jawaban": "19"
+  },
+  {
+   "babKunci": "k1b5",
+   "kelas": 1,
+   "q": "11, 13, 15, ...",
+   "pilihan": [
+    "16",
+    "18",
+    "17",
+    "19"
+   ],
+   "jawaban": "17"
+  },
+  {
+   "babKunci": "k1b6",
+   "kelas": 1,
+   "q": "10 + 4 = ...",
+   "pilihan": [
+    "13",
+    "15",
+    "14",
+    "6"
+   ],
+   "jawaban": "14"
+  },
+  {
+   "babKunci": "k1b6",
+   "kelas": 1,
+   "q": "15 - 3 = ...",
+   "pilihan": [
+    "11",
+    "13",
+    "18",
+    "12"
+   ],
+   "jawaban": "12"
+  },
+  {
+   "babKunci": "k1b6",
+   "kelas": 1,
+   "q": "8 + 5 = ...",
+   "pilihan": [
+    "13",
+    "12",
+    "14",
+    "3"
+   ],
+   "jawaban": "13"
+  },
+  {
+   "babKunci": "k1b6",
+   "kelas": 1,
+   "q": "16 - 7 = ...",
+   "pilihan": [
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "jawaban": "9"
+  },
+  {
+   "babKunci": "k1b6",
+   "kelas": 1,
+   "q": "9 + 7 = ...",
+   "pilihan": [
+    "15",
+    "17",
+    "16",
+    "18"
+   ],
+   "jawaban": "16"
+  },
+  {
+   "babKunci": "k1b6",
+   "kelas": 1,
+   "q": "14 - 6 = ...",
+   "pilihan": [
+    "8",
+    "7",
+    "9",
+    "20"
+   ],
+   "jawaban": "8"
+  },
+  {
+   "babKunci": "k1b6",
+   "kelas": 1,
+   "q": "12 + 8 = ...",
+   "pilihan": [
+    "18",
+    "19",
+    "4",
+    "20"
+   ],
+   "jawaban": "20"
+  },
+  {
+   "babKunci": "k1b6",
+   "kelas": 1,
+   "q": "11 + ... = 18",
+   "pilihan": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "jawaban": "7"
+  },
+  {
+   "babKunci": "k1b6",
+   "kelas": 1,
+   "q": "19 - ... = 11",
+   "pilihan": [
+    "6",
+    "7",
+    "9",
+    "8"
+   ],
+   "jawaban": "8"
+  },
+  {
+   "babKunci": "k1b6",
+   "kelas": 1,
+   "q": "13 + 5 = ...",
+   "pilihan": [
+    "17",
+    "18",
+    "19",
+    "16"
+   ],
+   "jawaban": "18"
+  },
+  {
+   "babKunci": "k1b7",
+   "kelas": 1,
+   "q": "Mana lebih panjang?",
+   "pilihan": [
+    "Penggaris",
+    "Penghapus",
+    "Koin",
+    "Klip kertas"
+   ],
+   "jawaban": "Penggaris"
+  },
+  {
+   "babKunci": "k1b7",
+   "kelas": 1,
+   "q": "Mana lebih tinggi?",
+   "pilihan": [
+    "Meja belajar",
+    "Tiang bendera",
+    "Kursi",
+    "Buku tulis"
+   ],
+   "jawaban": "Tiang bendera"
+  },
+  {
+   "babKunci": "k1b7",
+   "kelas": 1,
+   "q": "Pensil 5 klip. Krayon 3 klip. Lebih pendek ...",
+   "pilihan": [
+    "Pensil",
+    "Sama panjang",
+    "Penggaris",
+    "Krayon"
+   ],
+   "jawaban": "Krayon"
+  },
+  {
+   "babKunci": "k1b7",
+   "kelas": 1,
+   "q": "Ukur pakai jari tangan: ...",
+   "pilihan": [
+    "Langkah",
+    "Depa",
+    "Jengkal",
+    "Hasta"
+   ],
+   "jawaban": "Jengkal"
+  },
+  {
+   "babKunci": "k1b7",
+   "kelas": 1,
+   "q": "Meja 6 jengkal. Papan 9 jengkal. Selisih ...",
+   "pilihan": [
+    "3 jengkal",
+    "15 jengkal",
+    "4 jengkal",
+    "2 jengkal"
+   ],
+   "jawaban": "3 jengkal"
+  },
+  {
+   "babKunci": "k1b7",
+   "kelas": 1,
+   "q": "Ukur lebar kelas sambil berjalan: ...",
+   "pilihan": [
+    "Jengkal",
+    "Depa",
+    "Klip",
+    "Langkah"
+   ],
+   "jawaban": "Langkah"
+  },
+  {
+   "babKunci": "k1b7",
+   "kelas": 1,
+   "q": "Pita merah 8 korek. Pita biru 5 korek. Pita merah lebih ...",
+   "pilihan": [
+    "Pendek",
+    "Panjang",
+    "Kecil",
+    "Rendah"
+   ],
+   "jawaban": "Panjang"
+  },
+  {
+   "babKunci": "k1b7",
+   "kelas": 1,
+   "q": "Tali A 4, B 7, C 5 jengkal. Terpanjang ...",
+   "pilihan": [
+    "Tali A",
+    "Tali C",
+    "Tali B",
+    "Semua sama"
+   ],
+   "jawaban": "Tali B"
+  },
+  {
+   "babKunci": "k1b7",
+   "kelas": 1,
+   "q": "1 pensil = 4 klip. 2 pensil = ...",
+   "pilihan": [
+    "8 klip",
+    "6 klip",
+    "4 klip",
+    "2 klip"
+   ],
+   "jawaban": "8 klip"
+  },
+  {
+   "babKunci": "k1b7",
+   "kelas": 1,
+   "q": "Rentangan dua tangan disebut ...",
+   "pilihan": [
+    "Jengkal",
+    "Langkah",
+    "Hasta",
+    "Depa"
+   ],
+   "jawaban": "Depa"
+  },
+  {
+   "babKunci": "k1b8",
+   "kelas": 1,
+   "q": "Apel 4, jeruk 6, pisang 3. Paling banyak ...",
+   "pilihan": [
+    "Apel",
+    "Jeruk",
+    "Pisang",
+    "Mangga"
+   ],
+   "jawaban": "Jeruk"
+  },
+  {
+   "babKunci": "k1b8",
+   "kelas": 1,
+   "q": "Bola 5, mobil 2, boneka 4. Paling sedikit ...",
+   "pilihan": [
+    "Bola",
+    "Boneka",
+    "Mobil",
+    "Robot"
+   ],
+   "jawaban": "Mobil"
+  },
+  {
+   "babKunci": "k1b8",
+   "kelas": 1,
+   "q": "Ada berapa kucing? 🐱🐱🐱🐱",
+   "pilihan": [
+    "4",
+    "3",
+    "5",
+    "2"
+   ],
+   "jawaban": "4"
+  },
+  {
+   "babKunci": "k1b8",
+   "kelas": 1,
+   "q": "Merah 7, biru 5, hijau 8. Paling disukai ...",
+   "pilihan": [
+    "Merah",
+    "Biru",
+    "Kuning",
+    "Hijau"
+   ],
+   "jawaban": "Hijau"
+  },
+  {
+   "babKunci": "k1b8",
+   "kelas": 1,
+   "q": "Ikan 6, burung 4. Jumlah semua ...",
+   "pilihan": [
+    "2",
+    "10",
+    "9",
+    "11"
+   ],
+   "jawaban": "10"
+  },
+  {
+   "babKunci": "k1b8",
+   "kelas": 1,
+   "q": "Pensil 8, buku 5. Selisih ...",
+   "pilihan": [
+    "3",
+    "13",
+    "2",
+    "5"
+   ],
+   "jawaban": "3"
+  },
+  {
+   "babKunci": "k1b8",
+   "kelas": 1,
+   "q": "Mawar 5, melati 5, anggrek 3. Sama banyak ...",
+   "pilihan": [
+    "Mawar dan Anggrek",
+    "Melati dan Anggrek",
+    "Mawar dan Melati",
+    "Semua berbeda"
+   ],
+   "jawaban": "Mawar dan Melati"
+  },
+  {
+   "babKunci": "k1b8",
+   "kelas": 1,
+   "q": "Donat 4, bolu 3, lapis 2. Jumlah semua ...",
+   "pilihan": [
+    "7",
+    "8",
+    "10",
+    "9"
+   ],
+   "jawaban": "9"
+  },
+  {
+   "babKunci": "k1b8",
+   "kelas": 1,
+   "q": "Suka bola 9, suka lari 6. Selisih ...",
+   "pilihan": [
+    "2",
+    "15",
+    "3",
+    "4"
+   ],
+   "jawaban": "3"
+  },
+  {
+   "babKunci": "k1b8",
+   "kelas": 1,
+   "q": "Satu gambar = 1 bintang. ⭐⭐⭐⭐⭐⭐ = ...",
+   "pilihan": [
+    "5",
+    "6",
+    "7",
+    "4"
+   ],
+   "jawaban": "6"
+  },
+  {
+   "babKunci": "k2b1",
+   "kelas": 2,
+   "q": "Ada berapa balon semuanya?",
+   "media": "🎈🎈🎈🎈🎈🎈🎈🎈🎈🎈 🎈🎈🎈🎈🎈🎈🎈🎈🎈🎈 🎈🎈🎈🎈",
+   "pilihan": [
+    "22",
+    "23",
+    "24",
+    "25"
+   ],
+   "jawaban": "24"
+  },
+  {
+   "babKunci": "k2b1",
+   "kelas": 2,
+   "q": "Tiga puluh lima = ...",
+   "pilihan": [
+    "35",
+    "53",
+    "30",
+    "25"
+   ],
+   "jawaban": "35"
+  },
+  {
+   "babKunci": "k2b1",
+   "kelas": 2,
+   "q": "42 dibaca ...",
+   "pilihan": [
+    "Dua puluh empat",
+    "Empat puluh dua",
+    "Empat belas",
+    "Empat puluh"
+   ],
+   "jawaban": "Empat puluh dua"
+  },
+  {
+   "babKunci": "k2b1",
+   "kelas": 2,
+   "q": "Sesudah 39 adalah ...",
+   "pilihan": [
+    "38",
+    "30",
+    "41",
+    "40"
+   ],
+   "jawaban": "40"
+  },
+  {
+   "babKunci": "k2b1",
+   "kelas": 2,
+   "q": "Angka 4 pada 47 bernilai ...",
+   "pilihan": [
+    "4",
+    "40",
+    "7",
+    "70"
+   ],
+   "jawaban": "40"
+  },
+  {
+   "babKunci": "k2b1",
+   "kelas": 2,
+   "q": "Mana paling besar?",
+   "pilihan": [
+    "46",
+    "38",
+    "29",
+    "41"
+   ],
+   "jawaban": "46"
+  },
+  {
+   "babKunci": "k2b1",
+   "kelas": 2,
+   "q": "Urut dari terkecil: 34, 28, 41",
+   "pilihan": [
+    "41, 34, 28",
+    "34, 28, 41",
+    "28, 34, 41",
+    "28, 41, 34"
+   ],
+   "jawaban": "28, 34, 41"
+  },
+  {
+   "babKunci": "k2b1",
+   "kelas": 2,
+   "q": "3 puluhan dan 8 satuan adalah ...",
+   "pilihan": [
+    "83",
+    "30",
+    "11",
+    "38"
+   ],
+   "jawaban": "38"
+  },
+  {
+   "babKunci": "k2b1",
+   "kelas": 2,
+   "q": "25, 30, 35, ...",
+   "pilihan": [
+    "36",
+    "40",
+    "45",
+    "38"
+   ],
+   "jawaban": "40"
+  },
+  {
+   "babKunci": "k2b1",
+   "kelas": 2,
+   "q": "Antara 48 dan 50 adalah ...",
+   "pilihan": [
+    "49",
+    "47",
+    "46",
+    "50"
+   ],
+   "jawaban": "49"
+  },
+  {
+   "babKunci": "k2b2",
+   "kelas": 2,
+   "q": "12 + 5 = ...",
+   "pilihan": [
+    "16",
+    "17",
+    "18",
+    "7"
+   ],
+   "jawaban": "17"
+  },
+  {
+   "babKunci": "k2b2",
+   "kelas": 2,
+   "q": "18 - 6 = ...",
+   "pilihan": [
+    "12",
+    "13",
+    "11",
+    "24"
+   ],
+   "jawaban": "12"
+  },
+  {
+   "babKunci": "k2b2",
+   "kelas": 2,
+   "q": "20 + 14 = ...",
+   "pilihan": [
+    "24",
+    "30",
+    "35",
+    "34"
+   ],
+   "jawaban": "34"
+  },
+  {
+   "babKunci": "k2b2",
+   "kelas": 2,
+   "q": "36 - 12 = ...",
+   "pilihan": [
+    "23",
+    "25",
+    "24",
+    "48"
+   ],
+   "jawaban": "24"
+  },
+  {
+   "babKunci": "k2b2",
+   "kelas": 2,
+   "q": "Sari punya 15 permen. Ibu beri 8 lagi. Permen Sari sekarang ...",
+   "pilihan": [
+    "22",
+    "23",
+    "24",
+    "7"
+   ],
+   "jawaban": "23"
+  },
+  {
+   "babKunci": "k2b2",
+   "kelas": 2,
+   "q": "27 + 16 = ...",
+   "pilihan": [
+    "43",
+    "33",
+    "42",
+    "31"
+   ],
+   "jawaban": "43"
+  },
+  {
+   "babKunci": "k2b2",
+   "kelas": 2,
+   "q": "Ada 32 kue di meja. Dimakan 9 kue. Sisa kue ...",
+   "pilihan": [
+    "24",
+    "22",
+    "23",
+    "41"
+   ],
+   "jawaban": "23"
+  },
+  {
+   "babKunci": "k2b2",
+   "kelas": 2,
+   "q": "45 - 18 = ...",
+   "pilihan": [
+    "37",
+    "33",
+    "28",
+    "27"
+   ],
+   "jawaban": "27"
+  },
+  {
+   "babKunci": "k2b2",
+   "kelas": 2,
+   "q": "19 + ... = 34",
+   "pilihan": [
+    "14",
+    "16",
+    "15",
+    "25"
+   ],
+   "jawaban": "15"
+  },
+  {
+   "babKunci": "k2b2",
+   "kelas": 2,
+   "q": "25 + 14 - 12 = ...",
+   "pilihan": [
+    "27",
+    "26",
+    "28",
+    "23"
+   ],
+   "jawaban": "27"
+  },
+  {
+   "babKunci": "k2b3",
+   "kelas": 2,
+   "q": "Bola sepak berbentuk ...",
+   "pilihan": [
+    "Kubus",
+    "Tabung",
+    "Bola",
+    "Balok"
+   ],
+   "jawaban": "Bola"
+  },
+  {
+   "babKunci": "k2b3",
+   "kelas": 2,
+   "q": "Kotak susu biasanya berbentuk ...",
+   "pilihan": [
+    "Balok",
+    "Bola",
+    "Kerucut",
+    "Lingkaran"
+   ],
+   "jawaban": "Balok"
+  },
+  {
+   "babKunci": "k2b3",
+   "kelas": 2,
+   "q": "Bentuk 3 sudut adalah ...",
+   "pilihan": [
+    "Lingkaran",
+    "Segitiga",
+    "Persegi",
+    "Kubus"
+   ],
+   "jawaban": "Segitiga"
+  },
+  {
+   "babKunci": "k2b3",
+   "kelas": 2,
+   "q": "Kaleng minuman berbentuk ...",
+   "pilihan": [
+    "Kubus",
+    "Balok",
+    "Kerucut",
+    "Tabung"
+   ],
+   "jawaban": "Tabung"
+  },
+  {
+   "babKunci": "k2b3",
+   "kelas": 2,
+   "q": "Topi ulang tahun berbentuk ...",
+   "pilihan": [
+    "Kerucut",
+    "Tabung",
+    "Kubus",
+    "Bola"
+   ],
+   "jawaban": "Kerucut"
+  },
+  {
+   "babKunci": "k2b3",
+   "kelas": 2,
+   "q": "Sudut persegi panjang ada ...",
+   "pilihan": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "jawaban": "4"
+  },
+  {
+   "babKunci": "k2b3",
+   "kelas": 2,
+   "q": "Dadu permainan berbentuk ...",
+   "pilihan": [
+    "Balok",
+    "Tabung",
+    "Bola",
+    "Kubus"
+   ],
+   "jawaban": "Kubus"
+  },
+  {
+   "babKunci": "k2b3",
+   "kelas": 2,
+   "q": "Tidak punya sudut ...",
+   "pilihan": [
+    "Segitiga",
+    "Lingkaran",
+    "Persegi",
+    "Segi lima"
+   ],
+   "jawaban": "Lingkaran"
+  },
+  {
+   "babKunci": "k2b3",
+   "kelas": 2,
+   "q": "Persegi punya 4 sisi yang ...",
+   "pilihan": [
+    "Berbeda panjang",
+    "Melengkung",
+    "Sangat pendek",
+    "Sama panjang"
+   ],
+   "jawaban": "Sama panjang"
+  },
+  {
+   "babKunci": "k2b3",
+   "kelas": 2,
+   "q": "Atas dan bawah tabung berbentuk ...",
+   "pilihan": [
+    "Lingkaran",
+    "Persegi",
+    "Segitiga",
+    "Segi empat"
+   ],
+   "jawaban": "Lingkaran"
+  },
+  {
+   "babKunci": "k2b4",
+   "kelas": 2,
+   "q": "Lampu kelas ada di ... kepala kita.",
+   "pilihan": [
+    "Bawah",
+    "Atas",
+    "Belakang",
+    "Samping"
+   ],
+   "jawaban": "Atas"
+  },
+  {
+   "babKunci": "k2b4",
+   "kelas": 2,
+   "q": "Pola warna: merah, biru, merah, biru, ...",
+   "pilihan": [
+    "Merah",
+    "Biru",
+    "Hijau",
+    "Kuning"
+   ],
+   "jawaban": "Merah"
+  },
+  {
+   "babKunci": "k2b4",
+   "kelas": 2,
+   "q": "Sepatu dipakai di kaki, letaknya di ... lutut.",
+   "pilihan": [
+    "Atas",
+    "Depan",
+    "Belakang",
+    "Bawah"
+   ],
+   "jawaban": "Bawah"
+  },
+  {
+   "babKunci": "k2b4",
+   "kelas": 2,
+   "q": "Pola bentuk: 🔵 🔺 🔵 🔺 🔵 ...",
+   "pilihan": [
+    "🔵",
+    "🟩",
+    "🔺",
+    "⭐"
+   ],
+   "jawaban": "🔺"
+  },
+  {
+   "babKunci": "k2b4",
+   "kelas": 2,
+   "q": "Budi duduk di depan Sari. Sari ada di ... Budi.",
+   "pilihan": [
+    "Belakang",
+    "Depan",
+    "Atas",
+    "Samping"
+   ],
+   "jawaban": "Belakang"
+  },
+  {
+   "babKunci": "k2b4",
+   "kelas": 2,
+   "q": "Pola bunyi: prok, duk, prok, duk, ...",
+   "pilihan": [
+    "Duk",
+    "Prok",
+    "Tak",
+    "Bum"
+   ],
+   "jawaban": "Prok"
+  },
+  {
+   "babKunci": "k2b4",
+   "kelas": 2,
+   "q": "Meja di antara kursi dan lemari. Yang di tengah ...",
+   "pilihan": [
+    "Kursi",
+    "Lemari",
+    "Meja",
+    "Papan"
+   ],
+   "jawaban": "Meja"
+  },
+  {
+   "babKunci": "k2b4",
+   "kelas": 2,
+   "q": "Pola buah: 🍎 🍌 🍊 🍎 🍌 ...",
+   "pilihan": [
+    "🍎",
+    "🍌",
+    "🍇",
+    "🍊"
+   ],
+   "jawaban": "🍊"
+  },
+  {
+   "babKunci": "k2b4",
+   "kelas": 2,
+   "q": "Pola huruf: A, B, B, A, B, B, A, ...",
+   "pilihan": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "jawaban": "B"
+  },
+  {
+   "babKunci": "k2b4",
+   "kelas": 2,
+   "q": "Pola gambar: ⭐ ⭐ 🌙 ⭐ ⭐ 🌙 ⭐ ...",
+   "pilihan": [
+    "🌙",
+    "⭐",
+    "☀️",
+    "☁️"
+   ],
+   "jawaban": "⭐"
+  },
+  {
+   "babKunci": "k2b5",
+   "kelas": 2,
+   "q": "Pecahan 1/2 dibaca ...",
+   "pilihan": [
+    "Seperempat",
+    "Sepertiga",
+    "Setengah",
+    "Dua per satu"
+   ],
+   "jawaban": "Setengah"
+  },
+  {
+   "babKunci": "k2b5",
+   "kelas": 2,
+   "q": "Satu apel dipotong 2 sama besar. Tiap bagian nilainya ...",
+   "pilihan": [
+    "1/2",
+    "1/3",
+    "1/4",
+    "2/1"
+   ],
+   "jawaban": "1/2"
+  },
+  {
+   "babKunci": "k2b5",
+   "kelas": 2,
+   "q": "Lambang pecahan seperempat adalah ...",
+   "pilihan": [
+    "1/2",
+    "1/3",
+    "4/1",
+    "1/4"
+   ],
+   "jawaban": "1/4"
+  },
+  {
+   "babKunci": "k2b5",
+   "kelas": 2,
+   "q": "Kue dibagi 3 bagian sama besar. Satu potong nilainya ...",
+   "pilihan": [
+    "1/2",
+    "1/3",
+    "1/4",
+    "3/1"
+   ],
+   "jawaban": "1/3"
+  },
+  {
+   "babKunci": "k2b5",
+   "kelas": 2,
+   "q": "Nama lain 1/2 adalah ...",
+   "pilihan": [
+    "Sepertiga",
+    "Seperempat",
+    "Satu per dua",
+    "Dua per dua"
+   ],
+   "jawaban": "Satu per dua"
+  },
+  {
+   "babKunci": "k2b5",
+   "kelas": 2,
+   "q": "Kertas dibagi 4 sama besar. Satu bagian diwarnai, nilainya ...",
+   "pilihan": [
+    "1/2",
+    "1/4",
+    "1/3",
+    "4/4"
+   ],
+   "jawaban": "1/4"
+  },
+  {
+   "babKunci": "k2b5",
+   "kelas": 2,
+   "q": "Setengah dari 6 jeruk adalah ...",
+   "pilihan": [
+    "3 jeruk",
+    "2 jeruk",
+    "4 jeruk",
+    "1 jeruk"
+   ],
+   "jawaban": "3 jeruk"
+  },
+  {
+   "babKunci": "k2b5",
+   "kelas": 2,
+   "q": "Sepertiga dari 9 permen adalah ...",
+   "pilihan": [
+    "2 permen",
+    "4 permen",
+    "6 permen",
+    "3 permen"
+   ],
+   "jawaban": "3 permen"
+  },
+  {
+   "babKunci": "k2b5",
+   "kelas": 2,
+   "q": "Seperempat dari 8 donat adalah ...",
+   "pilihan": [
+    "4 donat",
+    "2 donat",
+    "3 donat",
+    "1 donat"
+   ],
+   "jawaban": "2 donat"
+  },
+  {
+   "babKunci": "k2b5",
+   "kelas": 2,
+   "q": "Kertas dilipat 2 lalu dilipat 2 lagi. Tiap bagian ...",
+   "pilihan": [
+    "1/4",
+    "1/2",
+    "1/3",
+    "1"
+   ],
+   "jawaban": "1/4"
+  },
+  {
+   "babKunci": "k2b6",
+   "kelas": 2,
+   "q": "Mana benda yang paling berat?",
+   "pilihan": [
+    "Kapas",
+    "Pensil",
+    "Batu bata",
+    "Daun kering"
+   ],
+   "jawaban": "Batu bata"
+  },
+  {
+   "babKunci": "k2b6",
+   "kelas": 2,
+   "q": "Ukur panjang pensil pakai penggaris. Satuannya ...",
+   "pilihan": [
+    "cm",
+    "kg",
+    "jam",
+    "liter"
+   ],
+   "jawaban": "cm"
+  },
+  {
+   "babKunci": "k2b6",
+   "kelas": 2,
+   "q": "Alat untuk mengukur berat badan adalah ...",
+   "pilihan": [
+    "Penggaris",
+    "Jam dinding",
+    "Meteran",
+    "Timbangan"
+   ],
+   "jawaban": "Timbangan"
+  },
+  {
+   "babKunci": "k2b6",
+   "kelas": 2,
+   "q": "Jarum pendek di angka 7, jarum panjang di 12. Jam berapa?",
+   "pilihan": [
+    "Jam 12",
+    "Jam 7",
+    "Jam 6",
+    "Jam 8"
+   ],
+   "jawaban": "Jam 7"
+  },
+  {
+   "babKunci": "k2b6",
+   "kelas": 2,
+   "q": "1 meter sama dengan ... cm.",
+   "pilihan": [
+    "10",
+    "50",
+    "1.000",
+    "100"
+   ],
+   "jawaban": "100"
+  },
+  {
+   "babKunci": "k2b6",
+   "kelas": 2,
+   "q": "Timbangan miring ke arah mangga. Artinya mangga lebih ...",
+   "pilihan": [
+    "Ringan",
+    "Kecil",
+    "Berat",
+    "Panjang"
+   ],
+   "jawaban": "Berat"
+  },
+  {
+   "babKunci": "k2b6",
+   "kelas": 2,
+   "q": "Jarum pendek di angka 3, jarum panjang di 12. Pukul ...",
+   "pilihan": [
+    "03.00",
+    "03.30",
+    "12.03",
+    "03.12"
+   ],
+   "jawaban": "03.00"
+  },
+  {
+   "babKunci": "k2b6",
+   "kelas": 2,
+   "q": "Budi belajar dari jam 7 sampai jam 9. Lamanya ...",
+   "pilihan": [
+    "1 jam",
+    "2 jam",
+    "3 jam",
+    "4 jam"
+   ],
+   "jawaban": "2 jam"
+  },
+  {
+   "babKunci": "k2b6",
+   "kelas": 2,
+   "q": "1 jam sama dengan ... menit.",
+   "pilihan": [
+    "60",
+    "30",
+    "100",
+    "12"
+   ],
+   "jawaban": "60"
+  },
+  {
+   "babKunci": "k2b6",
+   "kelas": 2,
+   "q": "1 apel beratnya 5 kelereng. Berat 2 apel adalah ...",
+   "pilihan": [
+    "7 kelereng",
+    "8 kelereng",
+    "10 kelereng",
+    "15 kelereng"
+   ],
+   "jawaban": "10 kelereng"
+  },
+  {
+   "babKunci": "k2b7",
+   "kelas": 2,
+   "q": "Enam puluh delapan = ...",
+   "pilihan": [
+    "86",
+    "68",
+    "60",
+    "58"
+   ],
+   "jawaban": "68"
+  },
+  {
+   "babKunci": "k2b7",
+   "kelas": 2,
+   "q": "74 dibaca ...",
+   "pilihan": [
+    "Tujuh puluh empat",
+    "Empat puluh tujuh",
+    "Tujuh belas",
+    "Tujuh puluh"
+   ],
+   "jawaban": "Tujuh puluh empat"
+  },
+  {
+   "babKunci": "k2b7",
+   "kelas": 2,
+   "q": "Sesudah 89 adalah ...",
+   "pilihan": [
+    "88",
+    "80",
+    "91",
+    "90"
+   ],
+   "jawaban": "90"
+  },
+  {
+   "babKunci": "k2b7",
+   "kelas": 2,
+   "q": "Sebelum 100 adalah ...",
+   "pilihan": [
+    "98",
+    "90",
+    "99",
+    "91"
+   ],
+   "jawaban": "99"
+  },
+  {
+   "babKunci": "k2b7",
+   "kelas": 2,
+   "q": "Nilai tempat angka 8 pada 85 adalah ...",
+   "pilihan": [
+    "Puluhan",
+    "Satuan",
+    "Ratusan",
+    "Delapan"
+   ],
+   "jawaban": "Puluhan"
+  },
+  {
+   "babKunci": "k2b7",
+   "kelas": 2,
+   "q": "Mana paling kecil?",
+   "pilihan": [
+    "76",
+    "67",
+    "82",
+    "71"
+   ],
+   "jawaban": "67"
+  },
+  {
+   "babKunci": "k2b7",
+   "kelas": 2,
+   "q": "7 puluhan + 3 satuan = ...",
+   "pilihan": [
+    "37",
+    "10",
+    "70",
+    "73"
+   ],
+   "jawaban": "73"
+  },
+  {
+   "babKunci": "k2b7",
+   "kelas": 2,
+   "q": "Urut dari terbesar: 64, 81, 75",
+   "pilihan": [
+    "64, 75, 81",
+    "81, 64, 75",
+    "81, 75, 64",
+    "75, 81, 64"
+   ],
+   "jawaban": "81, 75, 64"
+  },
+  {
+   "babKunci": "k2b7",
+   "kelas": 2,
+   "q": "60, 70, 80, ...",
+   "pilihan": [
+    "90",
+    "85",
+    "81",
+    "100"
+   ],
+   "jawaban": "90"
+  },
+  {
+   "babKunci": "k2b7",
+   "kelas": 2,
+   "q": "Angka satuan pada 96 adalah ...",
+   "pilihan": [
+    "9",
+    "90",
+    "60",
+    "6"
+   ],
+   "jawaban": "6"
+  },
+  {
+   "babKunci": "k2b8",
+   "kelas": 2,
+   "q": "Apel 5, jeruk 8, pisang 4. Buah paling banyak ...",
+   "pilihan": [
+    "Apel",
+    "Pisang",
+    "Jeruk",
+    "Mangga"
+   ],
+   "jawaban": "Jeruk"
+  },
+  {
+   "babKunci": "k2b8",
+   "kelas": 2,
+   "q": "Kucing 6, ikan 9, burung 3. Hewan paling sedikit ...",
+   "pilihan": [
+    "Burung",
+    "Kucing",
+    "Ikan",
+    "Ayam"
+   ],
+   "jawaban": "Burung"
+  },
+  {
+   "babKunci": "k2b8",
+   "kelas": 2,
+   "q": "Bola 7, buku 5. Semua benda ada ...",
+   "pilihan": [
+    "2",
+    "11",
+    "13",
+    "12"
+   ],
+   "jawaban": "12"
+  },
+  {
+   "babKunci": "k2b8",
+   "kelas": 2,
+   "q": "Merah 9, biru 5. Bedanya ...",
+   "pilihan": [
+    "3",
+    "4",
+    "5",
+    "14"
+   ],
+   "jawaban": "4"
+  },
+  {
+   "babKunci": "k2b8",
+   "kelas": 2,
+   "q": "Turus |||| berarti banyak benda ada ...",
+   "pilihan": [
+    "4",
+    "3",
+    "5",
+    "6"
+   ],
+   "jawaban": "4"
+  },
+  {
+   "babKunci": "k2b8",
+   "kelas": 2,
+   "q": "Donat 6, bolu 4, lapis 6. Kue yang sama banyak ...",
+   "pilihan": [
+    "Donat dan bolu",
+    "Bolu dan lapis",
+    "Donat dan lapis",
+    "Bolu saja"
+   ],
+   "jawaban": "Donat dan lapis"
+  },
+  {
+   "babKunci": "k2b8",
+   "kelas": 2,
+   "q": "1 gambar ⭐ artinya 1 anak. Ada ⭐⭐⭐⭐⭐⭐⭐, berarti ...",
+   "pilihan": [
+    "6 anak",
+    "7 anak",
+    "8 anak",
+    "5 anak"
+   ],
+   "jawaban": "7 anak"
+  },
+  {
+   "babKunci": "k2b8",
+   "kelas": 2,
+   "q": "Pensil 6, buku 4, penghapus 5. Semua alat tulis ada ...",
+   "pilihan": [
+    "14",
+    "16",
+    "13",
+    "15"
+   ],
+   "jawaban": "15"
+  },
+  {
+   "babKunci": "k2b8",
+   "kelas": 2,
+   "q": "1 gambar 🍎 artinya 2 apel. Ada 🍎🍎🍎, berarti ...",
+   "pilihan": [
+    "6 apel",
+    "3 apel",
+    "5 apel",
+    "8 apel"
+   ],
+   "jawaban": "6 apel"
+  },
+  {
+   "babKunci": "k2b8",
+   "kelas": 2,
+   "q": "Suka bola 12, lari 8. Suka bola lebih banyak ...",
+   "pilihan": [
+    "3 anak",
+    "5 anak",
+    "4 anak",
+    "20 anak"
+   ],
+   "jawaban": "4 anak"
+  },
+  {
+   "babKunci": "k3b1",
+   "kelas": 3,
+   "q": "Empat ratus dua puluh lima = ...",
+   "pilihan": [
+    "452",
+    "402",
+    "425",
+    "245"
+   ],
+   "jawaban": "425"
+  },
+  {
+   "babKunci": "k3b1",
+   "kelas": 3,
+   "q": "608 dibaca ...",
+   "pilihan": [
+    "Enam ratus delapan",
+    "Enam ratus delapan puluh",
+    "Enam puluh delapan",
+    "Delapan ratus enam"
+   ],
+   "jawaban": "Enam ratus delapan"
+  },
+  {
+   "babKunci": "k3b1",
+   "kelas": 3,
+   "q": "Nilai tempat angka 7 pada 734 adalah ...",
+   "pilihan": [
+    "Satuan",
+    "Puluhan",
+    "Ribuan",
+    "Ratusan"
+   ],
+   "jawaban": "Ratusan"
+  },
+  {
+   "babKunci": "k3b1",
+   "kelas": 3,
+   "q": "Bilangan yang lebih besar dari 589 adalah ...",
+   "pilihan": [
+    "588",
+    "591",
+    "579",
+    "499"
+   ],
+   "jawaban": "591"
+  },
+  {
+   "babKunci": "k3b1",
+   "kelas": 3,
+   "q": "Urut dari terkecil: 345, 354, 315",
+   "pilihan": [
+    "315, 354, 345",
+    "315, 345, 354",
+    "345, 315, 354",
+    "354, 345, 315"
+   ],
+   "jawaban": "315, 345, 354"
+  },
+  {
+   "babKunci": "k3b1",
+   "kelas": 3,
+   "q": "245 + 138 = ...",
+   "pilihan": [
+    "373",
+    "393",
+    "375",
+    "383"
+   ],
+   "jawaban": "383"
+  },
+  {
+   "babKunci": "k3b1",
+   "kelas": 3,
+   "q": "524 - 167 = ...",
+   "pilihan": [
+    "357",
+    "367",
+    "457",
+    "347"
+   ],
+   "jawaban": "357"
+  },
+  {
+   "babKunci": "k3b1",
+   "kelas": 3,
+   "q": "14 x 6 = ...",
+   "pilihan": [
+    "74",
+    "86",
+    "84",
+    "94"
+   ],
+   "jawaban": "84"
+  },
+  {
+   "babKunci": "k3b1",
+   "kelas": 3,
+   "q": "96 : 4 = ...",
+   "pilihan": [
+    "24",
+    "22",
+    "26",
+    "14"
+   ],
+   "jawaban": "24"
+  },
+  {
+   "babKunci": "k3b1",
+   "kelas": 3,
+   "q": "Ada 6 kotak kue. Tiap kotak isi 15 kue. Semua kue ada ...",
+   "pilihan": [
+    "80",
+    "90",
+    "75",
+    "85"
+   ],
+   "jawaban": "90"
+  },
+  {
+   "babKunci": "k3b2",
+   "kelas": 3,
+   "q": "15 + ... = 25",
+   "pilihan": [
+    "10",
+    "15",
+    "5",
+    "40"
+   ],
+   "jawaban": "10"
+  },
+  {
+   "babKunci": "k3b2",
+   "kelas": 3,
+   "q": "... + 12 = 30",
+   "pilihan": [
+    "28",
+    "42",
+    "22",
+    "18"
+   ],
+   "jawaban": "18"
+  },
+  {
+   "babKunci": "k3b2",
+   "kelas": 3,
+   "q": "40 - ... = 25",
+   "pilihan": [
+    "25",
+    "15",
+    "65",
+    "5"
+   ],
+   "jawaban": "15"
+  },
+  {
+   "babKunci": "k3b2",
+   "kelas": 3,
+   "q": "... - 14 = 20",
+   "pilihan": [
+    "6",
+    "24",
+    "34",
+    "44"
+   ],
+   "jawaban": "34"
+  },
+  {
+   "babKunci": "k3b2",
+   "kelas": 3,
+   "q": "37 + ... = 80",
+   "pilihan": [
+    "43",
+    "53",
+    "47",
+    "33"
+   ],
+   "jawaban": "43"
+  },
+  {
+   "babKunci": "k3b2",
+   "kelas": 3,
+   "q": "72 - ... = 38",
+   "pilihan": [
+    "44",
+    "36",
+    "34",
+    "46"
+   ],
+   "jawaban": "34"
+  },
+  {
+   "babKunci": "k3b2",
+   "kelas": 3,
+   "q": "Kalimat matematika yang hasilnya 64 adalah ...",
+   "pilihan": [
+    "28 + 34",
+    "90 - 24",
+    "37 + 29",
+    "29 + 35"
+   ],
+   "jawaban": "29 + 35"
+  },
+  {
+   "babKunci": "k3b2",
+   "kelas": 3,
+   "q": "... - 27 = 48",
+   "pilihan": [
+    "21",
+    "75",
+    "65",
+    "85"
+   ],
+   "jawaban": "75"
+  },
+  {
+   "babKunci": "k3b2",
+   "kelas": 3,
+   "q": "Ada 50 buku di rak. Ditambah beberapa buku jadi 86. Tambahannya ...",
+   "pilihan": [
+    "34",
+    "46",
+    "26",
+    "36"
+   ],
+   "jawaban": "36"
+  },
+  {
+   "babKunci": "k3b2",
+   "kelas": 3,
+   "q": "24 + ... = 80 - 15",
+   "pilihan": [
+    "31",
+    "51",
+    "41",
+    "65"
+   ],
+   "jawaban": "41"
+  },
+  {
+   "babKunci": "k3b3",
+   "kelas": 3,
+   "q": "Alat untuk mengukur panjang kain adalah ...",
+   "pilihan": [
+    "Timbangan",
+    "Meteran",
+    "Termometer",
+    "Jam"
+   ],
+   "jawaban": "Meteran"
+  },
+  {
+   "babKunci": "k3b3",
+   "kelas": 3,
+   "q": "2 meter = ... cm.",
+   "pilihan": [
+    "200",
+    "20",
+    "2.000",
+    "202"
+   ],
+   "jawaban": "200"
+  },
+  {
+   "babKunci": "k3b3",
+   "kelas": 3,
+   "q": "1 kg = ... gram.",
+   "pilihan": [
+    "10",
+    "100",
+    "1.000",
+    "500"
+   ],
+   "jawaban": "1.000"
+  },
+  {
+   "babKunci": "k3b3",
+   "kelas": 3,
+   "q": "400 cm = ... meter.",
+   "pilihan": [
+    "40",
+    "400",
+    "4.000",
+    "4"
+   ],
+   "jawaban": "4"
+  },
+  {
+   "babKunci": "k3b3",
+   "kelas": 3,
+   "q": "3 cm = ... mm.",
+   "pilihan": [
+    "3",
+    "300",
+    "30",
+    "3.000"
+   ],
+   "jawaban": "30"
+  },
+  {
+   "babKunci": "k3b3",
+   "kelas": 3,
+   "q": "5.000 gram = ... kg.",
+   "pilihan": [
+    "50",
+    "5",
+    "500",
+    "15"
+   ],
+   "jawaban": "5"
+  },
+  {
+   "babKunci": "k3b3",
+   "kelas": 3,
+   "q": "2 m + 35 cm = ... cm.",
+   "pilihan": [
+    "235",
+    "55",
+    "205",
+    "37"
+   ],
+   "jawaban": "235"
+  },
+  {
+   "babKunci": "k3b3",
+   "kelas": 3,
+   "q": "Berat 1 tas gula 2 kg 400 gram. Dalam gram menjadi ...",
+   "pilihan": [
+    "240 gram",
+    "600 gram",
+    "2.040 gram",
+    "2.400 gram"
+   ],
+   "jawaban": "2.400 gram"
+  },
+  {
+   "babKunci": "k3b3",
+   "kelas": 3,
+   "q": "Pita 3 m dipotong 120 cm. Sisa pita ...",
+   "pilihan": [
+    "280 cm",
+    "180 cm",
+    "120 cm",
+    "220 cm"
+   ],
+   "jawaban": "180 cm"
+  },
+  {
+   "babKunci": "k3b3",
+   "kelas": 3,
+   "q": "Mana yang paling berat?",
+   "pilihan": [
+    "3 kg",
+    "2.500 gram",
+    "2 kg 200 gram",
+    "1.900 gram"
+   ],
+   "jawaban": "3 kg"
+  },
+  {
+   "babKunci": "k3b4",
+   "kelas": 3,
+   "q": "Sisi persegi panjang ada ...",
+   "pilihan": [
+    "2",
+    "3",
+    "5",
+    "4"
+   ],
+   "jawaban": "4"
+  },
+  {
+   "babKunci": "k3b4",
+   "kelas": 3,
+   "q": "Pertemuan dua sisi pada bangun datar membentuk ...",
+   "pilihan": [
+    "Garis",
+    "Sudut",
+    "Lingkaran",
+    "Bidang"
+   ],
+   "jawaban": "Sudut"
+  },
+  {
+   "babKunci": "k3b4",
+   "kelas": 3,
+   "q": "Titik sudut segitiga ada ...",
+   "pilihan": [
+    "3",
+    "2",
+    "4",
+    "6"
+   ],
+   "jawaban": "3"
+  },
+  {
+   "babKunci": "k3b4",
+   "kelas": 3,
+   "q": "Sudut yang bentuknya seperti pojok buku adalah sudut ...",
+   "pilihan": [
+    "Lancip",
+    "Tumpul",
+    "Siku-siku",
+    "Lurus"
+   ],
+   "jawaban": "Siku-siku"
+  },
+  {
+   "babKunci": "k3b4",
+   "kelas": 3,
+   "q": "Sudut yang lebih kecil dari sudut siku-siku disebut sudut ...",
+   "pilihan": [
+    "Tumpul",
+    "Siku-siku",
+    "Lurus",
+    "Lancip"
+   ],
+   "jawaban": "Lancip"
+  },
+  {
+   "babKunci": "k3b4",
+   "kelas": 3,
+   "q": "Sudut pada jarum jam pukul 04.00 adalah sudut ...",
+   "pilihan": [
+    "Tumpul",
+    "Lancip",
+    "Siku-siku",
+    "Lurus"
+   ],
+   "jawaban": "Tumpul"
+  },
+  {
+   "babKunci": "k3b4",
+   "kelas": 3,
+   "q": "Semua sudut pada persegi berbentuk sudut ...",
+   "pilihan": [
+    "Lancip",
+    "Siku-siku",
+    "Tumpul",
+    "Lengkung"
+   ],
+   "jawaban": "Siku-siku"
+  },
+  {
+   "babKunci": "k3b4",
+   "kelas": 3,
+   "q": "Dua garis lurus yang tidak pernah berpotongan disebut garis ...",
+   "pilihan": [
+    "Tegak lurus",
+    "Berpotongan",
+    "Sejajar",
+    "Lengkung"
+   ],
+   "jawaban": "Sejajar"
+  },
+  {
+   "babKunci": "k3b4",
+   "kelas": 3,
+   "q": "Dua sisi persegi yang bertemu di pojok saling ...",
+   "pilihan": [
+    "Tegak lurus",
+    "Sejajar",
+    "Lengkung",
+    "Berimpit"
+   ],
+   "jawaban": "Tegak lurus"
+  },
+  {
+   "babKunci": "k3b4",
+   "kelas": 3,
+   "q": "Bangun dengan 4 sisi sama panjang dan 4 sudut siku-siku adalah ...",
+   "pilihan": [
+    "Segitiga",
+    "Persegi panjang",
+    "Lingkaran",
+    "Persegi"
+   ],
+   "jawaban": "Persegi"
+  },
+  {
+   "babKunci": "k3b5",
+   "kelas": 3,
+   "q": "Tabel buah: Apel 8, Mangga 12, Jeruk 6. Buah paling banyak adalah ...",
+   "pilihan": [
+    "Apel",
+    "Jeruk",
+    "Mangga",
+    "Pisang"
+   ],
+   "jawaban": "Mangga"
+  },
+  {
+   "babKunci": "k3b5",
+   "kelas": 3,
+   "q": "Tabel hobi: Bola 10, Lari 5, Renang 8. Hobi paling sedikit adalah ...",
+   "pilihan": [
+    "Bola",
+    "Lari",
+    "Renang",
+    "Baca"
+   ],
+   "jawaban": "Lari"
+  },
+  {
+   "babKunci": "k3b5",
+   "kelas": 3,
+   "q": "Satu ikat turus yang dicoret miring bernilai ...",
+   "pilihan": [
+    "4",
+    "6",
+    "10",
+    "5"
+   ],
+   "jawaban": "5"
+  },
+  {
+   "babKunci": "k3b5",
+   "kelas": 3,
+   "q": "Data nilai: 7, 8, 7, 9, 7, 8. Banyak angka 7 ada ...",
+   "pilihan": [
+    "3",
+    "2",
+    "4",
+    "7"
+   ],
+   "jawaban": "3"
+  },
+  {
+   "babKunci": "k3b5",
+   "kelas": 3,
+   "q": "Tabel warna: Merah 9, Biru 7, Hijau 6. Jumlah semua anak ...",
+   "pilihan": [
+    "21",
+    "22",
+    "23",
+    "16"
+   ],
+   "jawaban": "22"
+  },
+  {
+   "babKunci": "k3b5",
+   "kelas": 3,
+   "q": "Tabel buku: Cerita 14, IPA 9, Komik 11. Selisih Cerita dan IPA ...",
+   "pilihan": [
+    "4",
+    "6",
+    "23",
+    "5"
+   ],
+   "jawaban": "5"
+  },
+  {
+   "babKunci": "k3b5",
+   "kelas": 3,
+   "q": "Nilai 2 ikat turus lima dan 3 garis satuan adalah ...",
+   "pilihan": [
+    "8",
+    "12",
+    "13",
+    "23"
+   ],
+   "jawaban": "13"
+  },
+  {
+   "babKunci": "k3b5",
+   "kelas": 3,
+   "q": "Tabel hewan: Kucing 12, Ikan 15, Burung 9. Urutan dari terbanyak ...",
+   "pilihan": [
+    "Ikan, Kucing, Burung",
+    "Burung, Kucing, Ikan",
+    "Kucing, Ikan, Burung",
+    "Ikan, Burung, Kucing"
+   ],
+   "jawaban": "Ikan, Kucing, Burung"
+  },
+  {
+   "babKunci": "k3b5",
+   "kelas": 3,
+   "q": "Tabel siswa: Kelas A 24, Kelas B 26, Kelas C 25. Jumlah semua siswa ...",
+   "pilihan": [
+    "74",
+    "76",
+    "75",
+    "65"
+   ],
+   "jawaban": "75"
+  },
+  {
+   "babKunci": "k3b5",
+   "kelas": 3,
+   "q": "Data tinggi (cm): 130, 128, 132, 130, 135. Tinggi yang muncul 2 kali ...",
+   "pilihan": [
+    "128 cm",
+    "130 cm",
+    "132 cm",
+    "135 cm"
+   ],
+   "jawaban": "130 cm"
+  },
+  {
+   "babKunci": "k4b1",
+   "kelas": 4,
+   "q": "Empat ribu dua ratus tujuh belas = ...",
+   "pilihan": [
+    "4.712",
+    "4.271",
+    "4.217",
+    "4.027"
+   ],
+   "jawaban": "4.217"
+  },
+  {
+   "babKunci": "k4b1",
+   "kelas": 4,
+   "q": "Nilai tempat angka 6 pada bilangan 6.485 adalah ...",
+   "pilihan": [
+    "Ribuan",
+    "Ratusan",
+    "Puluhan",
+    "Satuan"
+   ],
+   "jawaban": "Ribuan"
+  },
+  {
+   "babKunci": "k4b1",
+   "kelas": 4,
+   "q": "Bilangan 8.054 dibaca ...",
+   "pilihan": [
+    "Delapan ribu lima ratus empat",
+    "Delapan ribu lima puluh",
+    "Delapan ratus lima puluh empat",
+    "Delapan ribu lima puluh empat"
+   ],
+   "jawaban": "Delapan ribu lima puluh empat"
+  },
+  {
+   "babKunci": "k4b1",
+   "kelas": 4,
+   "q": "Urut dari terbesar: 3.450, 3.540, 3.405",
+   "pilihan": [
+    "3.405, 3.450, 3.540",
+    "3.540, 3.450, 3.405",
+    "3.540, 3.405, 3.450",
+    "3.450, 3.540, 3.405"
+   ],
+   "jawaban": "3.540, 3.450, 3.405"
+  },
+  {
+   "babKunci": "k4b1",
+   "kelas": 4,
+   "q": "2.345 + 1.478 = ...",
+   "pilihan": [
+    "3.823",
+    "3.723",
+    "3.813",
+    "3.923"
+   ],
+   "jawaban": "3.823"
+  },
+  {
+   "babKunci": "k4b1",
+   "kelas": 4,
+   "q": "5.120 - 2.345 = ...",
+   "pilihan": [
+    "2.875",
+    "2.785",
+    "2.775",
+    "3.775"
+   ],
+   "jawaban": "2.775"
+  },
+  {
+   "babKunci": "k4b1",
+   "kelas": 4,
+   "q": "48 x 7 = ...",
+   "pilihan": [
+    "286",
+    "326",
+    "346",
+    "336"
+   ],
+   "jawaban": "336"
+  },
+  {
+   "babKunci": "k4b1",
+   "kelas": 4,
+   "q": "Semua faktor dari bilangan 18 adalah ...",
+   "pilihan": [
+    "1, 2, 3, 6, 18",
+    "1, 2, 3, 6, 9, 18",
+    "1, 2, 4, 9, 18",
+    "2, 3, 6, 9, 18"
+   ],
+   "jawaban": "1, 2, 3, 6, 9, 18"
+  },
+  {
+   "babKunci": "k4b1",
+   "kelas": 4,
+   "q": "Kelipatan 6 yang terletak di antara 20 dan 40 adalah ...",
+   "pilihan": [
+    "24, 30, 38",
+    "18, 24, 30, 36",
+    "24, 30, 36",
+    "24, 32, 36"
+   ],
+   "jawaban": "24, 30, 36"
+  },
+  {
+   "babKunci": "k4b1",
+   "kelas": 4,
+   "q": "Budi membeli 4 buku seharga Rp2.250 per buku. Total uang yang harus dibayar Budi adalah ...",
+   "pilihan": [
+    "Rp9.000",
+    "Rp8.800",
+    "Rp9.250",
+    "Rp8.500"
+   ],
+   "jawaban": "Rp9.000"
+  },
+  {
+   "babKunci": "k4b2",
+   "kelas": 4,
+   "q": "Manakah pecahan yang nilainya paling besar?",
+   "pilihan": [
+    "1/6",
+    "1/3",
+    "1/8",
+    "1/5"
+   ],
+   "jawaban": "1/3"
+  },
+  {
+   "babKunci": "k4b2",
+   "kelas": 4,
+   "q": "Urut dari terkecil: 5/8, 2/8, 7/8",
+   "pilihan": [
+    "7/8, 5/8, 2/8",
+    "2/8, 7/8, 5/8",
+    "5/8, 2/8, 7/8",
+    "2/8, 5/8, 7/8"
+   ],
+   "jawaban": "2/8, 5/8, 7/8"
+  },
+  {
+   "babKunci": "k4b2",
+   "kelas": 4,
+   "q": "Pecahan yang senilai dengan 1/2 adalah ...",
+   "pilihan": [
+    "3/6",
+    "2/5",
+    "3/4",
+    "1/4"
+   ],
+   "jawaban": "3/6"
+  },
+  {
+   "babKunci": "k4b2",
+   "kelas": 4,
+   "q": "Bentuk desimal dari pecahan 7/10 adalah ...",
+   "pilihan": [
+    "7,0",
+    "0,07",
+    "0,7",
+    "7,1"
+   ],
+   "jawaban": "0,7"
+  },
+  {
+   "babKunci": "k4b2",
+   "kelas": 4,
+   "q": "Bentuk pecahan biasa dari 0,25 adalah ...",
+   "pilihan": [
+    "25/10",
+    "2/5",
+    "5/100",
+    "25/100"
+   ],
+   "jawaban": "25/100"
+  },
+  {
+   "babKunci": "k4b2",
+   "kelas": 4,
+   "q": "Bentuk persen dari 0,45 adalah ...",
+   "pilihan": [
+    "4,5%",
+    "45%",
+    "450%",
+    "0,45%"
+   ],
+   "jawaban": "45%"
+  },
+  {
+   "babKunci": "k4b2",
+   "kelas": 4,
+   "q": "Pecahan 3/4 senilai dengan .../12. Angka yang tepat untuk mengisi titik-titik adalah ...",
+   "pilihan": [
+    "9",
+    "6",
+    "8",
+    "10"
+   ],
+   "jawaban": "9"
+  },
+  {
+   "babKunci": "k4b2",
+   "kelas": 4,
+   "q": "Bentuk persen dari pecahan 3/5 adalah ...",
+   "pilihan": [
+    "35%",
+    "30%",
+    "60%",
+    "75%"
+   ],
+   "jawaban": "60%"
+  },
+  {
+   "babKunci": "k4b2",
+   "kelas": 4,
+   "q": "Urut dari terbesar: 1/2, 1/5, 1/3, 1/4",
+   "pilihan": [
+    "1/5, 1/4, 1/3, 1/2",
+    "1/2, 1/3, 1/4, 1/5",
+    "1/2, 1/4, 1/3, 1/5",
+    "1/3, 1/2, 1/4, 1/5"
+   ],
+   "jawaban": "1/2, 1/3, 1/4, 1/5"
+  },
+  {
+   "babKunci": "k4b2",
+   "kelas": 4,
+   "q": "Sari memotong kue menjadi 10 bagian sama besar dan memakan 4 potong. Bagian yang dimakan dalam desimal adalah ...",
+   "pilihan": [
+    "0,04",
+    "4,1",
+    "0,6",
+    "0,4"
+   ],
+   "jawaban": "0,4"
+  },
+  {
+   "babKunci": "k4b3",
+   "kelas": 4,
+   "q": "Bilangan berikutnya dari pola 4, 8, 12, 16, ... adalah ...",
+   "pilihan": [
+    "20",
+    "18",
+    "22",
+    "24"
+   ],
+   "jawaban": "20"
+  },
+  {
+   "babKunci": "k4b3",
+   "kelas": 4,
+   "q": "Bilangan berikutnya dari pola 35, 30, 25, 20, ... adalah ...",
+   "pilihan": [
+    "10",
+    "16",
+    "15",
+    "14"
+   ],
+   "jawaban": "15"
+  },
+  {
+   "babKunci": "k4b3",
+   "kelas": 4,
+   "q": "Pola gambar kotak: susunan ke-1 ada 2 kotak, ke-2 ada 4 kotak, ke-3 ada 6 kotak. Banyak kotak pada susunan ke-4 adalah ...",
+   "pilihan": [
+    "7 kotak",
+    "8 kotak",
+    "9 kotak",
+    "10 kotak"
+   ],
+   "jawaban": "8 kotak"
+  },
+  {
+   "babKunci": "k4b3",
+   "kelas": 4,
+   "q": "Bilangan yang tepat untuk melengkapi pola 7, 13, ..., 25, 31 adalah ...",
+   "pilihan": [
+    "18",
+    "20",
+    "21",
+    "19"
+   ],
+   "jawaban": "19"
+  },
+  {
+   "babKunci": "k4b3",
+   "kelas": 4,
+   "q": "Bilangan yang tepat untuk melengkapi pola 64, 56, ..., 40, 32 adalah ...",
+   "pilihan": [
+    "46",
+    "50",
+    "48",
+    "44"
+   ],
+   "jawaban": "48"
+  },
+  {
+   "babKunci": "k4b3",
+   "kelas": 4,
+   "q": "Pola noktah segitiga: pola ke-1 ada 1 titik, ke-2 ada 3 titik, ke-3 ada 5 titik. Banyak titik pada pola ke-5 adalah ...",
+   "pilihan": [
+    "9 titik",
+    "7 titik",
+    "8 titik",
+    "11 titik"
+   ],
+   "jawaban": "9 titik"
+  },
+  {
+   "babKunci": "k4b3",
+   "kelas": 4,
+   "q": "Aturan pola bilangan 90, 78, 66, 54 adalah ...",
+   "pilihan": [
+    "Ditambah 12",
+    "Dikurangi 12",
+    "Dikurangi 14",
+    "Dikurangi 10"
+   ],
+   "jawaban": "Dikurangi 12"
+  },
+  {
+   "babKunci": "k4b3",
+   "kelas": 4,
+   "q": "Baris ke-1 ada 10 kursi, baris ke-2 ada 14 kursi, baris ke-3 ada 18 kursi. Banyak kursi di baris ke-6 adalah ...",
+   "pilihan": [
+    "22 kursi",
+    "26 kursi",
+    "34 kursi",
+    "30 kursi"
+   ],
+   "jawaban": "30 kursi"
+  },
+  {
+   "babKunci": "k4b3",
+   "kelas": 4,
+   "q": "Pola gambar persegi mengecil: pola ke-1 ada 28 persegi, ke-2 ada 23 persegi, ke-3 ada 18 persegi. Banyak persegi pada pola ke-5 adalah ...",
+   "pilihan": [
+    "8 persegi",
+    "13 persegi",
+    "10 persegi",
+    "3 persegi"
+   ],
+   "jawaban": "8 persegi"
+  },
+  {
+   "babKunci": "k4b3",
+   "kelas": 4,
+   "q": "Dua bilangan berikutnya dari pola 5, 12, 19, 26, ..., ... adalah ...",
+   "pilihan": [
+    "32 dan 39",
+    "33 dan 39",
+    "33 dan 40",
+    "34 dan 41"
+   ],
+   "jawaban": "33 dan 40"
+  },
+  {
+   "babKunci": "k4b4",
+   "kelas": 4,
+   "q": "Satuan baku untuk mengukur luas ruangan kelas adalah ...",
+   "pilihan": [
+    "Liter",
+    "Mililiter",
+    "Kilogram",
+    "Meter persegi"
+   ],
+   "jawaban": "Meter persegi"
+  },
+  {
+   "babKunci": "k4b4",
+   "kelas": 4,
+   "q": "Satuan baku untuk mengukur volume air dalam botol kecil adalah ...",
+   "pilihan": [
+    "Sentimeter",
+    "Mililiter",
+    "Meter persegi",
+    "Gram"
+   ],
+   "jawaban": "Mililiter"
+  },
+  {
+   "babKunci": "k4b4",
+   "kelas": 4,
+   "q": "Permukaan buku ditutupi tepat oleh 12 persegi satuan. Luas permukaan buku itu adalah ...",
+   "pilihan": [
+    "12 persegi satuan",
+    "6 persegi satuan",
+    "24 persegi satuan",
+    "10 persegi satuan"
+   ],
+   "jawaban": "12 persegi satuan"
+  },
+  {
+   "babKunci": "k4b4",
+   "kelas": 4,
+   "q": "3 liter sama dengan ... mililiter.",
+   "pilihan": [
+    "30",
+    "300",
+    "3.000",
+    "30.000"
+   ],
+   "jawaban": "3.000"
+  },
+  {
+   "babKunci": "k4b4",
+   "kelas": 4,
+   "q": "5.000 mililiter sama dengan ... liter.",
+   "pilihan": [
+    "50",
+    "5",
+    "500",
+    "0,5"
+   ],
+   "jawaban": "5"
+  },
+  {
+   "babKunci": "k4b4",
+   "kelas": 4,
+   "q": "Sebuah persegi panjang tersusun dari 4 baris dan 6 kolom persegi satuan. Luasnya adalah ...",
+   "pilihan": [
+    "10 persegi satuan",
+    "20 persegi satuan",
+    "16 persegi satuan",
+    "24 persegi satuan"
+   ],
+   "jawaban": "24 persegi satuan"
+  },
+  {
+   "babKunci": "k4b4",
+   "kelas": 4,
+   "q": "Sebuah ember penuh berisi 2 liter 500 ml air. Volume air dalam ember tersebut adalah ...",
+   "pilihan": [
+    "700 ml",
+    "2.050 ml",
+    "2.500 ml",
+    "250 ml"
+   ],
+   "jawaban": "2.500 ml"
+  },
+  {
+   "babKunci": "k4b4",
+   "kelas": 4,
+   "q": "Sebuah kotak terisi penuh oleh 3 tumpukan balok, tiap tumpukan berisi 8 kubus satuan. Volume kotak itu adalah ...",
+   "pilihan": [
+    "24 kubus satuan",
+    "11 kubus satuan",
+    "16 kubus satuan",
+    "32 kubus satuan"
+   ],
+   "jawaban": "24 kubus satuan"
+  },
+  {
+   "babKunci": "k4b4",
+   "kelas": 4,
+   "q": "Rina menuang 3 gelas air masing-masing 250 ml ke dalam teko. Total air di dalam teko adalah ...",
+   "pilihan": [
+    "500 ml",
+    "650 ml",
+    "1.000 ml",
+    "750 ml"
+   ],
+   "jawaban": "750 ml"
+  },
+  {
+   "babKunci": "k4b4",
+   "kelas": 4,
+   "q": "Sebuah galon berisi 4 liter air. Sebanyak 1.500 ml digunakan untuk memasak, sehingga sisa air di galon adalah ...",
+   "pilihan": [
+    "3.500 ml",
+    "2.500 ml",
+    "2.000 ml",
+    "1.500 ml"
+   ],
+   "jawaban": "2.500 ml"
+  },
+  {
+   "babKunci": "k4b5",
+   "kelas": 4,
+   "q": "Segitiga yang ketiga sisinya sama panjang disebut segitiga ...",
+   "pilihan": [
+    "Sama kaki",
+    "Sembarang",
+    "Sama sisi",
+    "Siku-siku"
+   ],
+   "jawaban": "Sama sisi"
+  },
+  {
+   "babKunci": "k4b5",
+   "kelas": 4,
+   "q": "Bangun segi empat yang keempat sisinya sama panjang dan keempat sudutnya siku-siku adalah ...",
+   "pilihan": [
+    "Persegi",
+    "Persegi panjang",
+    "Trapesium",
+    "Layang-layang"
+   ],
+   "jawaban": "Persegi"
+  },
+  {
+   "babKunci": "k4b5",
+   "kelas": 4,
+   "q": "Segitiga yang memiliki dua sisi sama panjang disebut segitiga ...",
+   "pilihan": [
+    "Sama sisi",
+    "Sama kaki",
+    "Sembarang",
+    "Tumpul"
+   ],
+   "jawaban": "Sama kaki"
+  },
+  {
+   "babKunci": "k4b5",
+   "kelas": 4,
+   "q": "Bangun segi empat yang hanya memiliki sepasang sisi sejajar adalah ...",
+   "pilihan": [
+    "Persegi",
+    "Jajargenjang",
+    "Belah ketupat",
+    "Trapesium"
+   ],
+   "jawaban": "Trapesium"
+  },
+  {
+   "babKunci": "k4b5",
+   "kelas": 4,
+   "q": "Ciri bangun jajargenjang adalah sisi yang berhadapan ...",
+   "pilihan": [
+    "Sejajar dan sama panjang",
+    "Saling tegak lurus",
+    "Tidak sejajar",
+    "Semuanya siku-siku"
+   ],
+   "jawaban": "Sejajar dan sama panjang"
+  },
+  {
+   "babKunci": "k4b5",
+   "kelas": 4,
+   "q": "Bangun segi empat yang keempat sisinya sama panjang, tetapi sudutnya tidak harus siku-siku adalah ...",
+   "pilihan": [
+    "Persegi panjang",
+    "Trapesium",
+    "Belah ketupat",
+    "Layang-layang"
+   ],
+   "jawaban": "Belah ketupat"
+  },
+  {
+   "babKunci": "k4b5",
+   "kelas": 4,
+   "q": "Layang-layang memiliki ... pasang sisi berdekatan yang sama panjang.",
+   "pilihan": [
+    "Satu",
+    "Dua",
+    "Tiga",
+    "Empat"
+   ],
+   "jawaban": "Dua"
+  },
+  {
+   "babKunci": "k4b5",
+   "kelas": 4,
+   "q": "Jika sebuah persegi panjang dipotong tepat mengikuti salah satu diagonalnya, terbentuk dua bangun ...",
+   "pilihan": [
+    "Persegi",
+    "Trapesium",
+    "Segitiga sama sisi",
+    "Segitiga siku-siku"
+   ],
+   "jawaban": "Segitiga siku-siku"
+  },
+  {
+   "babKunci": "k4b5",
+   "kelas": 4,
+   "q": "Dua segitiga sama kaki yang sama ukuran digabungkan pada alasnya membentuk bangun ...",
+   "pilihan": [
+    "Trapesium",
+    "Persegi panjang",
+    "Belah ketupat",
+    "Segitiga sama sisi"
+   ],
+   "jawaban": "Belah ketupat"
+  },
+  {
+   "babKunci": "k4b5",
+   "kelas": 4,
+   "q": "Sebuah segi enam beraturan dapat diuraikan dari titik pusatnya menjadi 6 bangun ...",
+   "pilihan": [
+    "Segitiga sama sisi",
+    "Persegi",
+    "Trapesium",
+    "Persegi panjang"
+   ],
+   "jawaban": "Segitiga sama sisi"
+  },
+  {
+   "babKunci": "k4b6",
+   "kelas": 4,
+   "q": "Pada piktogram, 1 gambar buku mewakili 2 buku. Jika ada 5 gambar buku, banyak buku sebenarnya adalah ...",
+   "pilihan": [
+    "7 buku",
+    "10 buku",
+    "5 buku",
+    "12 buku"
+   ],
+   "jawaban": "10 buku"
+  },
+  {
+   "babKunci": "k4b6",
+   "kelas": 4,
+   "q": "Diagram batang hobi siswa: Bola 12, Renang 8, Lari 15, Catur 6. Hobi yang paling banyak diminati adalah ...",
+   "pilihan": [
+    "Bola",
+    "Renang",
+    "Catur",
+    "Lari"
+   ],
+   "jawaban": "Lari"
+  },
+  {
+   "babKunci": "k4b6",
+   "kelas": 4,
+   "q": "Pada piktogram, 1 gambar apel mewakili 5 buah. Untuk menunjukkan 20 apel, dibutuhkan ...",
+   "pilihan": [
+    "2 gambar apel",
+    "5 gambar apel",
+    "4 gambar apel",
+    "15 gambar apel"
+   ],
+   "jawaban": "4 gambar apel"
+  },
+  {
+   "babKunci": "k4b6",
+   "kelas": 4,
+   "q": "Diagram batang panen mangga (kg): Senin 20, Selasa 35, Rabu 25, Kamis 30. Panen paling sedikit terjadi pada hari ...",
+   "pilihan": [
+    "Senin",
+    "Selasa",
+    "Rabu",
+    "Kamis"
+   ],
+   "jawaban": "Senin"
+  },
+  {
+   "babKunci": "k4b6",
+   "kelas": 4,
+   "q": "Diagram batang pengunjung perpustakaan: 4A = 18, 4B = 24, 4C = 20 siswa. Selisih pengunjung terbanyak dan tersedikit adalah ...",
+   "pilihan": [
+    "4 siswa",
+    "2 siswa",
+    "6 siswa",
+    "8 siswa"
+   ],
+   "jawaban": "6 siswa"
+  },
+  {
+   "babKunci": "k4b6",
+   "kelas": 4,
+   "q": "Pada piktogram, 1 gambar bintang mewakili 4 siswa. Kelas A ada 6 bintang dan Kelas B ada 4 bintang. Jumlah siswa kedua kelas adalah ...",
+   "pilihan": [
+    "10 siswa",
+    "40 siswa",
+    "24 siswa",
+    "36 siswa"
+   ],
+   "jawaban": "40 siswa"
+  },
+  {
+   "babKunci": "k4b6",
+   "kelas": 4,
+   "q": "Diagram batang tinggi batang menunjukkan jumlah buah: Jeruk 15, Apel 20, Salak 10, Mangga 25. Jumlah seluruh buah adalah ...",
+   "pilihan": [
+    "70 buah",
+    "60 buah",
+    "65 buah",
+    "75 buah"
+   ],
+   "jawaban": "70 buah"
+  },
+  {
+   "babKunci": "k4b6",
+   "kelas": 4,
+   "q": "Satu gambar utuh mewakili 10 mobil dan setengah gambar mewakili 5 mobil. Jika ada 3 gambar utuh dan 1 setengah gambar, totalnya ...",
+   "pilihan": [
+    "30 mobil",
+    "40 mobil",
+    "25 mobil",
+    "35 mobil"
+   ],
+   "jawaban": "35 mobil"
+  },
+  {
+   "babKunci": "k4b6",
+   "kelas": 4,
+   "q": "Diagram batang penjualan kue: Donat 30, Bolu 25, Lemper 40, Pastel 25. Jumlah penjualan dua kue yang laku sama banyak adalah ...",
+   "pilihan": [
+    "25 kue",
+    "50 kue",
+    "55 kue",
+    "65 kue"
+   ],
+   "jawaban": "50 kue"
+  },
+  {
+   "babKunci": "k4b6",
+   "kelas": 4,
+   "q": "Sumbu tegak diagram batang memakai kelipatan 10 (0, 10, 20, 30). Jika tinggi batang tepat di tengah antara 20 dan 30, nilainya adalah ...",
+   "pilihan": [
+    "22",
+    "24",
+    "25",
+    "28"
+   ],
+   "jawaban": "25"
+  },
+  {
+   "babKunci": "k5b1",
+   "kelas": 5,
+   "q": "Tujuh puluh lima ribu empat ratus dua = ...",
+   "pilihan": [
+    "75.420",
+    "75.402",
+    "75.042",
+    "74.502"
+   ],
+   "jawaban": "75.402"
+  },
+  {
+   "babKunci": "k5b1",
+   "kelas": 5,
+   "q": "Bilangan 60.405 dibaca ...",
+   "pilihan": [
+    "Enam puluh ribu empat ratus lima",
+    "Enam puluh ribu empat puluh lima",
+    "Enam ribu empat ratus lima",
+    "Enam puluh empat ribu lima"
+   ],
+   "jawaban": "Enam puluh ribu empat ratus lima"
+  },
+  {
+   "babKunci": "k5b1",
+   "kelas": 5,
+   "q": "Nilai angka 8 pada bilangan 84.325 adalah ...",
+   "pilihan": [
+    "800",
+    "8.000",
+    "80.000",
+    "80"
+   ],
+   "jawaban": "80.000"
+  },
+  {
+   "babKunci": "k5b1",
+   "kelas": 5,
+   "q": "Urut dari terkecil: 64.500, 64.050, 65.400",
+   "pilihan": [
+    "64.500, 64.050, 65.400",
+    "65.400, 64.500, 64.050",
+    "64.050, 65.400, 64.500",
+    "64.050, 64.500, 65.400"
+   ],
+   "jawaban": "64.050, 64.500, 65.400"
+  },
+  {
+   "babKunci": "k5b1",
+   "kelas": 5,
+   "q": "Bilangan 53.709 dapat diuraikan menjadi ...",
+   "pilihan": [
+    "50.000 + 3.000 + 700 + 9",
+    "50.000 + 3.000 + 70 + 9",
+    "5.000 + 300 + 70 + 9",
+    "50.000 + 300 + 700 + 9"
+   ],
+   "jawaban": "50.000 + 3.000 + 700 + 9"
+  },
+  {
+   "babKunci": "k5b1",
+   "kelas": 5,
+   "q": "34.650 + 28.475 = ...",
+   "pilihan": [
+    "62.125",
+    "63.025",
+    "63.125",
+    "64.125"
+   ],
+   "jawaban": "63.125"
+  },
+  {
+   "babKunci": "k5b1",
+   "kelas": 5,
+   "q": "72.400 - 38.650 = ...",
+   "pilihan": [
+    "34.750",
+    "33.750",
+    "33.850",
+    "43.750"
+   ],
+   "jawaban": "33.750"
+  },
+  {
+   "babKunci": "k5b1",
+   "kelas": 5,
+   "q": "2.450 x 32 = ...",
+   "pilihan": [
+    "76.400",
+    "78.200",
+    "79.400",
+    "78.400"
+   ],
+   "jawaban": "78.400"
+  },
+  {
+   "babKunci": "k5b1",
+   "kelas": 5,
+   "q": "84.600 : 12 = ...",
+   "pilihan": [
+    "7.050",
+    "7.500",
+    "705",
+    "6.950"
+   ],
+   "jawaban": "7.050"
+  },
+  {
+   "babKunci": "k5b1",
+   "kelas": 5,
+   "q": "Sari membeli 3 buku seharga Rp14.500 per buku dan membayar dengan Rp50.000. Uang kembalian Sari adalah ...",
+   "pilihan": [
+    "Rp7.500",
+    "Rp6.500",
+    "Rp5.500",
+    "Rp16.500"
+   ],
+   "jawaban": "Rp6.500"
+  },
+  {
+   "babKunci": "k5b2",
+   "kelas": 5,
+   "q": "Empat kelipatan pertama dari bilangan 7 adalah ...",
+   "pilihan": [
+    "7, 14, 21, 28",
+    "7, 14, 20, 28",
+    "1, 7, 14, 21",
+    "7, 15, 21, 28"
+   ],
+   "jawaban": "7, 14, 21, 28"
+  },
+  {
+   "babKunci": "k5b2",
+   "kelas": 5,
+   "q": "Manakah bilangan berikut yang termasuk bilangan prima?",
+   "pilihan": [
+    "15",
+    "21",
+    "19",
+    "27"
+   ],
+   "jawaban": "19"
+  },
+  {
+   "babKunci": "k5b2",
+   "kelas": 5,
+   "q": "Faktor persekutuan dari 12 dan 18 adalah ...",
+   "pilihan": [
+    "1, 2, 3, 4",
+    "1, 2, 3, 6",
+    "1, 2, 6, 9",
+    "2, 3, 6, 12"
+   ],
+   "jawaban": "1, 2, 3, 6"
+  },
+  {
+   "babKunci": "k5b2",
+   "kelas": 5,
+   "q": "Faktorisasi prima dari 36 adalah ...",
+   "pilihan": [
+    "2 x 3²",
+    "2² x 3",
+    "2³ x 3",
+    "2² x 3²"
+   ],
+   "jawaban": "2² x 3²"
+  },
+  {
+   "babKunci": "k5b2",
+   "kelas": 5,
+   "q": "KPK dari 12 dan 15 adalah ...",
+   "pilihan": [
+    "30",
+    "60",
+    "45",
+    "90"
+   ],
+   "jawaban": "60"
+  },
+  {
+   "babKunci": "k5b2",
+   "kelas": 5,
+   "q": "FPB dari 24 dan 36 adalah ...",
+   "pilihan": [
+    "12",
+    "6",
+    "18",
+    "72"
+   ],
+   "jawaban": "12"
+  },
+  {
+   "babKunci": "k5b2",
+   "kelas": 5,
+   "q": "KPK dari 6, 8, dan 12 adalah ...",
+   "pilihan": [
+    "18",
+    "36",
+    "48",
+    "24"
+   ],
+   "jawaban": "24"
+  },
+  {
+   "babKunci": "k5b2",
+   "kelas": 5,
+   "q": "FPB dari 28, 42, dan 56 adalah ...",
+   "pilihan": [
+    "7",
+    "21",
+    "14",
+    "28"
+   ],
+   "jawaban": "14"
+  },
+  {
+   "babKunci": "k5b2",
+   "kelas": 5,
+   "q": "Lampu A menyala tiap 6 detik dan lampu B tiap 8 detik. Jika menyala bersama sekarang, keduanya menyala bersama lagi setelah ...",
+   "pilihan": [
+    "24 detik",
+    "14 detik",
+    "48 detik",
+    "18 detik"
+   ],
+   "jawaban": "24 detik"
+  },
+  {
+   "babKunci": "k5b2",
+   "kelas": 5,
+   "q": "Ibu membagi 30 apel dan 45 jeruk ke dalam kantong sama banyak. Jumlah kantong terbanyak yang bisa dibuat adalah ...",
+   "pilihan": [
+    "5 kantong",
+    "10 kantong",
+    "15 kantong",
+    "30 kantong"
+   ],
+   "jawaban": "15 kantong"
+  },
+  {
+   "babKunci": "k5b3",
+   "kelas": 5,
+   "q": "Bentuk pecahan paling sederhana dari 6/8 adalah ...",
+   "pilihan": [
+    "2/4",
+    "3/4",
+    "2/3",
+    "1/2"
+   ],
+   "jawaban": "3/4"
+  },
+  {
+   "babKunci": "k5b3",
+   "kelas": 5,
+   "q": "Bentuk pecahan biasa dari 2 1/3 adalah ...",
+   "pilihan": [
+    "5/3",
+    "6/3",
+    "7/3",
+    "8/3"
+   ],
+   "jawaban": "7/3"
+  },
+  {
+   "babKunci": "k5b3",
+   "kelas": 5,
+   "q": "2/7 + 3/7 = ...",
+   "pilihan": [
+    "5/7",
+    "5/14",
+    "6/7",
+    "1/7"
+   ],
+   "jawaban": "5/7"
+  },
+  {
+   "babKunci": "k5b3",
+   "kelas": 5,
+   "q": "Urut dari terkecil: 1/2, 2/3, 3/5",
+   "pilihan": [
+    "1/2, 2/3, 3/5",
+    "3/5, 1/2, 2/3",
+    "2/3, 3/5, 1/2",
+    "1/2, 3/5, 2/3"
+   ],
+   "jawaban": "1/2, 3/5, 2/3"
+  },
+  {
+   "babKunci": "k5b3",
+   "kelas": 5,
+   "q": "1/3 + 1/4 = ...",
+   "pilihan": [
+    "2/7",
+    "5/12",
+    "7/12",
+    "2/12"
+   ],
+   "jawaban": "7/12"
+  },
+  {
+   "babKunci": "k5b3",
+   "kelas": 5,
+   "q": "3/4 - 2/5 = ...",
+   "pilihan": [
+    "7/20",
+    "1/5",
+    "11/20",
+    "3/20"
+   ],
+   "jawaban": "7/20"
+  },
+  {
+   "babKunci": "k5b3",
+   "kelas": 5,
+   "q": "1 1/2 + 2 1/4 = ...",
+   "pilihan": [
+    "3 1/2",
+    "3 3/4",
+    "3 2/6",
+    "4 1/4"
+   ],
+   "jawaban": "3 3/4"
+  },
+  {
+   "babKunci": "k5b3",
+   "kelas": 5,
+   "q": "3 1/4 - 1 1/2 = ...",
+   "pilihan": [
+    "2 1/4",
+    "1 1/4",
+    "2 3/4",
+    "1 3/4"
+   ],
+   "jawaban": "1 3/4"
+  },
+  {
+   "babKunci": "k5b3",
+   "kelas": 5,
+   "q": "Ibu membeli 2 1/3 kg gula, lalu memakai 5/6 kg untuk membuat sirop. Sisa gula Ibu adalah ...",
+   "pilihan": [
+    "1 1/2 kg",
+    "1 1/3 kg",
+    "1 2/3 kg",
+    "2 1/6 kg"
+   ],
+   "jawaban": "1 1/2 kg"
+  },
+  {
+   "babKunci": "k5b3",
+   "kelas": 5,
+   "q": "5/6 + 1/3 - 1/2 = ...",
+   "pilihan": [
+    "1/3",
+    "2/3",
+    "1/2",
+    "5/6"
+   ],
+   "jawaban": "2/3"
+  },
+  {
+   "babKunci": "k5b4",
+   "kelas": 5,
+   "q": "Keliling persegi dengan panjang sisi 9 cm adalah ...",
+   "pilihan": [
+    "18 cm",
+    "27 cm",
+    "36 cm",
+    "81 cm"
+   ],
+   "jawaban": "36 cm"
+  },
+  {
+   "babKunci": "k5b4",
+   "kelas": 5,
+   "q": "Keliling segitiga sama sisi yang panjang sisinya 14 cm adalah ...",
+   "pilihan": [
+    "42 cm",
+    "28 cm",
+    "56 cm",
+    "38 cm"
+   ],
+   "jawaban": "42 cm"
+  },
+  {
+   "babKunci": "k5b4",
+   "kelas": 5,
+   "q": "Persegi panjang berukuran panjang 15 cm dan lebar 8 cm. Kelilingnya adalah ...",
+   "pilihan": [
+    "23 cm",
+    "38 cm",
+    "120 cm",
+    "46 cm"
+   ],
+   "jawaban": "46 cm"
+  },
+  {
+   "babKunci": "k5b4",
+   "kelas": 5,
+   "q": "Sebuah segitiga memiliki sisi 7 cm, 11 cm, dan 13 cm. Keliling segitiga tersebut adalah ...",
+   "pilihan": [
+    "29 cm",
+    "31 cm",
+    "30 cm",
+    "32 cm"
+   ],
+   "jawaban": "31 cm"
+  },
+  {
+   "babKunci": "k5b4",
+   "kelas": 5,
+   "q": "Keliling belah ketupat yang panjang sisinya 16 cm adalah ...",
+   "pilihan": [
+    "64 cm",
+    "32 cm",
+    "48 cm",
+    "54 cm"
+   ],
+   "jawaban": "64 cm"
+  },
+  {
+   "babKunci": "k5b4",
+   "kelas": 5,
+   "q": "Trapesium sama kaki memiliki sisi sejajar 12 cm dan 20 cm serta sisi miring 8 cm. Kelilingnya adalah ...",
+   "pilihan": [
+    "40 cm",
+    "56 cm",
+    "48 cm",
+    "44 cm"
+   ],
+   "jawaban": "48 cm"
+  },
+  {
+   "babKunci": "k5b4",
+   "kelas": 5,
+   "q": "Keliling sebuah persegi adalah 52 cm. Panjang setiap sisinya adalah ...",
+   "pilihan": [
+    "12 cm",
+    "13 cm",
+    "14 cm",
+    "26 cm"
+   ],
+   "jawaban": "13 cm"
+  },
+  {
+   "babKunci": "k5b4",
+   "kelas": 5,
+   "q": "Keliling persegi panjang 60 cm dan panjangnya 18 cm. Lebar persegi panjang itu adalah ...",
+   "pilihan": [
+    "24 cm",
+    "14 cm",
+    "16 cm",
+    "12 cm"
+   ],
+   "jawaban": "12 cm"
+  },
+  {
+   "babKunci": "k5b4",
+   "kelas": 5,
+   "q": "Keliling segi enam beraturan dengan panjang sisi 15 cm adalah ...",
+   "pilihan": [
+    "75 cm",
+    "90 cm",
+    "85 cm",
+    "105 cm"
+   ],
+   "jawaban": "90 cm"
+  },
+  {
+   "babKunci": "k5b4",
+   "kelas": 5,
+   "q": "Budi berlari mengelilingi lapangan persegi panjang 40 m x 25 m sebanyak 2 putaran. Jarak yang ditempuh Budi adalah ...",
+   "pilihan": [
+    "260 m",
+    "130 m",
+    "230 m",
+    "320 m"
+   ],
+   "jawaban": "260 m"
+  },
+  {
+   "babKunci": "k5b5",
+   "kelas": 5,
+   "q": "Luas persegi dengan panjang sisi 11 cm adalah ...",
+   "pilihan": [
+    "44 cm²",
+    "110 cm²",
+    "121 cm²",
+    "111 cm²"
+   ],
+   "jawaban": "121 cm²"
+  },
+  {
+   "babKunci": "k5b5",
+   "kelas": 5,
+   "q": "Luas persegi panjang dengan panjang 14 cm dan lebar 6 cm adalah ...",
+   "pilihan": [
+    "84 cm²",
+    "40 cm²",
+    "74 cm²",
+    "94 cm²"
+   ],
+   "jawaban": "84 cm²"
+  },
+  {
+   "babKunci": "k5b5",
+   "kelas": 5,
+   "q": "Luas segitiga dengan alas 12 cm dan tinggi 7 cm adalah ...",
+   "pilihan": [
+    "84 cm²",
+    "38 cm²",
+    "19 cm²",
+    "42 cm²"
+   ],
+   "jawaban": "42 cm²"
+  },
+  {
+   "babKunci": "k5b5",
+   "kelas": 5,
+   "q": "Luas jajargenjang dengan alas 15 cm dan tinggi 8 cm adalah ...",
+   "pilihan": [
+    "60 cm²",
+    "120 cm²",
+    "46 cm²",
+    "110 cm²"
+   ],
+   "jawaban": "120 cm²"
+  },
+  {
+   "babKunci": "k5b5",
+   "kelas": 5,
+   "q": "Belah ketupat memiliki diagonal 10 cm dan 14 cm. Luasnya adalah ...",
+   "pilihan": [
+    "140 cm²",
+    "48 cm²",
+    "70 cm²",
+    "60 cm²"
+   ],
+   "jawaban": "70 cm²"
+  },
+  {
+   "babKunci": "k5b5",
+   "kelas": 5,
+   "q": "Layang-layang memiliki panjang diagonal 12 cm dan 18 cm. Luas layang-layang tersebut adalah ...",
+   "pilihan": [
+    "108 cm²",
+    "216 cm²",
+    "96 cm²",
+    "118 cm²"
+   ],
+   "jawaban": "108 cm²"
+  },
+  {
+   "babKunci": "k5b5",
+   "kelas": 5,
+   "q": "Trapesium memiliki sisi sejajar 10 cm dan 16 cm serta tinggi 8 cm. Luasnya adalah ...",
+   "pilihan": [
+    "208 cm²",
+    "104 cm²",
+    "96 cm²",
+    "112 cm²"
+   ],
+   "jawaban": "104 cm²"
+  },
+  {
+   "babKunci": "k5b5",
+   "kelas": 5,
+   "q": "Luas sebuah segitiga 54 cm² dan alasnya 12 cm. Tinggi segitiga tersebut adalah ...",
+   "pilihan": [
+    "4,5 cm",
+    "8 cm",
+    "10 cm",
+    "9 cm"
+   ],
+   "jawaban": "9 cm"
+  },
+  {
+   "babKunci": "k5b5",
+   "kelas": 5,
+   "q": "Luas kebun berbentuk persegi adalah 144 m². Panjang sisi kebun tersebut adalah ...",
+   "pilihan": [
+    "12 m",
+    "14 m",
+    "36 m",
+    "11 m"
+   ],
+   "jawaban": "12 m"
+  },
+  {
+   "babKunci": "k5b5",
+   "kelas": 5,
+   "q": "Persegi sisi 10 cm ditempel segitiga beralas 10 cm dan tinggi 6 cm di satu sisinya. Luas gabungannya adalah ...",
+   "pilihan": [
+    "160 cm²",
+    "130 cm²",
+    "120 cm²",
+    "140 cm²"
+   ],
+   "jawaban": "130 cm²"
+  },
+  {
+   "babKunci": "k5b6",
+   "kelas": 5,
+   "q": "Besar sudut siku-siku adalah ...",
+   "pilihan": [
+    "45°",
+    "90°",
+    "180°",
+    "60°"
+   ],
+   "jawaban": "90°"
+  },
+  {
+   "babKunci": "k5b6",
+   "kelas": 5,
+   "q": "Sudut yang besarnya 65° termasuk jenis sudut ...",
+   "pilihan": [
+    "Siku-siku",
+    "Tumpul",
+    "Lurus",
+    "Lancip"
+   ],
+   "jawaban": "Lancip"
+  },
+  {
+   "babKunci": "k5b6",
+   "kelas": 5,
+   "q": "Alat yang digunakan untuk mengukur besar sudut secara tepat adalah ...",
+   "pilihan": [
+    "Busur derajat",
+    "Penggaris lurus",
+    "Jangka",
+    "Meteran"
+   ],
+   "jawaban": "Busur derajat"
+  },
+  {
+   "babKunci": "k5b6",
+   "kelas": 5,
+   "q": "Sudut tumpul memiliki besar sudut antara ...",
+   "pilihan": [
+    "0° dan 90°",
+    "45° dan 90°",
+    "90° dan 180°",
+    "180° dan 360°"
+   ],
+   "jawaban": "90° dan 180°"
+  },
+  {
+   "babKunci": "k5b6",
+   "kelas": 5,
+   "q": "Besar sudut lurus adalah ...",
+   "pilihan": [
+    "180°",
+    "90°",
+    "270°",
+    "360°"
+   ],
+   "jawaban": "180°"
+  },
+  {
+   "babKunci": "k5b6",
+   "kelas": 5,
+   "q": "Besar sudut terkecil yang dibentuk jarum jam pukul 02.00 adalah ...",
+   "pilihan": [
+    "30°",
+    "45°",
+    "60°",
+    "90°"
+   ],
+   "jawaban": "60°"
+  },
+  {
+   "babKunci": "k5b6",
+   "kelas": 5,
+   "q": "Besar sudut terkecil yang dibentuk jarum jam pukul 05.00 adalah ...",
+   "pilihan": [
+    "120°",
+    "150°",
+    "135°",
+    "160°"
+   ],
+   "jawaban": "150°"
+  },
+  {
+   "babKunci": "k5b6",
+   "kelas": 5,
+   "q": "Dua sudut pada sebuah segitiga besarnya 50° dan 65°. Besar sudut ketiganya adalah ...",
+   "pilihan": [
+    "75°",
+    "55°",
+    "60°",
+    "65°"
+   ],
+   "jawaban": "65°"
+  },
+  {
+   "babKunci": "k5b6",
+   "kelas": 5,
+   "q": "Sebuah sudut siku-siku dibagi menjadi dua sudut. Jika salah satunya 35°, besar sudut lainnya adalah ...",
+   "pilihan": [
+    "55°",
+    "45°",
+    "65°",
+    "145°"
+   ],
+   "jawaban": "55°"
+  },
+  {
+   "babKunci": "k5b6",
+   "kelas": 5,
+   "q": "Dua sudut saling berpelurus membentuk 180°. Jika sudut pertama 112°, besar sudut kedua adalah ...",
+   "pilihan": [
+    "78°",
+    "68°",
+    "58°",
+    "62°"
+   ],
+   "jawaban": "68°"
+  },
+  {
+   "babKunci": "k5b7",
+   "kelas": 5,
+   "q": "Besar setiap sudut pada segitiga sama sisi adalah ...",
+   "pilihan": [
+    "60°",
+    "45°",
+    "90°",
+    "30°"
+   ],
+   "jawaban": "60°"
+  },
+  {
+   "babKunci": "k5b7",
+   "kelas": 5,
+   "q": "Segitiga sama kaki memiliki ... pasang sudut yang sama besar.",
+   "pilihan": [
+    "Tiga",
+    "Dua",
+    "Satu",
+    "Empat"
+   ],
+   "jawaban": "Satu"
+  },
+  {
+   "babKunci": "k5b7",
+   "kelas": 5,
+   "q": "Persamaan ciri antara persegi dan persegi panjang adalah keduanya memiliki ...",
+   "pilihan": [
+    "4 sisi sama panjang",
+    "4 sudut siku-siku",
+    "Diagonal saling tegak lurus",
+    "Hanya 2 sumbu simetri"
+   ],
+   "jawaban": "4 sudut siku-siku"
+  },
+  {
+   "babKunci": "k5b7",
+   "kelas": 5,
+   "q": "Perbedaan utama persegi dengan belah ketupat terletak pada ...",
+   "pilihan": [
+    "Banyak sisinya",
+    "Panjang keempat sisinya",
+    "Banyak titik sudutnya",
+    "Besar keempat sudutnya"
+   ],
+   "jawaban": "Besar keempat sudutnya"
+  },
+  {
+   "babKunci": "k5b7",
+   "kelas": 5,
+   "q": "Ciri sudut yang berhadapan pada bangun jajargenjang adalah ...",
+   "pilihan": [
+    "Selalu siku-siku",
+    "Berjumlah 90°",
+    "Sama besar",
+    "Selalu lancip"
+   ],
+   "jawaban": "Sama besar"
+  },
+  {
+   "babKunci": "k5b7",
+   "kelas": 5,
+   "q": "Diagonal yang berpotongan tegak lurus dan sama panjang dimiliki oleh bangun ...",
+   "pilihan": [
+    "Persegi",
+    "Persegi panjang",
+    "Jajargenjang",
+    "Trapesium"
+   ],
+   "jawaban": "Persegi"
+  },
+  {
+   "babKunci": "k5b7",
+   "kelas": 5,
+   "q": "Persamaan antara belah ketupat dan layang-layang adalah kedua diagonalnya saling ...",
+   "pilihan": [
+    "Sama panjang",
+    "Sejajar",
+    "Tidak berpotongan",
+    "Berpotongan tegak lurus"
+   ],
+   "jawaban": "Berpotongan tegak lurus"
+  },
+  {
+   "babKunci": "k5b7",
+   "kelas": 5,
+   "q": "Trapesium siku-siku memiliki ... buah sudut siku-siku.",
+   "pilihan": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "jawaban": "2"
+  },
+  {
+   "babKunci": "k5b7",
+   "kelas": 5,
+   "q": "Bangun segi empat yang memiliki tepat 2 sumbu simetri adalah ...",
+   "pilihan": [
+    "Persegi panjang",
+    "Persegi",
+    "Layang-layang",
+    "Trapesium sama kaki"
+   ],
+   "jawaban": "Persegi panjang"
+  },
+  {
+   "babKunci": "k5b7",
+   "kelas": 5,
+   "q": "Pernyataan yang benar tentang hubungan persegi dan persegi panjang adalah ...",
+   "pilihan": [
+    "Semua persegi panjang adalah persegi",
+    "Keduanya tidak punya sisi sejajar",
+    "Semua persegi adalah persegi panjang",
+    "Diagonal persegi panjang tegak lurus"
+   ],
+   "jawaban": "Semua persegi adalah persegi panjang"
+  },
+  {
+   "babKunci": "k5b8",
+   "kelas": 5,
+   "q": "Data nilai ulangan: 8, 7, 9, 8, 6, 8, 9. Banyak siswa yang mendapat nilai 8 adalah ...",
+   "pilihan": [
+    "2 siswa",
+    "3 siswa",
+    "4 siswa",
+    "5 siswa"
+   ],
+   "jawaban": "3 siswa"
+  },
+  {
+   "babKunci": "k5b8",
+   "kelas": 5,
+   "q": "Data berat badan (kg): 34, 38, 32, 40, 35. Berat badan paling ringan adalah ...",
+   "pilihan": [
+    "32 kg",
+    "34 kg",
+    "35 kg",
+    "40 kg"
+   ],
+   "jawaban": "32 kg"
+  },
+  {
+   "babKunci": "k5b8",
+   "kelas": 5,
+   "q": "Nilai tertinggi kelas 5 adalah 95 dan nilai terendahnya 60. Selisih keduanya adalah ...",
+   "pilihan": [
+    "25",
+    "30",
+    "45",
+    "35"
+   ],
+   "jawaban": "35"
+  },
+  {
+   "babKunci": "k5b8",
+   "kelas": 5,
+   "q": "Pada piktogram, 1 gambar buku mewakili 5 buah. Jika rak A memiliki 7 gambar buku, jumlah bukunya adalah ...",
+   "pilihan": [
+    "12 buah",
+    "30 buah",
+    "35 buah",
+    "40 buah"
+   ],
+   "jawaban": "35 buah"
+  },
+  {
+   "babKunci": "k5b8",
+   "kelas": 5,
+   "q": "Diagram batang pengunjung kantin: Senin 45, Selasa 50, Rabu 40, Kamis 55 orang. Total pengunjung 4 hari itu adalah ...",
+   "pilihan": [
+    "180 orang",
+    "185 orang",
+    "200 orang",
+    "190 orang"
+   ],
+   "jawaban": "190 orang"
+  },
+  {
+   "babKunci": "k5b8",
+   "kelas": 5,
+   "q": "Diagram batang ganda kelas 5A: 14 laki-laki, 16 perempuan; kelas 5B: 15 laki-laki, 13 perempuan. Total siswa laki-laki adalah ...",
+   "pilihan": [
+    "30 siswa",
+    "29 siswa",
+    "28 siswa",
+    "58 siswa"
+   ],
+   "jawaban": "29 siswa"
+  },
+  {
+   "babKunci": "k5b8",
+   "kelas": 5,
+   "q": "Tabel nilai: 60 (3 anak), 70 (6 anak), 80 (8 anak), 90 (5 anak). Banyak anak yang nilainya di atas 70 adalah ...",
+   "pilihan": [
+    "13 anak",
+    "8 anak",
+    "9 anak",
+    "19 anak"
+   ],
+   "jawaban": "13 anak"
+  },
+  {
+   "babKunci": "k5b8",
+   "kelas": 5,
+   "q": "Penjualan roti toko A dan B: Senin A=25, B=30; Selasa A=35, B=20. Selisih total penjualan toko A dan B adalah ...",
+   "pilihan": [
+    "5 roti",
+    "15 roti",
+    "10 roti",
+    "20 roti"
+   ],
+   "jawaban": "10 roti"
+  },
+  {
+   "babKunci": "k5b8",
+   "kelas": 5,
+   "q": "Total siswa kelas 5 ada 32 orang. Hobi bola 12, bulu tangkis 8, renang 7, sisanya catur. Banyak siswa hobi catur adalah ...",
+   "pilihan": [
+    "6 orang",
+    "5 orang",
+    "4 orang",
+    "7 orang"
+   ],
+   "jawaban": "5 orang"
+  },
+  {
+   "babKunci": "k5b8",
+   "kelas": 5,
+   "q": "1 simbol pohon mewakili 10 bibit. Desa Maju menanam 6 simbol dan Desa Jaya 4 simbol. Selisih bibit kedua desa adalah ...",
+   "pilihan": [
+    "20 bibit",
+    "2 bibit",
+    "10 bibit",
+    "100 bibit"
+   ],
+   "jawaban": "20 bibit"
+  },
+  {
+   "babKunci": "k5b9",
+   "kelas": 5,
+   "q": "Tiga ratus empat puluh ribu lima ratus = ...",
+   "pilihan": [
+    "345.000",
+    "304.500",
+    "340.500",
+    "340.050"
+   ],
+   "jawaban": "340.500"
+  },
+  {
+   "babKunci": "k5b9",
+   "kelas": 5,
+   "q": "Bilangan 508.000 dibaca ...",
+   "pilihan": [
+    "Lima ratus delapan ribu",
+    "Lima puluh delapan ribu",
+    "Lima ratus delapan puluh ribu",
+    "Lima juta delapan ribu"
+   ],
+   "jawaban": "Lima ratus delapan ribu"
+  },
+  {
+   "babKunci": "k5b9",
+   "kelas": 5,
+   "q": "Nilai tempat angka 7 pada bilangan 742.650 adalah ...",
+   "pilihan": [
+    "Puluh ribuan",
+    "Ribuan",
+    "Jutaan",
+    "Ratus ribuan"
+   ],
+   "jawaban": "Ratus ribuan"
+  },
+  {
+   "babKunci": "k5b9",
+   "kelas": 5,
+   "q": "Nilai angka 6 pada bilangan 465.200 adalah ...",
+   "pilihan": [
+    "6.000",
+    "60.000",
+    "600.000",
+    "600"
+   ],
+   "jawaban": "60.000"
+  },
+  {
+   "babKunci": "k5b9",
+   "kelas": 5,
+   "q": "Urut dari terbesar: 285.000, 258.000, 280.500",
+   "pilihan": [
+    "285.000, 280.500, 258.000",
+    "285.000, 258.000, 280.500",
+    "258.000, 280.500, 285.000",
+    "280.500, 285.000, 258.000"
+   ],
+   "jawaban": "285.000, 280.500, 258.000"
+  },
+  {
+   "babKunci": "k5b9",
+   "kelas": 5,
+   "q": "345.600 + 278.400 = ...",
+   "pilihan": [
+    "614.000",
+    "623.000",
+    "624.000",
+    "634.000"
+   ],
+   "jawaban": "624.000"
+  },
+  {
+   "babKunci": "k5b9",
+   "kelas": 5,
+   "q": "850.000 - 465.250 = ...",
+   "pilihan": [
+    "394.750",
+    "385.750",
+    "484.750",
+    "384.750"
+   ],
+   "jawaban": "384.750"
+  },
+  {
+   "babKunci": "k5b9",
+   "kelas": 5,
+   "q": "Bilangan yang terbentuk dari 6 ratus ribuan, 4 ribuan, dan 9 ratusan adalah ...",
+   "pilihan": [
+    "640.900",
+    "604.900",
+    "649.000",
+    "604.090"
+   ],
+   "jawaban": "604.900"
+  },
+  {
+   "babKunci": "k5b9",
+   "kelas": 5,
+   "q": "Harga 1 tas Rp125.000. Jika koperasi membeli 6 tas, total harganya adalah ...",
+   "pilihan": [
+    "Rp750.000",
+    "Rp650.000",
+    "Rp725.000",
+    "Rp850.000"
+   ],
+   "jawaban": "Rp750.000"
+  },
+  {
+   "babKunci": "k5b9",
+   "kelas": 5,
+   "q": "Rina menabung Rp450.000 lalu mendapat hadiah Rp275.000. Jika ia membeli sepatu Rp380.000, sisa uang Rina adalah ...",
+   "pilihan": [
+    "Rp355.000",
+    "Rp335.000",
+    "Rp345.000",
+    "Rp445.000"
+   ],
+   "jawaban": "Rp345.000"
+  },
+  {
+   "babKunci": "k6b1",
+   "kelas": 6,
+   "q": "Suhu di puncak gunung 4 derajat di bawah 0°C. Penulisan bilangan bulat yang tepat adalah ...",
+   "pilihan": [
+    "-4°C",
+    "4°C",
+    "0°C",
+    "-40°C"
+   ],
+   "jawaban": "-4°C"
+  },
+  {
+   "babKunci": "k6b1",
+   "kelas": 6,
+   "q": "Urut dari terkecil: -5, 3, -8, 0, 2",
+   "pilihan": [
+    "-5, -8, 0, 2, 3",
+    "-8, -5, 0, 2, 3",
+    "3, 2, 0, -5, -8",
+    "0, 2, 3, -5, -8"
+   ],
+   "jawaban": "-8, -5, 0, 2, 3"
+  },
+  {
+   "babKunci": "k6b1",
+   "kelas": 6,
+   "q": "-7 + 12 = ...",
+   "pilihan": [
+    "-19",
+    "-5",
+    "19",
+    "5"
+   ],
+   "jawaban": "5"
+  },
+  {
+   "babKunci": "k6b1",
+   "kelas": 6,
+   "q": "-9 - (-14) = ...",
+   "pilihan": [
+    "-23",
+    "-5",
+    "5",
+    "23"
+   ],
+   "jawaban": "5"
+  },
+  {
+   "babKunci": "k6b1",
+   "kelas": 6,
+   "q": "-8 x 6 = ...",
+   "pilihan": [
+    "-48",
+    "48",
+    "-42",
+    "-14"
+   ],
+   "jawaban": "-48"
+  },
+  {
+   "babKunci": "k6b1",
+   "kelas": 6,
+   "q": "-72 : (-9) = ...",
+   "pilihan": [
+    "-8",
+    "8",
+    "-9",
+    "9"
+   ],
+   "jawaban": "8"
+  },
+  {
+   "babKunci": "k6b1",
+   "kelas": 6,
+   "q": "Suhu daging di dalam kulkas mula-mula -4°C. Setelah dikeluarkan, suhunya naik 11°C menjadi ...",
+   "pilihan": [
+    "-15°C",
+    "-7°C",
+    "15°C",
+    "7°C"
+   ],
+   "jawaban": "7°C"
+  },
+  {
+   "babKunci": "k6b1",
+   "kelas": 6,
+   "q": "24 + (-6) x 5 = ...",
+   "pilihan": [
+    "90",
+    "-6",
+    "6",
+    "-54"
+   ],
+   "jawaban": "-6"
+  },
+  {
+   "babKunci": "k6b1",
+   "kelas": 6,
+   "q": "-36 : 4 - (-15) = ...",
+   "pilihan": [
+    "6",
+    "-24",
+    "-6",
+    "24"
+   ],
+   "jawaban": "6"
+  },
+  {
+   "babKunci": "k6b1",
+   "kelas": 6,
+   "q": "Lomba: benar 4, salah -2, kosong 0. Rina menjawab 19 benar dan 4 salah. Skornya ...",
+   "pilihan": [
+    "76",
+    "72",
+    "68",
+    "64"
+   ],
+   "jawaban": "68"
+  },
+  {
+   "babKunci": "k6b2",
+   "kelas": 6,
+   "q": "4 x 2/5 = ...",
+   "pilihan": [
+    "6/5",
+    "8/20",
+    "1 3/5",
+    "2 3/5"
+   ],
+   "jawaban": "1 3/5"
+  },
+  {
+   "babKunci": "k6b2",
+   "kelas": 6,
+   "q": "3/4 x 2/3 = ...",
+   "pilihan": [
+    "1/2",
+    "5/7",
+    "6/7",
+    "2/3"
+   ],
+   "jawaban": "1/2"
+  },
+  {
+   "babKunci": "k6b2",
+   "kelas": 6,
+   "q": "6 : 1/2 = ...",
+   "pilihan": [
+    "3",
+    "12",
+    "4",
+    "1/12"
+   ],
+   "jawaban": "12"
+  },
+  {
+   "babKunci": "k6b2",
+   "kelas": 6,
+   "q": "3/5 : 3 = ...",
+   "pilihan": [
+    "9/5",
+    "1/15",
+    "1/3",
+    "1/5"
+   ],
+   "jawaban": "1/5"
+  },
+  {
+   "babKunci": "k6b2",
+   "kelas": 6,
+   "q": "4/9 : 2/3 = ...",
+   "pilihan": [
+    "8/27",
+    "2/3",
+    "3/2",
+    "6/12"
+   ],
+   "jawaban": "2/3"
+  },
+  {
+   "babKunci": "k6b2",
+   "kelas": 6,
+   "q": "1 2/3 x 3/5 = ...",
+   "pilihan": [
+    "1",
+    "1 2/5",
+    "3/5",
+    "5/3"
+   ],
+   "jawaban": "1"
+  },
+  {
+   "babKunci": "k6b2",
+   "kelas": 6,
+   "q": "Ibu memiliki 3/4 liter minyak goreng dan menuangkannya sama banyak ke dalam 3 botol kecil. Isi setiap botol adalah ...",
+   "pilihan": [
+    "1/3 liter",
+    "1/12 liter",
+    "1/4 liter",
+    "2 1/4 liter"
+   ],
+   "jawaban": "1/4 liter"
+  },
+  {
+   "babKunci": "k6b2",
+   "kelas": 6,
+   "q": "2 1/2 : 1 1/4 = ...",
+   "pilihan": [
+    "1 1/2",
+    "2 1/2",
+    "1/2",
+    "2"
+   ],
+   "jawaban": "2"
+  },
+  {
+   "babKunci": "k6b2",
+   "kelas": 6,
+   "q": "3/4 + 1/2 x 2/3 = ...",
+   "pilihan": [
+    "1 1/12",
+    "5/6",
+    "1 1/6",
+    "11/12"
+   ],
+   "jawaban": "1 1/12"
+  },
+  {
+   "babKunci": "k6b2",
+   "kelas": 6,
+   "q": "Tali 4 1/2 meter dipotong tiap 3/4 meter. Banyak potongan tali ...",
+   "pilihan": [
+    "5 potongan",
+    "6 potongan",
+    "7 potongan",
+    "8 potongan"
+   ],
+   "jawaban": "6 potongan"
+  },
+  {
+   "babKunci": "k6b3",
+   "kelas": 6,
+   "q": "Bentuk desimal dari pecahan 3/8 adalah ...",
+   "pilihan": [
+    "0,38",
+    "0,375",
+    "0,35",
+    "3,8"
+   ],
+   "jawaban": "0,375"
+  },
+  {
+   "babKunci": "k6b3",
+   "kelas": 6,
+   "q": "Bentuk persen dari 0,65 adalah ...",
+   "pilihan": [
+    "6,5%",
+    "0,65%",
+    "650%",
+    "65%"
+   ],
+   "jawaban": "65%"
+  },
+  {
+   "babKunci": "k6b3",
+   "kelas": 6,
+   "q": "4,75 + 2,6 = ...",
+   "pilihan": [
+    "7,35",
+    "6,81",
+    "7,25",
+    "6,35"
+   ],
+   "jawaban": "7,35"
+  },
+  {
+   "babKunci": "k6b3",
+   "kelas": 6,
+   "q": "1,5 x 0,4 = ...",
+   "pilihan": [
+    "6",
+    "0,06",
+    "0,6",
+    "1,9"
+   ],
+   "jawaban": "0,6"
+  },
+  {
+   "babKunci": "k6b3",
+   "kelas": 6,
+   "q": "3,6 : 0,9 = ...",
+   "pilihan": [
+    "0,4",
+    "4",
+    "40",
+    "0,04"
+   ],
+   "jawaban": "4"
+  },
+  {
+   "babKunci": "k6b3",
+   "kelas": 6,
+   "q": "Hasil dari 25% dari Rp80.000 adalah ...",
+   "pilihan": [
+    "Rp15.000",
+    "Rp25.000",
+    "Rp40.000",
+    "Rp20.000"
+   ],
+   "jawaban": "Rp20.000"
+  },
+  {
+   "babKunci": "k6b3",
+   "kelas": 6,
+   "q": "Perbandingan kelereng Budi dan Andi adalah 3 : 5. Jika kelereng Budi 18 butir, banyak kelereng Andi adalah ...",
+   "pilihan": [
+    "30 butir",
+    "24 butir",
+    "35 butir",
+    "20 butir"
+   ],
+   "jawaban": "30 butir"
+  },
+  {
+   "babKunci": "k6b3",
+   "kelas": 6,
+   "q": "Harga sebuah tas Rp120.000 dan mendapat diskon 15%. Harga tas setelah diskon adalah ...",
+   "pilihan": [
+    "Rp105.000",
+    "Rp18.000",
+    "Rp102.000",
+    "Rp108.000"
+   ],
+   "jawaban": "Rp102.000"
+  },
+  {
+   "babKunci": "k6b3",
+   "kelas": 6,
+   "q": "Perbandingan umur Sari dan Kakak adalah 2 : 5. Jika jumlah umur mereka 28 tahun, umur Sari adalah ...",
+   "pilihan": [
+    "8 tahun",
+    "10 tahun",
+    "14 tahun",
+    "20 tahun"
+   ],
+   "jawaban": "8 tahun"
+  },
+  {
+   "babKunci": "k6b3",
+   "kelas": 6,
+   "q": "Jarak dua kota pada peta dengan skala 1 : 500.000 adalah 6 cm. Jarak sebenarnya kedua kota tersebut adalah ...",
+   "pilihan": [
+    "3 km",
+    "30 km",
+    "300 km",
+    "50 km"
+   ],
+   "jawaban": "30 km"
+  },
+  {
+   "babKunci": "k6b4",
+   "kelas": 6,
+   "q": "Panjang diameter sebuah lingkaran adalah 18 cm. Panjang jari-jarinya adalah ...",
+   "pilihan": [
+    "36 cm",
+    "18 cm",
+    "9 cm",
+    "6 cm"
+   ],
+   "jawaban": "9 cm"
+  },
+  {
+   "babKunci": "k6b4",
+   "kelas": 6,
+   "q": "Garis lurus yang menghubungkan dua titik pada lingkaran dan melalui titik pusat disebut ...",
+   "pilihan": [
+    "Diameter",
+    "Jari-jari",
+    "Busur",
+    "Tali busur"
+   ],
+   "jawaban": "Diameter"
+  },
+  {
+   "babKunci": "k6b4",
+   "kelas": 6,
+   "q": "Keliling lingkaran dengan diameter 14 cm (π = 22/7) adalah ...",
+   "pilihan": [
+    "22 cm",
+    "88 cm",
+    "154 cm",
+    "44 cm"
+   ],
+   "jawaban": "44 cm"
+  },
+  {
+   "babKunci": "k6b4",
+   "kelas": 6,
+   "q": "Keliling lingkaran dengan jari-jari 10 cm (π = 3,14) adalah ...",
+   "pilihan": [
+    "31,4 cm",
+    "62,8 cm",
+    "314 cm",
+    "628 cm"
+   ],
+   "jawaban": "62,8 cm"
+  },
+  {
+   "babKunci": "k6b4",
+   "kelas": 6,
+   "q": "Luas lingkaran dengan jari-jari 7 cm (π = 22/7) adalah ...",
+   "pilihan": [
+    "44 cm²",
+    "308 cm²",
+    "154 cm²",
+    "49 cm²"
+   ],
+   "jawaban": "154 cm²"
+  },
+  {
+   "babKunci": "k6b4",
+   "kelas": 6,
+   "q": "Luas lingkaran dengan diameter 20 cm (π = 3,14) adalah ...",
+   "pilihan": [
+    "314 cm²",
+    "62,8 cm²",
+    "1.256 cm²",
+    "31,4 cm²"
+   ],
+   "jawaban": "314 cm²"
+  },
+  {
+   "babKunci": "k6b4",
+   "kelas": 6,
+   "q": "Luas bangun setengah lingkaran yang memiliki jari-jari 14 cm (π = 22/7) adalah ...",
+   "pilihan": [
+    "616 cm²",
+    "154 cm²",
+    "44 cm²",
+    "308 cm²"
+   ],
+   "jawaban": "308 cm²"
+  },
+  {
+   "babKunci": "k6b4",
+   "kelas": 6,
+   "q": "Keliling sebuah roda sepeda adalah 132 cm (π = 22/7). Panjang jari-jari roda tersebut adalah ...",
+   "pilihan": [
+    "42 cm",
+    "21 cm",
+    "14 cm",
+    "28 cm"
+   ],
+   "jawaban": "21 cm"
+  },
+  {
+   "babKunci": "k6b4",
+   "kelas": 6,
+   "q": "Keliling bangun seperempat lingkaran dengan jari-jari 14 cm (π = 22/7) adalah ...",
+   "pilihan": [
+    "22 cm",
+    "36 cm",
+    "50 cm",
+    "154 cm"
+   ],
+   "jawaban": "50 cm"
+  },
+  {
+   "babKunci": "k6b4",
+   "kelas": 6,
+   "q": "Persegi dengan panjang sisi 14 cm di dalamnya terdapat lingkaran penuh berdiameter 14 cm (π = 22/7). Luas daerah persegi di luar lingkaran adalah ...",
+   "pilihan": [
+    "42 cm²",
+    "154 cm²",
+    "56 cm²",
+    "196 cm²"
+   ],
+   "jawaban": "42 cm²"
+  },
+  {
+   "babKunci": "k6b5",
+   "kelas": 6,
+   "q": "Banyak rusuk pada bangun ruang kubus adalah ...",
+   "pilihan": [
+    "6",
+    "8",
+    "12",
+    "4"
+   ],
+   "jawaban": "12"
+  },
+  {
+   "babKunci": "k6b5",
+   "kelas": 6,
+   "q": "Bangun ruang yang memiliki 2 sisi berbentuk lingkaran dan 1 sisi lengkung adalah ...",
+   "pilihan": [
+    "Kerucut",
+    "Tabung",
+    "Bola",
+    "Prisma"
+   ],
+   "jawaban": "Tabung"
+  },
+  {
+   "babKunci": "k6b5",
+   "kelas": 6,
+   "q": "Volume kubus yang memiliki panjang rusuk 8 cm adalah ...",
+   "pilihan": [
+    "512 cm³",
+    "64 cm³",
+    "384 cm³",
+    "24 cm³"
+   ],
+   "jawaban": "512 cm³"
+  },
+  {
+   "babKunci": "k6b5",
+   "kelas": 6,
+   "q": "Volume balok berukuran panjang 12 cm, lebar 5 cm, dan tinggi 4 cm adalah ...",
+   "pilihan": [
+    "21 cm³",
+    "120 cm³",
+    "256 cm³",
+    "240 cm³"
+   ],
+   "jawaban": "240 cm³"
+  },
+  {
+   "babKunci": "k6b5",
+   "kelas": 6,
+   "q": "Banyak titik sudut pada limas segi empat adalah ...",
+   "pilihan": [
+    "4",
+    "5",
+    "6",
+    "8"
+   ],
+   "jawaban": "5"
+  },
+  {
+   "babKunci": "k6b5",
+   "kelas": 6,
+   "q": "Luas permukaan kubus dengan panjang rusuk 9 cm adalah ...",
+   "pilihan": [
+    "81 cm²",
+    "729 cm²",
+    "486 cm²",
+    "324 cm²"
+   ],
+   "jawaban": "486 cm²"
+  },
+  {
+   "babKunci": "k6b5",
+   "kelas": 6,
+   "q": "Volume tabung dengan jari-jari alas 7 cm dan tinggi 10 cm (π = 22/7) adalah ...",
+   "pilihan": [
+    "1.540 cm³",
+    "440 cm³",
+    "770 cm³",
+    "1.450 cm³"
+   ],
+   "jawaban": "1.540 cm³"
+  },
+  {
+   "babKunci": "k6b5",
+   "kelas": 6,
+   "q": "Prisma tegak segitiga memiliki alas berbentuk segitiga siku-siku dengan sisi siku-siku 6 cm dan 8 cm. Jika tinggi prisma 15 cm, volumenya adalah ...",
+   "pilihan": [
+    "720 cm³",
+    "360 cm³",
+    "240 cm³",
+    "480 cm³"
+   ],
+   "jawaban": "360 cm³"
+  },
+  {
+   "babKunci": "k6b5",
+   "kelas": 6,
+   "q": "Luas permukaan balok berukuran panjang 10 cm, lebar 6 cm, dan tinggi 5 cm adalah ...",
+   "pilihan": [
+    "300 cm²",
+    "140 cm²",
+    "260 cm²",
+    "280 cm²"
+   ],
+   "jawaban": "280 cm²"
+  },
+  {
+   "babKunci": "k6b5",
+   "kelas": 6,
+   "q": "Sebuah akuarium berbentuk balok berukuran 50 cm x 30 cm x 40 cm diisi air hingga setengah bagian. Volume air di dalam akuarium adalah ...",
+   "pilihan": [
+    "60 liter",
+    "20 liter",
+    "30 liter",
+    "40 liter"
+   ],
+   "jawaban": "30 liter"
+  },
+  {
+   "babKunci": "k6b6",
+   "kelas": 6,
+   "q": "Modus dari data: 6, 7, 8, 7, 9, 7, 8 adalah ...",
+   "pilihan": [
+    "7",
+    "8",
+    "6",
+    "9"
+   ],
+   "jawaban": "7"
+  },
+  {
+   "babKunci": "k6b6",
+   "kelas": 6,
+   "q": "Nilai rata-rata (mean) dari data: 6, 8, 7, 9, 10 adalah ...",
+   "pilihan": [
+    "7",
+    "7,5",
+    "8,5",
+    "8"
+   ],
+   "jawaban": "8"
+  },
+  {
+   "babKunci": "k6b6",
+   "kelas": 6,
+   "q": "Median dari data terurut: 4, 5, 6, 8, 9, 10, 12 adalah ...",
+   "pilihan": [
+    "6",
+    "8",
+    "7",
+    "9"
+   ],
+   "jawaban": "8"
+  },
+  {
+   "babKunci": "k6b6",
+   "kelas": 6,
+   "q": "Peluang terambilnya bola biru dari kantong yang hanya berisi 5 bola merah adalah ...",
+   "pilihan": [
+    "0",
+    "1/5",
+    "1",
+    "5"
+   ],
+   "jawaban": "0"
+  },
+  {
+   "babKunci": "k6b6",
+   "kelas": 6,
+   "q": "Median dari data: 12, 8, 10, 15, 9, 14 adalah ...",
+   "pilihan": [
+    "10",
+    "12",
+    "11",
+    "11,5"
+   ],
+   "jawaban": "11"
+  },
+  {
+   "babKunci": "k6b6",
+   "kelas": 6,
+   "q": "Pada pelemparan sebuah dadu bermata enam satu kali, peluang munculnya mata dadu genap adalah ...",
+   "pilihan": [
+    "1/6",
+    "1/3",
+    "2/3",
+    "1/2"
+   ],
+   "jawaban": "1/2"
+  },
+  {
+   "babKunci": "k6b6",
+   "kelas": 6,
+   "q": "Kotak berisi 4 kelereng merah, 3 kuning, dan 5 hijau. Diambil satu acak, warna paling besar peluangnya ...",
+   "pilihan": [
+    "Merah",
+    "Hijau",
+    "Kuning",
+    "Semua sama"
+   ],
+   "jawaban": "Hijau"
+  },
+  {
+   "babKunci": "k6b6",
+   "kelas": 6,
+   "q": "Rata-rata nilai 4 kali ulangan Budi adalah 80. Jika Budi mendapat nilai 90 pada ulangan ke-5, rata-rata nilainya sekarang menjadi ...",
+   "pilihan": [
+    "82",
+    "85",
+    "81",
+    "84"
+   ],
+   "jawaban": "82"
+  },
+  {
+   "babKunci": "k6b6",
+   "kelas": 6,
+   "q": "Hobi 40 siswa: bola 40%, renang 25%, bulu tangkis 20%, sisanya catur. Gemar catur ...",
+   "pilihan": [
+    "15 siswa",
+    "8 siswa",
+    "6 siswa",
+    "4 siswa"
+   ],
+   "jawaban": "6 siswa"
+  },
+  {
+   "babKunci": "k6b6",
+   "kelas": 6,
+   "q": "Sebuah kantong berisi 6 bola merah, 4 bola putih, dan 2 bola biru. Peluang terambilnya satu bola putih secara acak adalah ...",
+   "pilihan": [
+    "1/4",
+    "1/3",
+    "1/2",
+    "1/6"
+   ],
+   "jawaban": "1/3"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>GagahEdu</title>
+    <meta name="description" content="GagahEdu: permainan belajar Matematika untuk sekolah dasar di TV kelas — Perjalanan Gagah, Kedai Nusantara, duel berdua, dan Belajar Interaktif Kelas 1–6." />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#22306B" />
+    <style>html,body{background:#fffbf2;margin:0}</style>
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon-v4.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32-v4.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16-v4.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192-v4.png" />
+    <script type="module" crossorigin src="/assets/index-Ctkef_Ep.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DXpIVOiP.css">
+  </head>
+  <body>
+    <div id="root"><div id="splash-awal" style="position:fixed;inset:0;background:#FFFBF2;display:flex;align-items:center;justify-content:center"><span style="font-size:36px;font-weight:800;font-family:system-ui,sans-serif"><span style="color:#075E63">Gagah</span><span style="color:#C96A0D">Edu</span></span></div></div>
+    <script>
+      // Penjaga muat: saat hosting tersendat, berkas JS utama bisa gagal
+      // atau nyangkut di tengah jalan — dan browser tidak pernah mengulang
+      // skrip modul yang gagal, jadi halaman berhenti di splash selamanya.
+      // Penjaga ini memuat ulang sekali secara otomatis; kalau masih gagal
+      // juga, splash diganti tombol muat ulang agar pengguna tidak terjebak.
+      (function () {
+        var BATAS = 15000, mulai = Date.now()
+        function tanda() { try { return sessionStorage.getItem('ge-coba-lagi') } catch (e) { return null } }
+        function tulis(v) { try { if (v) sessionStorage.setItem('ge-coba-lagi', v); else sessionStorage.removeItem('ge-coba-lagi') } catch (e) {} }
+        var jaga = setInterval(function () {
+          var splash = document.getElementById('splash-awal')
+          if (!splash) { tulis(null); clearInterval(jaga); return }
+          if (Date.now() - mulai < BATAS) return
+          clearInterval(jaga)
+          if (!tanda()) { tulis('1'); location.reload(); return }
+          splash.innerHTML = '<div style="text-align:center;font-family:system-ui,sans-serif;color:#232744">'
+            + '<div style="font-size:36px;font-weight:800"><span style="color:#075E63">Gagah</span><span style="color:#C96A0D">Edu</span></div>'
+            + '<p style="margin:14px 0 12px;font-size:15px">Jaringan sedang lambat.</p>'
+            + '<button onclick="try{sessionStorage.removeItem(\'ge-coba-lagi\')}catch(e){};location.reload()" style="font-size:16px;font-weight:700;padding:10px 22px;border:0;border-radius:999px;background:#22306B;color:#fff;cursor:pointer">Muat Ulang</button></div>'
+        }, 1000)
+      })()
+    </script>
+  </body>
+</html>

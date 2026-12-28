@@ -1,0 +1,16 @@
+{
+  "name": "GagahEdu",
+  "short_name": "GagahEdu",
+  "description": "Platform belajar sekolah dasar",
+  "start_url": "/",
+  "scope": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#FFFBF2",
+  "theme_color": "#22306B",
+  "icons": [
+    { "src": "/icons/icon-192-v4.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512-v4.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/maskable-512-v4.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
