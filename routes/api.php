@@ -4,6 +4,12 @@ use App\Http\Controllers\AdminController;
 use App\Http\Controllers\AkunController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\GuruController;
+use App\Http\Controllers\LinguaPlay\AdminController as LpAdminController;
+use App\Http\Controllers\LinguaPlay\AuthController as LpAuthController;
+use App\Http\Controllers\LinguaPlay\ParentController as LpParentController;
+use App\Http\Controllers\LinguaPlay\PublicGameController as LpPublicGameController;
+use App\Http\Controllers\LinguaPlay\SchoolController as LpSchoolController;
+use App\Http\Controllers\LinguaPlay\TeacherController as LpTeacherController;
 use App\Http\Controllers\PublikController;
 use App\Http\Controllers\SekolahController;
 use App\Http\Controllers\WaliController;
@@ -86,4 +92,76 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::post('/guru/soal', [GuruController::class, 'soalStore']);
     Route::put('/guru/soal/{id}', [GuruController::class, 'soalUpdate']);
     Route::delete('/guru/soal/{id}', [GuruController::class, 'soalDestroy']);
+});
+
+// Integrasi LinguaPlay (Bahasa Inggris) — berbagi akun, role, kelas, murid, & absensi GagahEdu,
+// dengan sistem penilaian & peringkat terpisah per game (Opsi B).
+Route::prefix('linguaplay')->group(function (): void {
+    Route::get('/me', [LpAuthController::class, 'me']);
+    Route::post('/login', [LpAuthController::class, 'login'])->middleware('throttle:15,1');
+
+    Route::get('/template/bank', [LpPublicGameController::class, 'templateBank']);
+    Route::get('/classrooms/{code}', [LpPublicGameController::class, 'checkClassroom'])->middleware('throttle:30,1');
+    Route::post('/sessions', [LpPublicGameController::class, 'storeSession'])->middleware('throttle:40,1');
+
+    Route::middleware('auth:sanctum')->group(function (): void {
+        Route::post('/logout', [LpAuthController::class, 'logout']);
+        Route::post('/account/profile', [LpAuthController::class, 'updateProfile']);
+        Route::post('/account/password', [LpAuthController::class, 'updatePassword']);
+
+        Route::get('/admin/schools', [LpAdminController::class, 'schoolsIndex']);
+        Route::post('/admin/schools', [LpAdminController::class, 'schoolsStore']);
+        Route::put('/admin/schools/{id}', [LpAdminController::class, 'schoolsUpdate']);
+        Route::post('/admin/schools/{id}/reset-password', [LpAdminController::class, 'schoolsResetPassword']);
+        Route::delete('/admin/schools/{id}', [LpAdminController::class, 'schoolsDestroy']);
+
+        Route::get('/school/overview', [LpSchoolController::class, 'overview']);
+        Route::post('/school/teachers', [LpSchoolController::class, 'teachersStore']);
+        Route::post('/school/teachers/{id}/reset-password', [LpSchoolController::class, 'teachersResetPassword']);
+        Route::delete('/school/teachers/{id}', [LpSchoolController::class, 'teachersDestroy']);
+
+        Route::get('/teacher/dashboard', [LpTeacherController::class, 'dashboard']);
+        Route::post('/teacher/classrooms', [LpTeacherController::class, 'classroomsStore']);
+        Route::put('/teacher/classrooms/{id}', [LpTeacherController::class, 'classroomsUpdate']);
+        Route::post('/teacher/classrooms/{id}/regenerate-code', [LpTeacherController::class, 'classroomsRegenerateCode']);
+        Route::post('/teacher/classrooms/{id}/promote', [LpTeacherController::class, 'classroomsPromote']);
+        Route::delete('/teacher/classrooms/{id}', [LpTeacherController::class, 'classroomsDestroy']);
+
+        Route::post('/teacher/units/copy-template', [LpTeacherController::class, 'copyTemplate']);
+        Route::get('/teacher/school-units', [LpTeacherController::class, 'schoolUnitsIndex']);
+        Route::post('/teacher/school-units/{id}/copy', [LpTeacherController::class, 'copySchoolUnit']);
+        Route::post('/teacher/units', [LpTeacherController::class, 'unitsStore']);
+        Route::put('/teacher/units/{id}', [LpTeacherController::class, 'unitsUpdate']);
+        Route::post('/teacher/units/{id}/duplicate', [LpTeacherController::class, 'unitsDuplicate']);
+        Route::delete('/teacher/units/{id}', [LpTeacherController::class, 'unitsDestroy']);
+
+        Route::post('/teacher/units/{unitId}/materials', [LpTeacherController::class, 'materialsStore']);
+        Route::delete('/teacher/materials/{id}', [LpTeacherController::class, 'materialsDestroy']);
+
+        Route::post('/teacher/units/{unitId}/questions', [LpTeacherController::class, 'questionsStore']);
+        Route::put('/teacher/questions/{id}', [LpTeacherController::class, 'questionsUpdate']);
+        Route::delete('/teacher/questions/{id}', [LpTeacherController::class, 'questionsDestroy']);
+
+        Route::get('/teacher/classrooms/{classroomId}/students', [LpTeacherController::class, 'studentsIndex']);
+        Route::post('/teacher/classrooms/{classroomId}/students', [LpTeacherController::class, 'studentsStore']);
+        Route::post('/teacher/classrooms/{classroomId}/students/reorder-roll', [LpTeacherController::class, 'studentsReorderRoll']);
+        Route::put('/teacher/students/{id}', [LpTeacherController::class, 'studentsUpdate']);
+        Route::delete('/teacher/students/{id}', [LpTeacherController::class, 'studentsDestroy']);
+
+        Route::post('/teacher/students/{studentId}/parent', [LpTeacherController::class, 'parentStore']);
+        Route::post('/teacher/classrooms/{classroomId}/parents-bulk', [LpTeacherController::class, 'parentsBulk']);
+        Route::post('/teacher/students/{studentId}/parent/reset-password', [LpTeacherController::class, 'parentResetPassword']);
+        Route::delete('/teacher/students/{studentId}/parent', [LpTeacherController::class, 'parentDestroy']);
+
+        Route::put('/teacher/sessions/{id}/reassign', [LpTeacherController::class, 'sessionsReassign']);
+        Route::delete('/teacher/sessions/{id}', [LpTeacherController::class, 'sessionsDestroy']);
+
+        Route::get('/teacher/classrooms/{classroomId}/attendances', [LpTeacherController::class, 'attendancesIndex']);
+        Route::post('/teacher/classrooms/{classroomId}/attendances', [LpTeacherController::class, 'attendancesStore']);
+
+        Route::get('/teacher/backup', [LpTeacherController::class, 'backupExport']);
+        Route::post('/teacher/backup/restore', [LpTeacherController::class, 'backupRestore']);
+
+        Route::get('/parent/summary', [LpParentController::class, 'summary']);
+    });
 });

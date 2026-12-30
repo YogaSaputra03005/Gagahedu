@@ -12,3 +12,7 @@ Route::get('/', function () {
 
     return view('welcome');
 });
+
+Route::get('/linguaplay/{any?}', function () {
+    return view('linguaplay');
+})->where('any', '.*');

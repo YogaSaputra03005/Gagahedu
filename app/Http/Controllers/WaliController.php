@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\Models\HasilSesi;
 use App\Models\Murid;
 use App\Models\Soal;
+use App\Support\LinguaPlayMapper;
 use Illuminate\Http\Request;
 
 class WaliController extends Controller
@@ -101,6 +102,8 @@ class WaliController extends Controller
             ])->values(),
             'peringkat' => $peringkat,
             'total_siswa' => $temanIds->count(),
+            'scoring_mode' => 'separate_per_game',
+            'linguaplay' => LinguaPlayMapper::linguaPlaySummaryForStudent($murid),
         ]);
     }
 }

@@ -20,9 +20,9 @@ return new class extends Migration
         });
 
         DB::statement(
-            'UPDATE hasil_sesi JOIN bab ON bab.id = hasil_sesi.bab_id '
-            . 'SET hasil_sesi.bab_judul = bab.judul '
-            . 'WHERE hasil_sesi.bab_id IS NOT NULL'
+            'UPDATE hasil_sesi '
+            . 'SET bab_judul = (SELECT judul FROM bab WHERE bab.id = hasil_sesi.bab_id) '
+            . 'WHERE bab_id IS NOT NULL'
         );
     }
 

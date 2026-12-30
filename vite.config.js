@@ -1,19 +1,34 @@
 import { defineConfig } from 'vite';
 import laravel from 'laravel-vite-plugin';
 import { bunny } from 'laravel-vite-plugin/fonts';
+import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
     plugins: [
         laravel({
-            input: ['resources/css/app.css', 'resources/js/app.js'],
+            input: [
+                'resources/css/app.css',
+                'resources/js/app.js',
+                'resources/css/linguaplay.css',
+                'resources/js/linguaplay/app.jsx',
+            ],
             refresh: true,
             fonts: [
                 bunny('Instrument Sans', {
                     weights: [400, 500, 600],
                 }),
+                bunny('Fredoka', {
+                    weights: [500, 600, 700],
+                    optimizedFallbacks: false,
+                }),
+                bunny('Nunito', {
+                    weights: [500, 600, 700, 800],
+                    optimizedFallbacks: false,
+                }),
             ],
         }),
+        react(),
         tailwindcss(),
     ],
     server: {
