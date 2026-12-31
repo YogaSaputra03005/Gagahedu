@@ -169,6 +169,7 @@ export default function DuelSnowRaceCanvas({
     winnerSide = null,
     actionEvent = null,
     paused = false,
+    isFullscreen = false,
     onCountdownStep = null,
     onRaceStart = null,
 }) {
@@ -1729,7 +1730,9 @@ export default function DuelSnowRaceCanvas({
     return (
         <div
             ref={containerRef}
-            className="relative w-full aspect-[640/274] min-h-[190px] max-h-[300px] rounded-2xl overflow-hidden border-2 border-[#E3DAC6] bg-[#F7EAD9] shadow-inner"
+            className={`relative w-full aspect-[640/274] rounded-2xl overflow-hidden border-2 border-[#E3DAC6] bg-[#F7EAD9] shadow-inner ${
+                isFullscreen ? 'min-h-[240px] max-h-[46vh]' : 'min-h-[190px] max-h-[300px]'
+            }`}
         >
             <canvas ref={canvasRef} className="w-full h-full block" />
         </div>

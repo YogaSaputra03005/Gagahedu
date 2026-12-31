@@ -16,7 +16,10 @@ import {
     stopPenguinVoice,
 } from '../lib/speech';
 import { apiStoreSession } from '../lib/api';
+import { useFullscreen } from '../lib/fullscreen';
 import ClassroomBackdrop from './ClassroomBackdrop';
+import SpaceRocketVocabStage from './SpaceRocketVocabStage';
+import NordicSnowTrainStage from './NordicSnowTrainStage';
 import {
     ConfettiBurst,
     DuelTugArena,
@@ -100,6 +103,7 @@ export default function GameArena({
     const [soundOn, setSoundOn] = useState(() => getSoundEnabled());
     const [musicOn, setMusicOn] = useState(() => getMusicEnabled());
     const [slowMode, setSlowMode] = useState(() => getSlowSpeech());
+    const [isFullscreen, toggleFullscreen] = useFullscreen();
 
     const [activeUnit, setActiveUnit] = useState(null);
     const [roundQuestions, setRoundQuestions] = useState([]);
@@ -172,7 +176,7 @@ export default function GameArena({
     }, [stage, currentIndex, currentQuestion]);
 
     useEffect(() => {
-        const playScenes = ['play', 'duel', 'interactive'];
+        const playScenes = ['play', 'duel', 'interactive', 'vocab_rocket', 'sentence_train'];
         setMusicScene(playScenes.includes(stage) ? 'play' : 'classroom');
     }, [stage]);
 
@@ -251,14 +255,6 @@ export default function GameArena({
         setSlowSpeech(next);
     };
 
-    const toggleFullscreen = () => {
-        if (!document.fullscreenElement) {
-            document.documentElement.requestFullscreen?.().catch(() => {});
-        } else {
-            document.exitFullscreen?.().catch(() => {});
-        }
-    };
-
     const questionsForUnitAndMode = (unit, mode) => {
         const list = Array.isArray(unit.questions) ? unit.questions : [];
         if (mode === 'mixed' || mode === 'duel' || mode === 'interactive' || mode === 'material') {
@@ -295,6 +291,10 @@ export default function GameArena({
             setStage('duel');
         } else if (targetMode === 'interactive') {
             setStage('interactive');
+        } else if (targetMode === 'vocab') {
+            setStage('vocab_rocket');
+        } else if (targetMode === 'sentence') {
+            setStage('sentence_train');
         } else {
             setStage('play');
         }
@@ -319,7 +319,20 @@ export default function GameArena({
                 score_points: pts,
                 details: log,
             });
-            onNotify?.(`Sesi ${gameType === 'duel' ? 'Duel Kosakata' : 'Kartu Suara & Latihan'} tersimpan ke kelas.`);
+            const modeLabel =
+                gameType === 'duel'
+                    ? 'Duel Kosakata'
+                    : gameType === 'vocab'
+                      ? 'Tebak Kosakata'
+                      : gameType === 'sentence'
+                        ? 'Susun Kalimat'
+                        : 'Kartu Suara & Latihan';
+            onNotify?.(`Sesi ${modeLabel} tersimpan ke kelas.`);
+            if (gameType === 'vocab' || gameType === 'sentence') {
+                setSavedNotice(
+                    `Tersimpan ke kelas ${classroomContext.classroom.name} (${activePlayer ? activePlayer.name : 'Sesi Kelas'}).`
+                );
+            }
             onSessionRecorded?.();
         } catch (err) {
             onNotify?.(err.message || 'Gagal menyimpan hasil sesi.');
@@ -527,8 +540,12 @@ export default function GameArena({
         <div className="relative min-h-screen text-[#16263E] pb-14">
             <ClassroomBackdrop variant="soft" />
 
-            <header className="sticky top-3 z-30 px-4 sm:px-6 pt-4">
-                <div className="max-w-6xl mx-auto bg-white/95 backdrop-blur-md border border-[#EDE5D5] rounded-2xl shadow-[0_8px_24px_rgba(22,38,62,0.08)] px-4 sm:px-5 py-2.5 flex flex-wrap items-center justify-between gap-3">
+            <header className={`sticky top-3 z-30 ${isFullscreen ? 'px-4 sm:px-6 lg:px-8 pt-3' : 'px-4 sm:px-6 pt-4'}`}>
+                <div
+                    className={`${
+                        isFullscreen ? 'w-full max-w-none' : 'max-w-6xl mx-auto'
+                    } bg-white/95 backdrop-blur-md border border-[#EDE5D5] rounded-2xl shadow-[0_8px_24px_rgba(22,38,62,0.08)] px-4 sm:px-5 py-2.5 flex flex-wrap items-center justify-between gap-3 transition-all duration-200`}
+                >
                     <div className="flex items-center gap-3">
                         <button
                             type="button"
@@ -619,8 +636,14 @@ export default function GameArena({
                         <button
                             type="button"
                             onClick={toggleFullscreen}
-                            aria-label="Layar penuh"
-                            className="lp-tile p-2 rounded-full text-[#16263E] cursor-pointer hidden sm:inline-flex"
+                            aria-label={isFullscreen ? 'Keluar layar penuh' : 'Layar penuh'}
+                            title={isFullscreen ? 'Keluar layar penuh' : 'Tampilkan layar penuh'}
+                            aria-pressed={isFullscreen}
+                            className={`p-2 rounded-full cursor-pointer inline-flex items-center justify-center border transition ${
+                                isFullscreen
+                                    ? 'bg-[#16263E] text-white border-[#16263E] shadow-xs'
+                                    : 'lp-tile text-[#16263E]'
+                            }`}
                         >
                             <IconFullscreen className="w-4 h-4" />
                         </button>
@@ -628,7 +651,13 @@ export default function GameArena({
                 </div>
             </header>
 
-            <main className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 pt-5">
+            <main
+                className={`relative z-10 transition-all duration-200 ${
+                    isFullscreen
+                        ? 'w-full max-w-none px-4 sm:px-6 lg:px-8 pt-4'
+                        : 'max-w-6xl mx-auto px-4 sm:px-6 pt-5'
+                }`}
+            >
                 {classroomContext?.classroom && stage === 'browse' && (
                     <div className="lp-sheet rounded-2xl p-4 mb-5 flex flex-wrap items-center justify-between gap-3">
                         <div>
@@ -673,7 +702,13 @@ export default function GameArena({
                 )}
 
                 {stage === 'browse' && (
-                    <div className="lp-pop grid grid-cols-1 lg:grid-cols-[296px_minmax(0,1fr)] gap-6 items-start">
+                    <div
+                        className={`lp-pop grid grid-cols-1 gap-6 items-start ${
+                            isFullscreen
+                                ? 'lg:grid-cols-[320px_minmax(0,1fr)]'
+                                : 'lg:grid-cols-[296px_minmax(0,1fr)]'
+                        }`}
+                    >
                         {/* Left Sidebar Panel: Mascot + Mode Latihan + Pilih Kelas */}
                         <aside className="bg-white/95 backdrop-blur-md rounded-[26px] border border-[#EDE6D6] shadow-[0_14px_34px_rgba(22,38,62,0.08)] p-5 lg:sticky lg:top-24">
                             {/* Mascot & Speech Bubble */}
@@ -898,7 +933,11 @@ export default function GameArena({
                                     </p>
                                 </div>
                             ) : (
-                                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div
+                                    className={`grid grid-cols-1 md:grid-cols-2 ${
+                                        isFullscreen ? 'xl:grid-cols-3 gap-5' : 'gap-4'
+                                    }`}
+                                >
                                     {filteredUnits.map((unit) => {
                                         const matchingQs = questionsForUnitAndMode(unit, selectedMode);
                                         const vocabCount = (unit.questions || []).filter(
@@ -987,12 +1026,63 @@ export default function GameArena({
                     </div>
                 )}
 
+                {stage === 'vocab_rocket' && activeUnit && (
+                    <SpaceRocketVocabStage
+                        unit={activeUnit}
+                        questions={roundQuestions}
+                        isFullscreen={isFullscreen}
+                        onCompleteSession={({ log, scorePoints: pts }) =>
+                            recordSpecialSession({
+                                gameType: 'vocab',
+                                unit: activeUnit,
+                                log,
+                                scorePoints: pts,
+                            })
+                        }
+                        onOpenSummary={({ log, scorePoints: pts }) => {
+                            setAnswersLog(log);
+                            setScorePoints(pts);
+                            setStage('result');
+                        }}
+                        onBackToBrowse={() => {
+                            playChime('tap');
+                            setStage('browse');
+                        }}
+                    />
+                )}
+
+                {stage === 'sentence_train' && activeUnit && (
+                    <NordicSnowTrainStage
+                        unit={activeUnit}
+                        questions={roundQuestions}
+                        isFullscreen={isFullscreen}
+                        onCompleteSession={({ log, scorePoints: pts }) =>
+                            recordSpecialSession({
+                                gameType: 'sentence',
+                                unit: activeUnit,
+                                log,
+                                scorePoints: pts,
+                            })
+                        }
+                        onOpenSummary={({ log, scorePoints: pts }) => {
+                            setAnswersLog(log);
+                            setScorePoints(pts);
+                            setStage('result');
+                        }}
+                        onBackToBrowse={() => {
+                            playChime('tap');
+                            setStage('browse');
+                        }}
+                    />
+                )}
+
                 {stage === 'duel' && activeUnit && (
                     <DuelTugArena
                         unit={activeUnit}
                         leftPlayer={activePlayer}
                         rightPlayer={secondPlayer}
                         hasRoster={studentsList.length > 0}
+                        isFullscreen={isFullscreen}
                         onOpenDuelPlayers={() => setPlayerModalOpen(true)}
                         onFinishDuel={({ log, leftScore, rightScore, winnerStudent }) =>
                             recordSpecialSession({
@@ -1014,6 +1104,7 @@ export default function GameArena({
                 {stage === 'interactive' && activeUnit && (
                     <InteractiveStudyStage
                         unit={activeUnit}
+                        isFullscreen={isFullscreen}
                         onCompleteInteractive={(completedQs) =>
                             recordSpecialSession({
                                 gameType: 'interactive',
@@ -1037,6 +1128,7 @@ export default function GameArena({
                 {stage === 'material' && activeUnit && (
                     <MaterialBoardStage
                         unit={activeUnit}
+                        isFullscreen={isFullscreen}
                         onStartPractice={() => startUnitGame(activeUnit, 'mixed')}
                         onBackToBrowse={() => {
                             playChime('tap');
@@ -1371,9 +1463,13 @@ export default function GameArena({
                     );
 
                     return (
-                        <div className="max-w-5xl mx-auto lp-pop">
+                        <div className={`${isFullscreen ? 'w-full max-w-none' : 'max-w-5xl mx-auto'} lp-pop`}>
                             {/* Compact Circular Milestone Progress & Score Banner */}
-                            <div className="max-w-2xl mx-auto lp-sheet rounded-3xl overflow-hidden mb-6">
+                            <div
+                                className={`${
+                                    isFullscreen ? 'w-full max-w-none' : 'max-w-2xl mx-auto'
+                                } lp-sheet rounded-3xl overflow-hidden mb-6`}
+                            >
                                 <div
                                     className="h-1.5 w-full"
                                     style={{ backgroundColor: activeUnit?.theme_color || '#16263E' }}
@@ -1559,7 +1655,7 @@ export default function GameArena({
                 })()}
 
                 {stage === 'result' && (
-                    <div className="max-w-3xl mx-auto lp-pop">
+                    <div className={`${isFullscreen ? 'w-full max-w-none' : 'max-w-3xl mx-auto'} lp-pop`}>
                         {(() => {
                             const correctTotal = answersLog.filter((a) => a.ok).length;
                             const totalQ = answersLog.length || 1;

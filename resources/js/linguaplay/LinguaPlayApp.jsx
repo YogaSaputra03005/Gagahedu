@@ -21,6 +21,7 @@ import {
     stopPenguinVoice,
     unlockAudioFromGesture,
 } from './lib/speech';
+import { useFullscreen } from './lib/fullscreen';
 import ClassroomBackdrop from './components/ClassroomBackdrop';
 import GameArena from './components/GameArena';
 import {
@@ -34,6 +35,7 @@ import {
     IconArrowLeft,
     IconBook,
     IconCheck,
+    IconFullscreen,
     IconMusic,
     IconPlay,
     IconPuzzle,
@@ -688,6 +690,7 @@ export default function LinguaPlayApp() {
 
     const [soundOn, setSoundOn] = useState(() => getSoundEnabled());
     const [musicOn, setMusicOn] = useState(() => getMusicEnabled());
+    const [isFullscreen, toggleFullscreen] = useFullscreen();
     const [installPrompt, setInstallPrompt] = useState(null);
     const [toast, setToast] = useState('');
 
@@ -1054,7 +1057,7 @@ export default function LinguaPlayApp() {
             {screen === 'home' && (
                 <div className="min-h-screen flex flex-col bg-[#FBF8F1] overflow-x-clip">
                     <header className="relative z-20 border-b border-[#EAE3D3] bg-[#FBF8F1]">
-                        <div className="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+                        <div className="lp-fs-full max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
                             <div className="flex items-center gap-3">
                                 <a
                                     href="/?pilih-game=1"
@@ -1115,6 +1118,21 @@ export default function LinguaPlayApp() {
                                     )}
                                 </button>
 
+                                <button
+                                    type="button"
+                                    onClick={toggleFullscreen}
+                                    title={isFullscreen ? 'Keluar layar penuh' : 'Tampilkan layar penuh'}
+                                    aria-label={isFullscreen ? 'Keluar layar penuh' : 'Layar penuh'}
+                                    aria-pressed={isFullscreen}
+                                    className={`p-2.5 rounded-xl border transition cursor-pointer inline-flex items-center justify-center ${
+                                        isFullscreen
+                                            ? 'bg-[#16263E] text-white border-[#16263E]'
+                                            : 'lp-tile text-[#16263E]'
+                                    }`}
+                                >
+                                    <IconFullscreen className="w-5 h-5" />
+                                </button>
+
                                 {installPrompt && (
                                     <button
                                         type="button"
@@ -1154,7 +1172,7 @@ export default function LinguaPlayApp() {
                     <section className="relative overflow-hidden border-b border-[#E5D5B5]">
                         <ClassroomBackdrop variant="hero" />
 
-                        <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 pt-8 pb-12 sm:pt-10 sm:pb-14 w-full">
+                        <div className="lp-fs-full relative z-10 max-w-6xl mx-auto px-4 sm:px-6 pt-8 pb-12 sm:pt-10 sm:pb-14 w-full">
                             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
                                 <div className="lg:col-span-6 bg-white/92 backdrop-blur-md rounded-[28px] p-6 sm:p-8 shadow-[0_18px_40px_rgba(22,38,62,0.12)] border border-white/90 space-y-5">
                                     <h1 className="font-display text-4xl sm:text-[46px] font-bold text-[#0F172A] leading-[1.12] tracking-tight">
@@ -1246,7 +1264,7 @@ export default function LinguaPlayApp() {
 
                     {/* Band 2: Clean Warm Cream Section for Role Flow Cards */}
                     <section className="flex-1 bg-[#FBF8F1] py-10 sm:py-12">
-                        <div className="max-w-6xl mx-auto px-4 sm:px-6 relative">
+                        <div className="lp-fs-full max-w-6xl mx-auto px-4 sm:px-6 relative">
                             <SparkleAccent className="hidden lg:block w-5 h-5 text-[#F0B44C] absolute top-11 -right-2" />
                             <SparkleAccent className="hidden lg:block w-5 h-5 text-[#F0B44C] absolute -bottom-2 -left-1" />
                             <SparkleAccent className="hidden lg:block w-3 h-3 text-[#F4CA74] absolute -bottom-5 left-4" />
@@ -1339,7 +1357,7 @@ export default function LinguaPlayApp() {
                     </section>
 
                     <footer className="relative z-10 border-t border-[#E6DFCE] bg-[#F4F0E6] py-4">
-                        <div className="max-w-6xl mx-auto px-4 sm:px-6 relative flex flex-wrap items-center justify-between gap-2 text-xs font-bold text-[#43546D]">
+                        <div className="lp-fs-full max-w-6xl mx-auto px-4 sm:px-6 relative flex flex-wrap items-center justify-between gap-2 text-xs font-bold text-[#43546D]">
                             <span>LinguaPlay · Interactive English Learning Game (React + Laravel)</span>
                             <span>Dioptimalkan untuk Chrome, Edge, dan browser berbasis Chromium (Web Speech API)</span>
 

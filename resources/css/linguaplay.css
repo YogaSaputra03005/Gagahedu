@@ -317,6 +317,291 @@ html {
     filter: drop-shadow(0 5px 7px rgba(22, 38, 62, 0.2));
 }
 
+html.lp-fullscreen .lp-fs-full,
+:fullscreen .lp-fs-full {
+    max-width: none !important;
+    width: 100% !important;
+}
+
+@keyframes lpSsShimmer {
+    0% {
+        transform: translateX(-130%) skewX(-22deg);
+    }
+    100% {
+        transform: translateX(230%) skewX(-22deg);
+    }
+}
+
+@keyframes lpSsPop {
+    0% {
+        transform: scale(0.55) rotate(-14deg);
+        opacity: 0.2;
+    }
+    65% {
+        transform: scale(1.1) rotate(4deg);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1) rotate(0deg);
+        opacity: 1;
+    }
+}
+
+@keyframes lpSsFly {
+    0% {
+        transform: translateY(0) scale(1) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(96px) scale(0.26) rotate(16deg);
+        opacity: 0;
+    }
+}
+
+@keyframes lpSsShake {
+    0%, 100% {
+        transform: translateX(0);
+    }
+    25% {
+        transform: translateX(-5px);
+    }
+    55% {
+        transform: translateX(5px);
+    }
+    80% {
+        transform: translateX(-3px);
+    }
+}
+
+@keyframes lpSsStarIn {
+    0% {
+        transform: scale(0.2) rotate(-25deg);
+        opacity: 0;
+    }
+    65% {
+        transform: scale(1.22) rotate(8deg);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1) rotate(0deg);
+        opacity: 1;
+    }
+}
+
+.lp-ss-shimmer {
+    animation: lpSsShimmer 2s ease-in-out infinite;
+}
+
+.lp-ss-pop {
+    animation: lpSsPop 480ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.lp-ss-fly {
+    animation: lpSsFly 460ms cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.lp-ss-shake {
+    animation: lpSsShake 340ms ease-in-out;
+}
+
+.lp-ss-star-1 {
+    animation: lpSsStarIn 480ms cubic-bezier(0.22, 1, 0.36, 1) 40ms both;
+}
+
+.lp-ss-star-2 {
+    animation: lpSsStarIn 480ms cubic-bezier(0.22, 1, 0.36, 1) 180ms both;
+}
+
+.lp-ss-star-3 {
+    animation: lpSsStarIn 480ms cubic-bezier(0.22, 1, 0.36, 1) 320ms both;
+}
+
+@keyframes lpSrOrbitA {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-6px);
+    }
+}
+
+@keyframes lpSrOrbitB {
+    0%, 100% {
+        transform: translateY(-5px);
+    }
+    50% {
+        transform: translateY(4px);
+    }
+}
+
+@keyframes lpSrEnterPop {
+    0% {
+        transform: scale(0.35) translateY(14px);
+        opacity: 0;
+    }
+    70% {
+        transform: scale(1.07) translateY(-3px);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1) translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes lpSrWrongShake {
+    0%, 100% {
+        transform: translateX(0) rotate(0);
+    }
+    20% {
+        transform: translateX(-7px) rotate(-3.5deg);
+    }
+    50% {
+        transform: translateX(7px) rotate(3.5deg);
+    }
+    80% {
+        transform: translateX(-3px) rotate(-1.5deg);
+    }
+}
+
+@keyframes lpSrCorrectBurst {
+    0% {
+        transform: scale(1);
+    }
+    45% {
+        transform: scale(1.12);
+        filter: brightness(1.15) drop-shadow(0 0 18px rgba(250, 204, 21, 0.9));
+    }
+    100% {
+        transform: scale(1.04);
+        filter: brightness(1.05) drop-shadow(0 0 12px rgba(52, 211, 153, 0.72));
+    }
+}
+
+@keyframes lpSrAura {
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+@keyframes lpSrCardDrop {
+    0% {
+        transform: translateY(-14px) scale(0.94);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes lpSrGlowGold {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(251, 146, 60, 0.55), 0 6px 16px rgba(234, 88, 12, 0.45);
+    }
+    50% {
+        box-shadow: 0 0 0 6px rgba(251, 146, 60, 0), 0 8px 20px rgba(234, 88, 12, 0.65);
+    }
+}
+
+@keyframes lpSrGlowSky {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.55), 0 6px 16px rgba(37, 99, 235, 0.45);
+    }
+    50% {
+        box-shadow: 0 0 0 6px rgba(56, 189, 248, 0), 0 8px 20px rgba(37, 99, 235, 0.65);
+    }
+}
+
+.lp-sr-orbit-a {
+    animation: lpSrOrbitA 3.6s ease-in-out infinite;
+}
+
+.lp-sr-orbit-b {
+    animation: lpSrOrbitB 4s ease-in-out infinite;
+}
+
+.lp-sr-enter {
+    animation: lpSrEnterPop 460ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.lp-sr-wrong {
+    animation: lpSrWrongShake 420ms ease-in-out;
+}
+
+.lp-sr-correct {
+    animation: lpSrCorrectBurst 460ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.lp-sr-aurora {
+    background: linear-gradient(90deg, #60a5fa, #a78bfa, #f472b6, #fde047, #38bdf8);
+    background-size: 220% 220%;
+    animation: lpSrAura 6s ease infinite;
+}
+
+.lp-sr-card-drop {
+    animation: lpSrCardDrop 450ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.lp-sr-cta-win {
+    animation: lpSrGlowGold 1.9s ease-in-out infinite;
+}
+
+.lp-sr-cta-fail {
+    animation: lpSrGlowSky 1.9s ease-in-out infinite;
+}
+
+.lp-sr-glass {
+    background: linear-gradient(180deg, rgba(16, 24, 54, 0.8), rgba(16, 24, 54, 0.58));
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28), 0 6px 18px rgba(10, 14, 38, 0.38);
+    backdrop-filter: blur(8px);
+}
+
+.lp-st-wood-pill {
+    background: linear-gradient(180deg, rgba(120, 53, 15, 0.92), rgba(69, 26, 3, 0.95));
+    box-shadow: 0 4px 12px rgba(45, 18, 4, 0.38), inset 0 1px 0 rgba(254, 240, 138, 0.28);
+    backdrop-filter: blur(8px);
+}
+
+.lp-st-sign-frame {
+    background: linear-gradient(180deg, #d97706, #92400e 55%, #5c260a);
+}
+
+.lp-st-tray {
+    background: linear-gradient(180deg, rgba(168, 98, 46, 0.94) 0%, rgba(110, 56, 20, 0.97) 100%);
+    border: 2px solid #fbbf24;
+    border-bottom: 4px solid #5c260a;
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.45), inset 0 1.5px 0 rgba(254, 240, 138, 0.42);
+    backdrop-filter: blur(8px);
+}
+
+.lp-st-word-blk {
+    border: 2px solid #fde68a;
+    border-bottom: 4px solid #92400e;
+    background: linear-gradient(180deg, #fffdf7 0%, #fef3c7 55%, #fde68a 100%);
+    color: #451a03;
+    box-shadow: 0 3px 8px rgba(45, 18, 4, 0.28);
+}
+
+.lp-st-word-blk:hover:not(:disabled) {
+    box-shadow: 0 6px 14px rgba(251, 191, 36, 0.46);
+}
+
+.lp-st-whistle-btn {
+    border: 2px solid #fef9c3;
+    border-bottom: 4px solid #a16207;
+    background: linear-gradient(180deg, #fde047 0%, #f59e0b 65%, #d97706 100%);
+    color: #451a03;
+    box-shadow: 0 4px 12px rgba(245, 158, 11, 0.48);
+}
+
+.lp-st-whistle-btn:hover:not(:disabled) {
+    transform: translateY(-1.5px);
+}
+
 @media (prefers-reduced-motion: reduce) {
     .lp-pop,
     .lp-mascot-float,

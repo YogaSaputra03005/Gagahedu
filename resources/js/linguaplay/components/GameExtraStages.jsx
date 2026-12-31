@@ -21,6 +21,7 @@ import {
     IllustrationPlate,
 } from './Icons';
 import DuelSnowRaceCanvas from './DuelSnowRaceCanvas';
+import SoundStickerStage from './SoundStickerStage';
 
 const CONFETTI_PIECES = [
     { left: '8%', color: '#EE724D', cx: '-22px', cr: '-140deg', delay: '0ms' },
@@ -119,6 +120,7 @@ export function DuelTugArena({
     rightPlayer,
     onOpenDuelPlayers,
     hasRoster = false,
+    isFullscreen = false,
     onFinishDuel,
     onBackToBrowse,
 }) {
@@ -423,7 +425,7 @@ export function DuelTugArena({
     });
 
     return (
-        <div className="max-w-5xl mx-auto space-y-4 lp-pop">
+        <div className={`${isFullscreen ? 'w-full max-w-none' : 'max-w-5xl mx-auto'} space-y-4 lp-pop`}>
             {/* Live Scrolling Snowy Village Race Header & Expressive Penguin Arena */}
             <div className="relative lp-sheet rounded-3xl p-4 sm:p-5 overflow-hidden">
                 <ConfettiBurst activeKey={burstKey} />
@@ -484,7 +486,13 @@ export function DuelTugArena({
                 </div>
 
                 {/* Score Cards + Live 2-Lane Scrolling Snowy Village Race Canvas */}
-                <div className="grid grid-cols-1 lg:grid-cols-[150px_minmax(0,1fr)_150px] gap-3 items-stretch">
+                <div
+                    className={`grid grid-cols-1 gap-3 items-stretch ${
+                        isFullscreen
+                            ? 'lg:grid-cols-[185px_minmax(0,1fr)_185px]'
+                            : 'lg:grid-cols-[150px_minmax(0,1fr)_150px]'
+                    }`}
+                >
                     <div
                         className={`rounded-2xl border-2 p-3 flex lg:flex-col justify-between lg:justify-center gap-1.5 transition ${
                             finished?.winnerSide === 'left'
@@ -528,6 +536,7 @@ export function DuelTugArena({
                             winnerSide={finished ? finished.winnerSide : null}
                             actionEvent={actionEvent}
                             paused={isPaused}
+                            isFullscreen={isFullscreen}
                             onCountdownStep={(step) => {
                                 if (step === 'go') {
                                     playChime('correct');
@@ -746,268 +755,18 @@ export function DuelTugArena({
     );
 }
 
-export function InteractiveStudyStage({ unit, onCompleteInteractive, onBackToBrowse }) {
-    const questions = Array.isArray(unit?.questions) ? unit.questions : [];
-    const [stepIdx, setStepIdx] = useState(0);
-    const [phase, setPhase] = useState('learn'); // 'learn' | 'practice' | 'done'
-    const [practiceFeedback, setPracticeFeedback] = useState(null);
-    const [speakingNow, setSpeakingNow] = useState(false);
-
-    const currentItem = questions[stepIdx] || null;
-    const practiceChoices = useMemo(() => {
-        if (!currentItem) {
-            return [];
-        }
-        return buildVocabChoicesForQuestion(currentItem, questions);
-    }, [currentItem, questions]);
-
-    const triggerSpeak = (text, slow = false) => {
-        setSpeakingNow(true);
-        speakEnglish(text, { force: true, slow });
-        setTimeout(() => setSpeakingNow(false), 1200);
-    };
-
-    if (questions.length === 0) {
-        return (
-            <div className="max-w-xl mx-auto lp-sheet rounded-3xl p-8 text-center">
-                <p className="font-display text-xl font-bold text-[#16263E]">Belum ada kartu belajar di topik ini.</p>
-                <button
-                    type="button"
-                    onClick={onBackToBrowse}
-                    className="mt-4 lp-btn-ink px-5 py-2.5 rounded-xl font-bold text-sm cursor-pointer"
-                >
-                    Kembali ke Daftar Topik
-                </button>
-            </div>
-        );
-    }
-
-    if (phase === 'done') {
-        return (
-            <div className="max-w-2xl mx-auto lp-sheet rounded-3xl p-7 sm:p-9 text-center lp-pop relative overflow-hidden">
-                <ConfettiBurst activeKey="interactive-done" />
-                <video
-                    src="/video/penguin-encourage.webm?v=1"
-                    poster="/images/penguin-greet-poster.png?v=clean"
-                    muted
-                    autoPlay
-                    loop
-                    playsInline
-                    className="w-28 aspect-[3/4] object-contain mx-auto mb-2 pointer-events-none"
-                />
-                <h2 className="font-display text-3xl font-bold text-[#16263E]">Kartu Suara & Latihan Selesai!</h2>
-                <p className="text-sm font-semibold text-[#43546D] mt-1">
-                    Kamu sudah mempelajari dan melafalkan seluruh <strong>{questions.length}</strong> materi pada topik{' '}
-                    <strong className="text-[#16263E]">{unit?.title}</strong>.
-                </p>
-                <div className="mt-6 flex flex-wrap justify-center gap-3">
-                    <button
-                        type="button"
-                        onClick={() => {
-                            setStepIdx(0);
-                            setPhase('learn');
-                            setPracticeFeedback(null);
-                        }}
-                        className="lp-btn-primary px-6 py-3 rounded-xl font-display font-bold text-sm cursor-pointer"
-                    >
-                        Ulangi Belajar
-                    </button>
-                    <button
-                        type="button"
-                        onClick={onBackToBrowse}
-                        className="lp-btn-ink px-6 py-3 rounded-xl font-display font-bold text-sm cursor-pointer"
-                    >
-                        Pilih Topik Lain
-                    </button>
-                </div>
-            </div>
-        );
-    }
-
+export function InteractiveStudyStage({ unit, isFullscreen = false, onCompleteInteractive, onBackToBrowse }) {
     return (
-        <div className="max-w-3xl mx-auto space-y-4 lp-pop">
-            <div className="lp-sheet rounded-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3">
-                <div>
-                    <span className="px-3 py-1 rounded-full bg-[#EDF8FC] border border-[#BBE0EE] text-xs font-extrabold text-[#1E6091]">
-                        {phase === 'learn' ? 'Tahap 1: Kenali & Lafalkan' : 'Tahap 2: Cek Pemahaman'}
-                    </span>
-                    <span className="font-display font-bold text-base text-[#16263E] ml-2.5">
-                        Kartu {stepIdx + 1} / {questions.length}
-                    </span>
-                </div>
-                <div className="flex gap-1.5">
-                    {questions.map((_, idx) => (
-                        <span
-                            key={idx}
-                            className={`w-6 h-2.5 rounded-full transition ${
-                                idx < stepIdx
-                                    ? 'bg-[#157A58]'
-                                    : idx === stepIdx
-                                      ? 'bg-[#EE724D]'
-                                      : 'bg-[#E5DEC9]'
-                            }`}
-                        />
-                    ))}
-                </div>
-            </div>
-
-            {phase === 'learn' && currentItem && (
-                <div className="lp-sheet rounded-3xl overflow-hidden">
-                    <div className="h-2 w-full" style={{ backgroundColor: unit?.theme_color || '#16263E' }} />
-                    <div className="p-6 sm:p-8 text-center space-y-5">
-                        <IllustrationPlate
-                            name={currentItem.illustration_key || unit?.icon_key || 'book'}
-                            className="w-36 h-36 sm:w-40 sm:h-40 mx-auto"
-                        />
-
-                        <div>
-                            <p className="text-xs font-extrabold text-[#64748B]">Ungkapan Bahasa Inggris:</p>
-                            <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#16263E] mt-1">
-                                {currentItem.english_text}
-                            </h2>
-                            <p className="text-base font-bold text-[#E86441] mt-2">{currentItem.prompt_id}</p>
-                            {currentItem.phonetic_hint && (
-                                <p className="inline-block mt-2 px-3.5 py-1 rounded-full bg-[#FEF8E6] border border-[#F0D99B] text-xs font-bold text-[#7A5411]">
-                                    {currentItem.phonetic_hint}
-                                </p>
-                            )}
-                        </div>
-
-                        {isSpeechSupported() && (
-                            <div className="flex flex-wrap justify-center gap-3">
-                                <button
-                                    type="button"
-                                    onClick={() => triggerSpeak(currentItem.english_text, false)}
-                                    className={`lp-tile inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl font-display font-bold text-sm text-[#16263E] cursor-pointer ${
-                                        speakingNow ? 'lp-sound-ring border-[#EE724D]' : ''
-                                    }`}
-                                >
-                                    <IconSpeaker className="w-4 h-4 text-[#EE724D]" />
-                                    <span>Dengarkan Suara</span>
-                                </button>
-                                <button
-                                    type="button"
-                                    onClick={() => triggerSpeak(currentItem.english_text, true)}
-                                    className="lp-tile inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl font-bold text-xs text-[#43546D] cursor-pointer"
-                                >
-                                    <span>Suara Pelan (0.75x)</span>
-                                </button>
-                            </div>
-                        )}
-
-                        <div className="pt-4 border-t border-[#EFE8D8] flex items-center justify-between gap-3">
-                            <button
-                                type="button"
-                                disabled={stepIdx === 0}
-                                onClick={() => {
-                                    playChime('tap');
-                                    setStepIdx((i) => Math.max(0, i - 1));
-                                }}
-                                className="lp-tile disabled:opacity-40 px-4 py-2.5 rounded-xl text-xs font-extrabold cursor-pointer"
-                            >
-                                ← Sebelumnya
-                            </button>
-
-                            <button
-                                type="button"
-                                onClick={() => {
-                                    playChime('tap');
-                                    setPracticeFeedback(null);
-                                    setPhase('practice');
-                                }}
-                                className="lp-btn-primary px-6 py-2.5 rounded-xl font-display font-bold text-sm cursor-pointer"
-                            >
-                                Coba Latihan Kartu Ini →
-                            </button>
-                        </div>
-                    </div>
-                </div>
-            )}
-
-            {phase === 'practice' && currentItem && (
-                <div className="lp-sheet rounded-3xl p-6 sm:p-8 space-y-5 relative overflow-hidden">
-                    <ConfettiBurst activeKey={practiceFeedback === 'ok' ? `int-ok-${stepIdx}` : ''} />
-                    <div className="flex items-center gap-4">
-                        <IllustrationPlate
-                            name={currentItem.illustration_key || unit?.icon_key || 'book'}
-                            className="w-24 h-24 shrink-0"
-                        />
-                        <div>
-                            <span className="text-xs font-extrabold text-[#157A58]">Pilih Bahasa Inggris yang sesuai:</span>
-                            <h3 className="font-display text-xl sm:text-2xl font-bold text-[#16263E] mt-0.5">
-                                {currentItem.prompt_id}
-                            </h3>
-                        </div>
-                    </div>
-
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                        {practiceChoices.map((choice, idx) => (
-                            <button
-                                key={`${choice}-${idx}`}
-                                type="button"
-                                disabled={practiceFeedback === 'ok'}
-                                onClick={() => {
-                                    const ok = normalizeAnswer(choice) === normalizeAnswer(currentItem.english_text);
-                                    if (ok) {
-                                        playPenguinSound('happy');
-                                        playChime('correct');
-                                        speakEnglish(currentItem.english_text);
-                                        setPracticeFeedback('ok');
-                                    } else {
-                                        playChime('wrong');
-                                        playPenguinVoice('encourage');
-                                        setPracticeFeedback('retry');
-                                    }
-                                }}
-                                className={`text-left p-4 rounded-2xl border-2 font-display font-bold text-lg cursor-pointer transition ${
-                                    practiceFeedback === 'ok' &&
-                                    normalizeAnswer(choice) === normalizeAnswer(currentItem.english_text)
-                                        ? 'bg-[#E6F4EE] border-[#157A58] text-[#0F5940]'
-                                        : 'lp-tile bg-white border-[#DDD4C0] text-[#16263E]'
-                                }`}
-                            >
-                                {choice}
-                            </button>
-                        ))}
-                    </div>
-
-                    {practiceFeedback === 'retry' && (
-                        <p className="text-xs font-extrabold text-[#D84A2A] bg-[#FCE7E1] px-4 py-2.5 rounded-xl">
-                            Hampir tepat! Coba pilih sekali lagi ya—kamu pasti bisa!
-                        </p>
-                    )}
-
-                    {practiceFeedback === 'ok' && (
-                        <div className="flex items-center justify-between gap-3 p-4 rounded-2xl bg-[#E6F4EE] border border-[#157A58]">
-                            <span className="font-display font-bold text-base text-[#0F5940]">
-                                Hebat! &ldquo;{currentItem.english_text}&rdquo;
-                            </span>
-                            <button
-                                type="button"
-                                onClick={() => {
-                                    if (stepIdx + 1 < questions.length) {
-                                        playChime('tap');
-                                        setStepIdx((i) => i + 1);
-                                        setPracticeFeedback(null);
-                                        setPhase('learn');
-                                    } else {
-                                        setPhase('done');
-                                        onCompleteInteractive?.(questions);
-                                    }
-                                }}
-                                className="lp-btn-ink px-5 py-2.5 rounded-xl font-display font-bold text-sm cursor-pointer"
-                            >
-                                {stepIdx + 1 < questions.length ? 'Kartu Berikutnya →' : 'Selesai Belajar →'}
-                            </button>
-                        </div>
-                    )}
-                </div>
-            )}
-        </div>
+        <SoundStickerStage
+            unit={unit}
+            isFullscreen={isFullscreen}
+            onCompleteInteractive={onCompleteInteractive}
+            onBackToBrowse={onBackToBrowse}
+        />
     );
 }
 
-export function MaterialBoardStage({ unit, onStartPractice, onBackToBrowse }) {
+export function MaterialBoardStage({ unit, isFullscreen = false, onStartPractice, onBackToBrowse }) {
     const [boardOpen, setBoardOpen] = useState(false);
     const [penColor, setPenColor] = useState('#E86441');
     const [penWidth, setPenWidth] = useState(4);
@@ -1082,7 +841,7 @@ export function MaterialBoardStage({ unit, onStartPractice, onBackToBrowse }) {
     };
 
     return (
-        <div className="max-w-4xl mx-auto space-y-5 lp-pop">
+        <div className={`${isFullscreen ? 'w-full max-w-none' : 'max-w-4xl mx-auto'} space-y-5 lp-pop`}>
             {/* Header Card */}
             <div className="lp-sheet rounded-3xl overflow-hidden">
                 <div className="h-2 w-full" style={{ backgroundColor: unit?.theme_color || '#16263E' }} />

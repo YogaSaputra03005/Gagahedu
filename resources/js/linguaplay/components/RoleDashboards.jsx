@@ -14,8 +14,10 @@ import {
     apiUpdateProfile,
 } from '../lib/api';
 import { isSpeechSupported, speakEnglish } from '../lib/speech';
+import { useFullscreen } from '../lib/fullscreen';
 import {
     IconClose,
+    IconFullscreen,
     IconKey,
     IconPlus,
     IconSchool,
@@ -26,11 +28,12 @@ import {
 
 export function DashboardHeader({ user, subtitle, roleLabel, onLogout, onUserUpdated, onGoHome, onNotify }) {
     const [accountOpen, setAccountOpen] = useState(false);
+    const [isFullscreen, toggleFullscreen] = useFullscreen();
 
     return (
         <>
             <header className="sticky top-0 z-30 bg-white/95 border-b border-[#E2D9C5] shadow-xs">
-                <div className="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+                <div className="lp-fs-full max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
                     <div className="flex items-center gap-3">
                         <button
                             type="button"
@@ -62,6 +65,20 @@ export function DashboardHeader({ user, subtitle, roleLabel, onLogout, onUserUpd
                         >
                             ← GagahEdu
                         </a>
+                        <button
+                            type="button"
+                            onClick={toggleFullscreen}
+                            title={isFullscreen ? 'Keluar layar penuh' : 'Tampilkan layar penuh'}
+                            aria-label={isFullscreen ? 'Keluar layar penuh' : 'Layar penuh'}
+                            aria-pressed={isFullscreen}
+                            className={`p-2 rounded-xl border transition cursor-pointer inline-flex items-center justify-center ${
+                                isFullscreen
+                                    ? 'bg-[#16263E] text-white border-[#16263E]'
+                                    : 'lp-tile text-[#16263E]'
+                            }`}
+                        >
+                            <IconFullscreen className="w-4 h-4" />
+                        </button>
                         <button
                             type="button"
                             onClick={() => setAccountOpen(true)}
@@ -525,7 +542,7 @@ export function AdminDashboard({ auth, onLogout, onUserUpdated, onGoHome, onNoti
                 onNotify={onNotify}
             />
 
-            <main className="max-w-6xl mx-auto px-4 sm:px-6 pt-7 space-y-6">
+            <main className="lp-fs-full max-w-6xl mx-auto px-4 sm:px-6 pt-7 space-y-6">
                 <div className="flex flex-wrap items-end justify-between gap-4">
                     <div>
                         <h1 className="font-display text-3xl font-bold text-[#16263E]">Panel Admin Platform</h1>
@@ -852,7 +869,7 @@ export function SchoolDashboard({ auth, onLogout, onUserUpdated, onGoHome, onNot
                 onNotify={onNotify}
             />
 
-            <main className="max-w-6xl mx-auto px-4 sm:px-6 pt-7 space-y-6">
+            <main className="lp-fs-full max-w-6xl mx-auto px-4 sm:px-6 pt-7 space-y-6">
                 <div className="lp-sheet rounded-2xl p-5 flex flex-wrap items-center justify-between gap-4">
                     <div>
                         <h1 className="font-display text-2xl sm:text-3xl font-bold text-[#16263E]">
@@ -1274,7 +1291,7 @@ export function ParentDashboard({ auth, onLogout, onUserUpdated, onGoHome, onNot
                 onNotify={onNotify}
             />
 
-            <main className="max-w-5xl mx-auto px-4 sm:px-6 pt-7 space-y-6">
+            <main className="lp-fs-full max-w-5xl mx-auto px-4 sm:px-6 pt-7 space-y-6">
                 {!data ? (
                     <div className="lp-sheet rounded-2xl p-6 text-sm font-bold text-[#43546D]">
                         Memuat perkembangan belajar anak...

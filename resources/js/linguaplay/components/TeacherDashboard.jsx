@@ -594,7 +594,7 @@ export default function TeacherDashboard({
             />
 
             <div className="bg-[#EEF3EC] border-b border-[#D5DEC9]">
-                <div className="max-w-6xl mx-auto px-4 sm:px-6 py-2.5 flex gap-2 overflow-x-auto">
+                <div className="lp-fs-full max-w-6xl mx-auto px-4 sm:px-6 py-2.5 flex gap-2 overflow-x-auto">
                     {[
                         ['hub', 'Beranda & Main Kelas'],
                         ['classrooms', 'Kelas & Promosi'],
@@ -619,7 +619,7 @@ export default function TeacherDashboard({
                 </div>
             </div>
 
-            <main className="max-w-6xl mx-auto px-4 sm:px-6 pt-7 space-y-6">
+            <main className="lp-fs-full max-w-6xl mx-auto px-4 sm:px-6 pt-7 space-y-6">
                 {loading && !data ? (
                     <div className="lp-sheet rounded-2xl p-6 text-sm font-bold text-[#43546D]">
                         Memuat ruang kerja guru...
